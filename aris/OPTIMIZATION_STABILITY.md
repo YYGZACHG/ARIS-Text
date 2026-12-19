@@ -7,8 +7,9 @@ jpeg_compression); the final paper uses the full 15 x 5 evaluation.
 
 ## GA
 
-The SalUn-style recipe (SGD, 10 epochs, lr 0.01, no clipping) diverges to NaN by epoch 3. With
-gradient clipping (max norm 1.0) the same run is finite but destroys retained utility; a lower
+The SalUn-style recipe (SGD, 10 epochs, lr 0.01, no clipping) diverges to NaN by epoch 3
+(`results/stability/pilot_ga_lr01_no_clip.log`). With gradient clipping (max norm 1.0) the same
+run is finite but destroys retained utility; a lower
 learning rate trades retained accuracy for forgetting. The sweep below was used to choose the
 stable GA row of the main table (lr 5e-4, clip 1.0).
 
@@ -26,8 +27,9 @@ with the known fragility of gradient-ascent unlearning.
 
 ## SAU
 
-SAU at lr 0.01, lambda_f 0.1, lambda_c 0.5, clip 1.0 diverged to NaN at epoch 3 (the checkpoint
-contains NaN weights in 102/122 tensors; the evaluation fails). The lr 0.001 variant is stable;
+SAU at lr 0.01, lambda_f 0.1, lambda_c 0.5, clip 1.0 diverged to NaN at epoch 3
+(`results/stability/pilot_sau_lr01.log`; the checkpoint contains NaN weights in 102/122 tensors and
+the evaluation fails, see `results/stability/pilot_sau_lr01_eval_fail.log`). The lr 0.001 variant is stable;
 its seed-0 pilot gives clean RA 92.01, clean FA 4.10, shift5 RA 42.83, shift5 FA 0.18. The
 early-NaN guard stops the training if a non-finite loss appears. The paper reports this stability
 sweep and the stable SAU setting.

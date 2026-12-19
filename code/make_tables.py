@@ -8,7 +8,7 @@ TAB = ROOT / "paper"
 LABEL = {
     "base": "Base", "retrain": "Retrain", "ft": "FT", "ga": "GA", "rl": "RL",
     "ssd": "SSD", "salun": "SalUn", "sau": "SAU (ours)",
-    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption aug.",
+    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption branch",
     "sau_ft": "SAU w/o forget",
 }
 ORDER = ["base", "retrain", "ft", "ga", "rl", "ssd", "salun", "sau"]
@@ -99,7 +99,7 @@ def delta_table(s, shift_block, fname, label):
 def rank_table(s, shift_key, fname, label):
     lines = [
         r"\begin{table}[t]", r"\centering",
-        r"\caption{Spearman and Kendall rank correlations between clean and shifted method orderings (six unlearning methods; per-seed and pooled over method--seed pairs).}",
+        r"\caption{Spearman and Kendall rank correlations between clean and shifted method orderings (six unlearning methods; per-seed and pooled over method--seed pairs). MIA is loss-based membership-inference AUROC.}",
         rf"\label{{{label}}}", r"\small",
         r"\begin{tabular}{lcccc}", r"\toprule",
         r"Metric & Seed 0 & Seed 1 & Seed 2 & Pooled \\", r"\midrule",

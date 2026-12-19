@@ -21,7 +21,7 @@ Updated: 2026-12-19 23:35 Asia/Shanghai
 | full final evaluation | done | 24 main runs + 3 ablation runs; all JSONs complete and finite |
 | final aggregation/tables/figures | done | aggregate, tables, longtables, bootstrap, CSV exports, `final_numbers.md` |
 | paper build | done | 22 pages, CVPR 2026 review format; final PDF at `paper/main.pdf` |
-| release sync and GitHub push | pending at tracker update | final push performed after audits; see `FINAL_REPORT.md` |
+| release sync and GitHub push | done | final release pushed; see `README.md` and `FINAL_REPORT.md` |
 
 ## Final checks
 

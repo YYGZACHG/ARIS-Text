@@ -7,13 +7,14 @@ across the 15 corruptions and 5 severities of CIFAR-10-C, with a deletion-consis
 model as the deletion-consistent reference. Our controlled study uses three seeds and six unlearning methods
 (FT, GA, RL, SalUn, SSD, and a shift-aware baseline, SAU) on CIFAR-10 with a shared ResNet-18
 base model. Clean and shifted audits diverge sharply. In our three-seed evaluation, methods that achieve about 94\%
-clean RA and near-zero clean FA retain only 40--42\% RA on average over all 75 corruption conditions
+clean RA and near-zero clean FA retain only about 41--42\% RA on average over all 75 corruption conditions
 (base 40.7\%; retrained reference 42.4\%); in our six-method panel the clean and shifted RA orderings are only weakly related
 (pooled Spearman $0.08$) and vary by seed, and the clean RA ranking would place SAU below
 RL/SalUn/SSD, which it outperforms by more than 20 points in shifted RA. SAU, which has 92.0\%
 clean RA and 3.3\% clean FA (a strict clean audit would reject its residual forgetting), reaches
-65.8\% shifted RA. Forgetting accuracy remains low across shift for the successful methods, and the
-threshold MIA is weak. Our results suggest that clean-data audits alone are insufficient to
+65.8\% shifted RA. SAU is a same-corruption-family, seed-0-selected baseline. Forgetting accuracy
+remains low across shift for the successful methods, and the threshold
+MIA is weak. Our results suggest that clean-data audits alone are insufficient to
 characterize the behavior of released unlearned models. Code, configs, and full result files are
 released.
 \end{abstract}

@@ -34,9 +34,9 @@ Shift-Aware Unlearning (SAU) baseline and its ablations.
 - **A shift-aware baseline is the only method that halves the loss.** SAU (corruption-augmented
   retain + consistency + forget ascent) has clean RA 92.0%/FA 3.3% and all-condition shifted RA
   65.8%/FA 0.7% (three seeds) -- 23.9 points above the best shifted-RA baseline -- while a clean
-  audit would rank it below RL/SalUn/SSD. In the seed-0 component ablation, removing corruption
-  augmentation lowers all-shift RA to 34.5%, removing the forget term raises clean FA to 34.4%,
-  and removing consistency lowers all-shift RA to 62.9%.
+  audit would rank it below RL/SalUn/SSD. In the seed-0 component ablation, removing the
+  corruption branch (which also disables consistency) lowers all-shift RA to 34.5%, removing the
+  forget term raises clean FA to 34.4%, and removing consistency lowers all-shift RA to 62.9%.
 - **Retraining alone is not shift-robust.** The deletion-consistent retrained reference reaches
   94.6% clean RA and 0.0% clean FA but only 42.4% all-shift RA (0.0% shifted FA), despite never
   observing the forget class.

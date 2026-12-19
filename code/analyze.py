@@ -15,7 +15,7 @@ METHOD_ORDER = ["base", "retrain", "ft", "ga", "rl", "ssd", "salun", "sau"]
 LABEL = {
     "base": "Base (no unlearning)", "retrain": "Retrain", "ft": "FT", "ga": "GA",
     "rl": "RL", "ssd": "SSD", "salun": "SalUn", "sau": "SAU (ours)",
-    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption aug",
+    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption branch",
     "sau_ft": "SAU w/o forget term",
 }
 METRICS = ["retain_acc", "forget_acc", "mia_loss", "mia_entropy"]

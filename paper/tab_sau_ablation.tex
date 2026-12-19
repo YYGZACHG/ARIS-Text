@@ -1,6 +1,6 @@
 \begin{table*}[t]
 \centering
-\caption{SAU component ablations (seed 0; single-seed values). Shift averages all 75 corruption/severity conditions.}
+\caption{SAU component ablations (seed 0; single-seed values). Shift averages all 75 corruption/severity conditions. MIA is loss-based membership-inference AUROC.}
 \label{tab:sau_ablation}
 \small
 \setlength{\tabcolsep}{2.5pt}
@@ -12,7 +12,7 @@ Variant & \multicolumn{3}{c}{Clean} & \multicolumn{3}{c}{Shift (all 75 condition
 \midrule
 SAU (ours) & 92.0 & 4.1 & 0.543 & 65.2 & 0.8 & 0.516 \\
 SAU w/o consistency & 92.5 & 1.6 & 0.543 & 62.9 & 0.4 & 0.512 \\
-SAU w/o corruption aug. & 88.2 & 0.0 & 0.508 & 34.5 & 0.0 & 0.501 \\
+SAU w/o corruption branch & 88.2 & 0.0 & 0.508 & 34.5 & 0.0 & 0.501 \\
 SAU w/o forget & 93.2 & 34.4 & 0.562 & 68.3 & 9.9 & 0.512 \\
 \bottomrule
 \end{tabular}

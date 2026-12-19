@@ -98,6 +98,42 @@ need((RELEASE / "paper" / "main.pdf").exists(), "release copy of paper/main.pdf 
 need((RELEASE / "results" / "aggregate.json").exists(), "release copy of aggregate.json missing")
 need((RELEASE / "code" / "analyze.py").exists(), "release copy of code missing")
 
+claim_audit = PAPER / "PAPER_CLAIM_AUDIT.json"
+if claim_audit.exists():
+    ca = json.load(open(claim_audit, encoding="utf-8"))
+    need(ca.get("verdict") == "PASS", f"PAPER_CLAIM_AUDIT.json verdict is {ca.get('verdict')}")
+    need(bool(ca.get("audited_input_hashes")), "PAPER_CLAIM_AUDIT.json has no hashes")
+else:
+    problems.append("missing paper/PAPER_CLAIM_AUDIT.json")
+citation_audit = PAPER / "CITATION_AUDIT.json"
+if citation_audit.exists():
+    ci = json.load(open(citation_audit, encoding="utf-8"))
+    need(ci.get("verdict") in ("PASS", "WARN"), f"CITATION_AUDIT.json verdict is {ci.get('verdict')}")
+    need(bool(ci.get("audited_input_hashes")), "CITATION_AUDIT.json has no hashes")
+else:
+    problems.append("missing paper/CITATION_AUDIT.json")
+for p in ("PAPER_CLAIM_AUDIT.md", "CITATION_AUDIT.md"):
+    need((PAPER / p).exists(), f"missing paper/{p}")
+need((ROOT / "results" / "PROTOCOL.md").exists(), "missing results/PROTOCOL.md")
+need((ROOT / "results" / "stability" / "README.md").exists(),
+     "missing results/stability/README.md")
+need((ROOT / "results" / "stability" / "pilot_ga_lr01_no_clip.log").exists(),
+     "missing GA NaN stability log")
+need((ROOT / "results" / "stability" / "pilot_sau_lr01.log").exists(),
+     "missing SAU NaN stability log")
+need((RELEASE / "paper" / "PAPER_CLAIM_AUDIT.json").exists(),
+     "release copy of PAPER_CLAIM_AUDIT.json missing")
+need((RELEASE / "paper" / "CITATION_AUDIT.json").exists(),
+     "release copy of CITATION_AUDIT.json missing")
+need((RELEASE / "results" / "PROTOCOL.md").exists(),
+     "release copy of results/PROTOCOL.md missing")
+need((RELEASE / "results" / "stability" / "README.md").exists(),
+     "release copy of results/stability missing")
+need((RELEASE / "aris" / "traces" / "claim-audit" / "20261219_final" / "response.md").exists(),
+     "release copy of claim-audit trace missing")
+need((RELEASE / "aris" / "traces" / "citation-audit" / "20261219_final" / "response.md").exists(),
+     "release copy of citation-audit trace missing")
+
 for f in ("CLAIM_AUDIT.md", "CITATION_AUDIT.md", "AUTO_REVIEW.md", "RESEARCH_REVIEW.md"):
     need((ROOT / f).exists(), f"missing ARIS artifact {f}")
 need((ROOT / ".aris" / "runs" / "unlearning-shift-20261219.json").exists(),

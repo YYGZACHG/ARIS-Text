@@ -29,7 +29,7 @@ COLORS = {
 LABEL = {
     "base": "Base", "retrain": "Retrain", "ft": "FT", "ga": "GA", "rl": "RL",
     "ssd": "SSD", "salun": "SalUn", "sau": "SAU",
-    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption",
+    "sau_nocons": "SAU w/o consistency", "sau_nocorrupt": "SAU w/o corruption branch",
     "sau_ft": "SAU w/o forget",
 }
 METHODS = ["base", "retrain", "ft", "ga", "rl", "ssd", "salun", "sau"]

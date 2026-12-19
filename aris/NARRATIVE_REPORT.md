@@ -45,7 +45,7 @@ shift.
 - Clean-to-shift RA drops are 48.7--53.8 points for the base, the retrained reference, and the
   five standard baselines; SAU drops 26.2 points.
 - SAU is 23.9 points above the best shifted-RA standard baseline (SalUn, 41.89%) and 23.4 points
-  above the retrained reference. Its clean RA is 2.6 points below SalUn, and its clean FA is
+  above the retrained reference. Its clean RA is 2.5 points below SalUn, and its clean FA is
   3.3% versus SalUn's 0.0%.
 - The clean RA ranking places SAU below RL/SalUn/SSD; the shifted RA ranking places it above all
   of them. SAU is not best on shifted FA or MIA.
@@ -63,12 +63,14 @@ shift.
 |---|---:|---:|---:|---:|
 | SAU | 92.0 | 4.1 | 65.2 | 0.8 |
 | w/o consistency | 92.5 | 1.6 | 62.9 | 0.4 |
-| w/o corruption augmentation | 88.2 | 0.0 | 34.5 | 0.0 |
+| w/o corruption branch (also consistency) | 88.2 | 0.0 | 34.5 | 0.0 |
 | w/o forget term | 93.2 | 34.4 | 68.3 | 9.9 |
 
-Removing corruption augmentation is the main driver of the shifted-RA drop. The forget term is
-needed to suppress residual forgetting. Consistency contributes a small shifted-RA gain at a
-higher residual clean FA in this single-seed ablation; we do not over-interpret that difference.
+Removing the corruption branch (which also disables consistency, since consistency needs corrupted
+views) is the main driver of the shifted-RA drop. The no-consistency row indicates consistency
+alone contributes about 2.3 points. The forget term is needed to suppress residual forgetting.
+Consistency contributes a small shifted-RA gain at a higher residual clean FA in this single-seed
+ablation; we do not over-interpret that difference.
 
 ## Pilot and Stability (historical)
 

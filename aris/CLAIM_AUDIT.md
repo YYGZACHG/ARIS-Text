@@ -1,50 +1,68 @@
-# Claim Audit (same-family internal)
+# Paper-to-Evidence Claim Audit
 
-**Auditor**: fresh internal subagent (same DeepSeek family), thread `3d798252-66a9-4e58-a5f3-e862acbcdd2d`, 2026-12-19.
-**Scope**: seed-0 work-in-progress draft (paper + seed-0 results + citations).
-**Verdict at audit time**: `DATA_MISMATCHES_FOUND` -- expected for a work-in-progress: the final
-three-seed, Retrain, and SAU-ablation results were not yet present, and one arithmetic claim was
-double-rounded.
+**Auditor**: fresh internal subagent, agent `0da7264e-97f7-4f40-bb6f-33abac68f8b4`
+(same DeepSeek family; the user selected same-family internal audits after the cross-family
+Codex account reached its usage limit).
+**Date**: 2026-12-19.
+**Trace**: `.aris/traces/claim-audit/20261219_final/{prompt.md,response.md}`.
+**Scope**: final manuscript (all section and table sources), 27 final eval JSONs, aggregate,
+CSV exports, rank bootstrap, stability logs, and protocol documentation. The auditor was
+instructed not to read prior audits, reviews, summaries, trackers, narratives, or ARIS reports.
 
-## P0 blockers at audit time and resolution
+## Verdict
 
-| Item | Status at audit | Resolution |
+**PASS** on paper-to-result/evidence fidelity after the fixes below. The initial audit was WARN
+because of one arithmetic error, two untraceable stability rows, and scope/labeling caveats; all
+substantive findings were fixed and re-audited.
+
+## Coverage
+
+- 27 eval JSONs: 24 main runs (8 models x seeds 0--2) and 3 seed-0 SAU ablations.
+- 3,419 displayed numeric table values recomputed from raw data: **0 mismatches**; the re-audit
+  re-ran 2,668 comparison units covering those values and again found 0 mismatches.
+- `full_results.csv` (2,025 rows = 27 model-seeds x 75 conditions) and `clean_results.csv`
+  (27 rows) match the eval JSONs exactly.
+- The 3-seed Retrain is genuine: clean RA 94.38/94.83/94.71, all-shift RA 43.99/42.28/41.07,
+  FA 0.0. No best-seed cherry-picking.
+- Final PDF: 22 pages; Table 4 on page 6; body ends on page 6; references start page 6;
+  appendix starts page 8.
+
+## Headline facts re-verified
+
+- SAU three-seed means: 91.98% clean RA, 3.30% clean FA, 65.83% all-shift RA, 0.70% all-shift FA.
+- SAU margins: 23.9 points over SalUn (41.89) and 23.4 over the 3-seed Retrain (42.45).
+- Clean-to-shift RA drops: 48.7--53.8 points for base, Retrain, and the five standard baselines;
+  SAU drops 26.2.
+- Clean FA exactly zero for RL and SalUn; SSD is 0.33% (clean 3-seed mean).
+- RA rank correlations: per-seed -0.09/0.37/0.14, pooled 0.08; without SAU pooled 0.39.
+- Condition bootstrap: RA 0.04, 95% CI [-0.09,0.09]; FA 1.000, CI [1,1]; MIA 0.01, CI
+  [-0.14,0.43].
+- Seed-0 ablation values: SAU 92.0/4.1 clean, 65.2/0.8 all-shift; no-consistency 62.9;
+  no-corruption branch 34.5; no-forget 68.3/9.9.
+- The seed-0 ablation table does not contaminate the three-seed main table.
+
+## Findings and resolutions
+
+| ID | Finding | Resolution |
 |---|---|---|
-| Missing `tab_main_all`, `tab_delta_all`, `tab_per_corruption_ra`, `tab_rank_all`, `tab_sau_ablation`, and `fig:severity_curves` | source could not build | generated from final results; see final build |
-| Retrain reference absent | pending | retrain seeds 0-2 trained/evaluated |
-| Three-seed claims vs seed-0 data | seed-0 only | final 3-seed evals and regenerate means/std/tables |
-| SAU ablations absent | not run | run no-consistency / no-corruption / no-forget variants |
-| Appendix `\TODO` and stale PDF | present | full appendix tables and clean rebuild |
+| D1 | "2.6 RA points relative to SalUn" was wrong; exact 2.5444 -> 2.5 | Both experiments and conclusion now say 2.5 |
+| D2 | Two "NaN at epoch 3" rows were not in eval/pilot JSONs | Pilot stdout logs added under `results/stability/`; appendix points to them |
+| D3 | SAU in-sample caveat only in Limitations | Short same-corruption-family, seed-0 caveats added to abstract, intro, conclusion |
+| D4 | No-corruption ablation also disables consistency | Row relabeled "SAU w/o corruption branch"; text calls it a combined ablation |
+| D5 | 40--42% did not match cited reference endpoints | Changed to "about 41--42%"; base 40.7 and Retrain 42.4 remain labeled |
+| D6 | "no evidence" could be read condition-wise | Changed to "no aggregate evidence" |
+| D7 | Brightness margin is a three-seed mean | Text now says "across the three-seed corruption-family means / smallest average margin" |
+| D8 | Overbroad "every metric, seed, aggregate" rank sentence | Removed; text points to Section 4.4/Table 3 |
+| D9 | Rank caption did not say MIA is loss-based | Caption now says loss-based membership-inference AUROC |
+| D10 | Protocol constants absent from eval JSONs | Documented in `results/PROTOCOL.md` with code references |
 
-## P1/P2 findings and fixes applied
+The two stability NaN rows are supported by the released stdout logs and fail the evaluation with
+`ValueError: Input contains NaN`; they are intentionally not represented as eval JSONs.
 
-- **65.3% was a double-rounding of 65.2467%**: corrected to 65.2% for seed 0; the final value is
-  taken from the three-seed mean.
-- **"SAU advantage grows with severity" was false**: changed to a peak at severities 2-3 and a
-  narrowing at severity 5 (gaps 20.0, 25.6, 25.0, 20.8, 15.7 points over the best baseline).
-- **"SAU is best under shift" was too broad**: specified "best shifted-RA"; SAU is not best on
-  shifted FA or MIA.
-- **Rank correlation is SAU-driven**: reported that the six-method Spearman is -0.09, without SAU
-  +0.10, and the gap is driven by the SAU reversal; no general non-predictiveness claim.
-- **FA ordering claim inflated by ties**: reported the three exact-zero ties and the sharp base/FT
-  FA drops; this is a low-resolution ordering, not a general predictiveness claim.
-- **SAU in-sample/same-corruption-family scope**: added to limitations (trained on the same 15
-  corruption types at severities 1-3; configuration selected on seed 0; clean FA 4.1%).
-- **"Unlearning methods retain 37.9-42.4%"**: clarified as the five standard baselines; SAU is
-  reported separately.
-- **"Only method that halves the loss"**: defined the clean-to-shift RA drop (26.8 vs 49.4-54.3
-  points).
-- **"Roughly 52 points"**: changed to 52-54 points.
-- **"Clean audit predicts forgetting quality much better"**: narrowed as above.
-- **MIA range is loss-based**: specified loss-based MIA and reported the entropy span.
-- **"Slightly worse"/"small cost"**: reported the 4.1% clean FA and the 2.3-point clean-RA cost
-  explicitly; a strict clean audit would reject SAU.
-- **"Successful clean methods ... SAU 0.8%"**: separated SAU from the clean-successful methods.
-- **Release claim**: final release README/paper synced with the actual repository contents.
-- **Conditional CIFAR-100 sentence**: final paper reports the single-setting scope explicitly.
+## Final assessment
 
-## Remaining final checks
-
-- Regenerate the paper from three-seed results, Retrain, and SAU ablations.
-- Re-run this claim audit on the final PDF/results.
-- Confirm every table/figure/reference resolves and the PDF is a clean build.
+The final paper's quantitative claims are supported by the raw per-condition results, the
+aggregate, the CSVs, and the condition bootstrap. No fabricated, inflated, best-seed-selected, or
+aggregation-mismatched result was found. The remaining protocol constants are documented in the
+repository, not in the per-condition JSONs. This is a provisional same-family internal audit, not
+a cross-family review.

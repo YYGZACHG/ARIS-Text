@@ -1,7 +1,7 @@
 # Final Report — Unlearn-C
 
 **Run**: `unlearning-shift-20261219`
-**Status**: final three-seed experiments complete; final paper compiled; release ready for GitHub.
+**Status**: final three-seed experiments complete; final paper compiled; release published.
 **Paper**: *Unlearn-C: Auditing Machine Unlearning under Natural Distribution Shift* (CVPR 2026
 review format, anonymous authors).
 
@@ -13,6 +13,7 @@ review format, anonymous authors).
   SAU ablations)
 - Aggregates and exports: `results/aggregate.json`, `results/full_results.csv`,
   `results/clean_results.csv`, `results/rank_bootstrap.json`, `results/final_numbers.md`
+- Stability pilot logs (including the two NaN runs): `results/stability/`
 - ARIS workflow evidence: `aris/` (idea report, refinement plan/tracker, validation traces,
   research review, and audits)
 
@@ -32,7 +33,7 @@ review format, anonymous authors).
 The deletion-consistent retrained reference reaches 94.64% clean retained accuracy with 0.00%
 clean forgotten-class accuracy, but only 42.45% all-shift retained accuracy. SAU is 23.9 points
 above the best shifted-RA standard baseline (SalUn, 41.89%) and 23.4 points above Retrain. Its
-clean RA is 2.6 points below SalUn, and its clean FA is 3.3% versus SalUn's 0.0%; a strict clean
+clean RA is 2.5 points below SalUn, and its clean FA is 3.3% versus SalUn's 0.0%; a strict clean
 audit would reject it.
 
 Clean-to-shift RA drops are 48.7--53.8 points for the base, the retrained reference, and the five
@@ -56,12 +57,14 @@ standard baselines. SAU drops 26.2 points.
 |---|---:|---:|---:|---:|
 | SAU | 92.0 | 4.1 | 65.2 | 0.8 |
 | w/o consistency | 92.5 | 1.6 | 62.9 | 0.4 |
-| w/o corruption augmentation | 88.2 | 0.0 | 34.5 | 0.0 |
+| w/o corruption branch (also consistency) | 88.2 | 0.0 | 34.5 | 0.0 |
 | w/o forget term | 93.2 | 34.4 | 68.3 | 9.9 |
 
-Removing corruption augmentation is the main driver of the shifted-RA loss. The forget term is
-needed to suppress residual forgetting. Consistency contributes a small shifted-RA gain at higher
-residual clean FA in this single-seed ablation.
+Removing the corruption branch (which also disables consistency, since consistency needs corrupted
+views) is the main driver of the shifted-RA loss. The no-consistency row indicates consistency
+alone contributes about 2.3 points. The forget term is needed to suppress residual forgetting.
+Consistency contributes a small shifted-RA gain at higher residual clean FA in this single-seed
+ablation.
 
 ## ARIS workflow
 
@@ -78,8 +81,11 @@ residual clean FA in this single-seed ablation.
 - Same-family final citation audit: all 25 cited works exist, all are cited, and no wrong-context
   citation was found; WARN only because five cited arXiv records have newer published versions,
   which were intentionally retained. See `CLAIM_AUDIT.md` and `CITATION_AUDIT.md`.
-- Final claim-to-evidence audit: see `paper/PAPER_CLAIM_AUDIT.md` and `paper/PAPER_CLAIM_AUDIT.json`
-  (or `CLAIM_AUDIT.md` for the consolidated record).
+- Final claim-to-evidence audit: **PASS** on paper-to-result/evidence fidelity after fixes. The
+  first pass checked 3,419 displayed table values from the 27 eval JSONs with zero mismatches
+  and found one numeric defect (2.6 -> 2.5) plus traceability/labeling issues; after fixes the
+  re-audit re-checked 2,668 comparison units covering those values and again found zero
+  mismatches. See `paper/PAPER_CLAIM_AUDIT.md` and `paper/PAPER_CLAIM_AUDIT.json`.
 - Auto-review fallback: `AUTO_REVIEW.md` records the Codex usage-limit limitation and the
   same-family audit policy chosen by the user.
 

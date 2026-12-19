@@ -33,7 +33,7 @@ orderings, and shifts of the utility/forgetting trade-off. We use Unlearn-C to c
 controlled study on CIFAR-10 with a shared CIFAR-style ResNet-18 base model, three seeds, and six
 unlearning methods (FT, GA, RL, SalUn, SSD, and our SAU baseline). In our three-seed
 evaluation, clean and shifted audits diverge sharply: methods that achieve about 94\% clean RA
-and near-zero clean FA retain only 40--42\% RA over all 75 corruption conditions (base 40.7\%;
+and near-zero clean FA retain only about 41--42\% RA over all 75 corruption conditions (base 40.7\%;
 retrained reference 42.4\%), the
 clean and shifted RA method orderings are only weakly related in the six-method panel (pooled
 Spearman $0.08$; per-seed $-0.09$ to $0.37$), and the clean RA ranking would place an SAU that
@@ -58,7 +58,8 @@ addressed at low cost, not as a new optimization primitive. SAU is stable at lr 
 lr-$0.01$ run diverges) and improves the shifted trade-off: clean RA 92.0\% and clean FA 3.3\%
 versus 65.8\% all-condition shifted RA, about 24 points above the best shifted-RA baseline. Its
 clean RA is lower and its clean FA is nonzero, so a strict clean audit would reject it; the clean
-ranking would miss the method that is best under shift.
+ranking would miss the method that is best under shift. SAU is a same-corruption-family,
+seed-0-selected baseline.
 
 Our contributions are:
 \begin{itemize}

@@ -1,0 +1,217 @@
+{
+  "audit_skill": "citation-audit",
+  "verdict": "WARN",
+  "reason_code": "preprint_metadata_upgrades",
+  "summary": "All 25 cited works exist, are cited, and have supported contexts; five cited arXiv records have newer published versions, retained intentionally.",
+  "audited_input_hashes": {
+    "main.tex": "sha256:9b26643044533dcdc7f2c58edde14fc6684671e6ce3cc9c41847cff05883194e",
+    "main.bib": "sha256:caef47df72f94699e8334c0f9edf02cf58d938b0d3fc3cb41ef0d5781737efd5",
+    "sec/abstract.tex": "sha256:26b125fb3edc5310b6e1444b9d5efdd7846e2a7eb7b9d91ffa8944eacace4d7b",
+    "sec/intro.tex": "sha256:b777ac12dd525039569405b60a82c31c1474decee60bc94276bba239584597d9",
+    "sec/related.tex": "sha256:25ab0d404b4c8cc7e36edd3b833bdbb3740eb2d7e70f3d48c1052f9bf9d5d681",
+    "sec/method.tex": "sha256:8e977a9d346e3a3f172bbc786fcaf11cc4994fbea14023d216204f13dab352e4",
+    "sec/experiments.tex": "sha256:6ffd65d3cd06ea55effc234c666f32b156e36e81fcbefeb198e64a9c3a57a66f",
+    "sec/conclusion.tex": "sha256:9228b54fc3af2a6d4d28dcc92f5c9f86043dd864e539fccdcb316916cba3607a",
+    "sec/appendix.tex": "sha256:7cc0ea38667606f6a35a8ae888dc9893e89751d93ab5d58321f4d75b880d9e1f",
+    "tab_delta_all.tex": "sha256:1fe97fa8f0e53d87a7abdcc6441e8ecbf73bfe270e5df31f4b9a1153bee81091",
+    "tab_delta_sev5.tex": "sha256:0cb9a02d28da64dc64e61012869a63d95cbb42ccb4e984c8e8129a62bfcc8f45",
+    "tab_full_fa.tex": "sha256:75978247f2e5411c630fef6c5fe7ba985dce9f62d36e2ee37f2517219927e2e0",
+    "tab_full_mia.tex": "sha256:bdf9e02e69860c22ca0495d4dadbdb79eb305d1d71eff98bb09f1988d68032f0",
+    "tab_full_ra.tex": "sha256:8fc52c90b2af66a4a76d0c19819133aa1e2bc99edf8283a808131b0e883b6af9",
+    "tab_main_all.tex": "sha256:8c7eb661771080efb63e78a1db8492479310cd29c516591e025915cbc4c39c5e",
+    "tab_main_sev5.tex": "sha256:c629188b582b0d3d34e06ab7818f5ce6598323f147703dfb33469cc05cf6f1f1",
+    "tab_per_corruption_fa.tex": "sha256:09b5b1d1a4d1850a53df2226b33c8b4ccfeb51e6a707218ce6ca8cc22fbc9dfc",
+    "tab_per_corruption_mia.tex": "sha256:93bb98d41b8dba7c5ca4c7f28a916a4aaea2af00115618c7a62d434f041d0379",
+    "tab_per_corruption_mia_entropy.tex": "sha256:1a99a10df2f9457512573d1e96f173c38e8920a99d7b91290a8a464c2468d94b",
+    "tab_per_corruption_ra.tex": "sha256:97a44a65bde47343995a796326d1be8b1ad6d54d4f6498c98f9b093c47c37360",
+    "tab_rank_all.tex": "sha256:68ce00b40908d52571b6e0c3979d0a626fb01d4afe870c4ec7f85026ec13fd8c",
+    "tab_rank_sev5.tex": "sha256:ff3bfc35d85fc17f80c6216f39f5bc90d3f2a47363ece7b83923b250572517a6",
+    "tab_sau_ablation.tex": "sha256:a25093cfe1b919164b972b881aac24eeb895d6463e607d082ce2ec2fa5dffb06",
+    "tab_severity_fa.tex": "sha256:594c2387d41a5572a174ccbd2877d1e5f0e753f0a1213117d49e4012ca703aa1",
+    "tab_severity_mia.tex": "sha256:6cf0b47485d27b032fd36b13807e393b48902a19fa6d1568c161e686f67b583c",
+    "tab_severity_mia_entropy.tex": "sha256:acc4c212799fd271a50bd34a7082a1edd7ff03887244de9e35d34ba2a82f6b5d",
+    "tab_severity_ra.tex": "sha256:ad5ec98f8e0b0b44a39d2119a6f933c311d10e9db50d5475891c8780d1944358",
+    "tab_stability.tex": "sha256:4384229db8f4d7364a87580cac54eabdb6f04892ae401dc5a214176eddf3c21b"
+  },
+  "trace_path": ".aris/traces/citation-audit/20261219_final/",
+  "thread_id": "02b68b5d-ceb0-41ec-a777-479336e7286a",
+  "executor_model": "deepseek-flash",
+  "executor_family": "deepseek",
+  "reviewer_model": "deepseek-subagent (fresh same-family fallback)",
+  "reviewer_family": "deepseek",
+  "review_independence": "same-family",
+  "acceptance_status": "provisional",
+  "reviewer_reasoning": "default",
+  "generated_at": "2026-12-19T15:55:48.253456Z",
+  "details": {
+    "total_entries": 25,
+    "counts": {
+      "KEEP": 20,
+      "FIX": 5,
+      "REPLACE": 0,
+      "REMOVE": 0
+    },
+    "per_entry": [
+      {
+        "key": "allouah2024utility",
+        "verdict": "FIX",
+        "axis_failures": [
+          "METADATA"
+        ],
+        "note": "cited arXiv record; a published version now exists, retained intentionally for consistency with the verified arXiv metadata"
+      },
+      {
+        "key": "andreou2026supreme",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "bourtoule2021machine",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "demin2025group",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "fan2024salun",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "foster2024ssd",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "fu2026revisiting",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "golatkar2020eternal",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "guo2026robust",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "habbati2026gradient",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "he2016deep",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "he2025natural",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "hendrycks2019benchmarking",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "krizhevsky2009learning",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "luong2026shift",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "mavrothalassitis2025ascent",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "mozafari2025subtract",
+        "verdict": "FIX",
+        "axis_failures": [
+          "METADATA"
+        ],
+        "note": "cited arXiv record; a published version now exists, retained intentionally for consistency with the verified arXiv metadata"
+      },
+      {
+        "key": "rinberg2026easydata",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "schoepf2024adaptive",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "shen2025streaming",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "shokri2017membership",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "sula2024silver",
+        "verdict": "FIX",
+        "axis_failures": [
+          "METADATA"
+        ],
+        "note": "cited arXiv record; a published version now exists, retained intentionally for consistency with the verified arXiv metadata"
+      },
+      {
+        "key": "tang2025apollo",
+        "verdict": "KEEP",
+        "axis_failures": [],
+        "note": "verified; context supported"
+      },
+      {
+        "key": "tran2025fairness",
+        "verdict": "FIX",
+        "axis_failures": [
+          "METADATA"
+        ],
+        "note": "cited arXiv record; a published version now exists, retained intentionally for consistency with the verified arXiv metadata"
+      },
+      {
+        "key": "yu2025impossibility",
+        "verdict": "FIX",
+        "axis_failures": [
+          "METADATA"
+        ],
+        "note": "cited arXiv record; a published version now exists, retained intentionally for consistency with the verified arXiv metadata"
+      }
+    ]
+  }
+}
