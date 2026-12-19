@@ -1,0 +1,27 @@
+\begin{table*}[t]
+\centering
+\caption{Per-corruption forgotten-class accuracy (FA) at severity 5. Mean$\pm$std over three seeds.}
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{lcccccccc}
+\toprule
+Corruption & Base & Retrain & FT & GA & RL & SSD & SalUn & SAU (ours) \\
+\midrule
+brightness & 93.6$\pm$1.9 & 0.0$\pm$0.0 & 67.8$\pm$1.7 & 9.9$\pm$2.8 & 0.0$\pm$0.0 & 0.5$\pm$0.8 & 0.0$\pm$0.0 & 1.5$\pm$0.8 \\
+contrast & 30.6$\pm$31.7 & 0.0$\pm$0.0 & 0.5$\pm$0.8 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+defocus\_blur & 29.0$\pm$38.5 & 0.0$\pm$0.0 & 0.0$\pm$0.1 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+elastic\_transform & 17.8$\pm$5.1 & 0.0$\pm$0.0 & 5.6$\pm$1.4 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+fog & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+frost & 73.0$\pm$5.7 & 0.0$\pm$0.0 & 37.5$\pm$1.1 & 0.8$\pm$0.0 & 0.0$\pm$0.0 & 0.1$\pm$0.2 & 0.0$\pm$0.0 & 0.6$\pm$0.4 \\
+gaussian\_noise & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+glass\_blur & 34.5$\pm$26.0 & 0.0$\pm$0.0 & 2.5$\pm$2.7 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+impulse\_noise & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+jpeg\_compression & 75.7$\pm$2.1 & 0.0$\pm$0.0 & 39.7$\pm$1.6 & 0.3$\pm$0.3 & 0.0$\pm$0.0 & 0.1$\pm$0.1 & 0.0$\pm$0.0 & 0.4$\pm$0.2 \\
+motion\_blur & 35.2$\pm$9.4 & 0.0$\pm$0.0 & 9.3$\pm$5.0 & 0.5$\pm$0.3 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.1 \\
+pixelate & 13.6$\pm$7.1 & 0.0$\pm$0.0 & 3.0$\pm$3.2 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+shot\_noise & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 & 0.0$\pm$0.0 \\
+snow & 81.0$\pm$5.0 & 0.0$\pm$0.0 & 47.9$\pm$2.3 & 2.0$\pm$0.7 & 0.0$\pm$0.0 & 0.1$\pm$0.1 & 0.0$\pm$0.0 & 0.4$\pm$0.3 \\
+zoom\_blur & 74.7$\pm$2.1 & 0.0$\pm$0.0 & 40.8$\pm$4.4 & 1.0$\pm$0.4 & 0.0$\pm$0.0 & 0.1$\pm$0.2 & 0.0$\pm$0.0 & 2.1$\pm$1.4 \\
+\bottomrule
+\end{tabular}
+\end{table*}

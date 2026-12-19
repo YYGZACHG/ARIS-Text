@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Clean-to-shift changes and RA gaps to the retrained reference. RA/FA in percentage points; MIA in AUROC. Negative $\Delta$RA means a loss under shift; positive $\Delta$FA/$\Delta$MIA means more residual leakage. The last two columns are RA gaps (method minus Retrain); a positive RA gap means higher retained accuracy than Retrain.}
+\label{tab:delta_sev5}
+\small
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{lccccc}
+\toprule
+Method & $\Delta$RA & $\Delta$FA & $\Delta$MIA & Clean RA gap & Shift RA gap \\
+\midrule
+FT & 65.4 & -60.4 & -0.1 & -0.1 & -0.8 \\
+GA & 58.9 & -5.6 & -0.0 & -7.4 & -1.5 \\
+RL & 64.9 & 0.0 & -0.0 & -0.7 & -0.8 \\
+SSD & 66.2 & -0.3 & -0.1 & 0.1 & -1.3 \\
+SalUn & 65.9 & 0.0 & -0.0 & -0.1 & -1.2 \\
+SAU (ours) & 44.9 & -3.0 & -0.0 & -2.7 & 17.2 \\
+\bottomrule
+\end{tabular}
+\end{table}

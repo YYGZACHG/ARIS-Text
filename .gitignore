@@ -1,0 +1,10 @@
+.venv/
+data/
+checkpoints/
+logs/
+TinyTeX/
+tools/MinGit/
+refs/
+.cache/
+*.pyc
+__pycache__/

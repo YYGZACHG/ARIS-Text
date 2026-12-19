@@ -1,0 +1,99 @@
+{
+  "clean": {
+    "acc_all": 0.8321999907493591,
+    "retain_acc": 0.9201111197471619,
+    "forget_acc": 0.04100000113248825,
+    "mia_loss": 0.5426145,
+    "mia_entropy": 0.48816399999999993,
+    "mia_msp": 0.487558
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.24789999425411224,
+        "retain_acc": 0.2754444479942322,
+        "forget_acc": 0.0,
+        "mia_loss": 0.48892,
+        "mia_entropy": 0.477308,
+        "mia_msp": 0.471881
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.35569998621940613,
+        "retain_acc": 0.3952222168445587,
+        "forget_acc": 0.0,
+        "mia_loss": 0.495345,
+        "mia_entropy": 0.497038,
+        "mia_msp": 0.496418
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.5906000137329102,
+        "retain_acc": 0.6557777523994446,
+        "forget_acc": 0.004000000189989805,
+        "mia_loss": 0.517554,
+        "mia_entropy": 0.481852,
+        "mia_msp": 0.48395900000000003
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.23420000076293945,
+        "retain_acc": 0.2602222263813019,
+        "forget_acc": 0.0,
+        "mia_loss": 0.490151,
+        "mia_entropy": 0.519952,
+        "mia_msp": 0.5240225
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.4999000132083893,
+        "retain_acc": 0.554888904094696,
+        "forget_acc": 0.004999999888241291,
+        "mia_loss": 0.49209099999999995,
+        "mia_entropy": 0.5051570000000001,
+        "mia_msp": 0.507546
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.4283111095428467,
+    "forget_acc": 0.0018000000156462193,
+    "mia_loss": 0.4968121999999999,
+    "mia_entropy": 0.4962614,
+    "mia_msp": 0.4967653
+  },
+  "mean_sev5": {
+    "retain_acc": 0.4283111095428467,
+    "forget_acc": 0.0018000000156462193,
+    "mia_loss": 0.4968121999999999,
+    "mia_entropy": 0.4962614,
+    "mia_msp": 0.4967653
+  },
+  "ckpt": "checkpoints\\sau_lr001_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "sau",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\sau_lr001_seed0.pt",
+    "epochs": 10,
+    "lr": 0.001,
+    "batch_size": 128,
+    "num_workers": 0,
+    "grad_clip": 1.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 0.1,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 10.019967794418335
+}

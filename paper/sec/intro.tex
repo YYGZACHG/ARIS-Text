@@ -1,0 +1,77 @@
+\section{Introduction}
+
+Machine unlearning asks a trained model to remove the influence of designated training data
+while preserving utility on the remaining data \cite{bourtoule2021machine,golatkar2020eternal}.
+It is a core mechanism for privacy regulations, data correction, and content removal, and a
+large family of approximate methods now exists, including fine-tuning and gradient-ascent
+baselines, random labeling, weight-saliency methods such as SalUn, and Fisher-based dampening
+such as SSD \cite{golatkar2020eternal,fan2024salun,foster2024ssd}. These methods
+are typically evaluated on clean, in-distribution data with three quantities: retained-class
+accuracy, forgotten-class accuracy, and a membership-inference audit on the forget set
+\cite{shokri2017membership,fan2024salun,foster2024ssd}.
+
+This evaluation protocol rests on an untested assumption: that the audit remains meaningful when
+the released model encounters a different input distribution. Deployed image classifiers see
+noise, blur, weather, and compression artifacts routinely, and these corruptions can change
+predictions substantially \cite{hendrycks2019benchmarking}. A model can pass a clean audit yet
+behave differently under such shifts. For privacy, residual membership signals may reappear; for
+utility, retained accuracy may collapse. Recent work studies robustness of unlearning under
+\emph{adversarial} perturbations \cite{tran2025fairness}, fairness with non-uniform forget sets
+\cite{demin2025group}, shifts in which data are deleted \cite{allouah2024utility,guo2026robust},
+corrupted training data \cite{mozafari2025subtract}, and streaming deletion
+\cite{shen2025streaming}. More generally, retrain equivalence itself is difficult to attain and
+verify \cite{yu2025impossibility}. To our knowledge, however, the behavior of image-unlearning
+methods under \emph{natural test-time corruptions} has not been systematically characterized.
+
+We introduce \emph{Unlearn-C}, an evaluation protocol that places machine unlearning under a
+standardized natural-corruption shift. Unlearn-C reports retained accuracy, forgotten-class
+accuracy, and membership-inference AUROC on clean data and on the 15 corruptions and 5 severities
+of CIFAR-10-C \cite{hendrycks2019benchmarking}, with a deletion-consistent model retrained from
+scratch on the retained classes as the reference. It further summarizes the audit with
+per-corruption and per-severity profiles, rank correlations between clean and shifted method
+orderings, and shifts of the utility/forgetting trade-off. We use Unlearn-C to conduct a
+controlled study on CIFAR-10 with a shared CIFAR-style ResNet-18 base model, three seeds, and six
+unlearning methods (FT, GA, RL, SalUn, SSD, and our SAU baseline). In our three-seed
+evaluation, clean and shifted audits diverge sharply: methods that achieve about 94\% clean RA
+and near-zero clean FA retain only 40--42\% RA over all 75 corruption conditions (base 40.7\%;
+retrained reference 42.4\%), the
+clean and shifted RA method orderings are only weakly related in the six-method panel (pooled
+Spearman $0.08$; per-seed $-0.09$ to $0.37$), and the clean RA ranking would place an SAU that
+reaches 65.8\% shifted RA below RL/SalUn/SSD, which it outperforms by more than 20 points in
+shifted RA. Forgetting accuracy remains low across shift for the successful methods, and the
+threshold MIA is weak.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/framework.pdf}
+\caption{The Unlearn-C protocol. All unlearning methods start from the same seed-specific base
+model and are audited both on clean test data and on a fixed 15-corruption, 5-severity grid. A
+retrained model that never observes the forget class provides the deletion-consistent reference.}
+\label{fig:framework}
+\end{figure}
+
+We also test \emph{Shift-Aware Unlearning} (SAU), a deliberately simple baseline that adds
+corruption-augmented retained data, a clean/corrupted consistency loss, and a forget-set gradient
+ascent term. SAU's ingredients are familiar \cite{golatkar2020eternal,hendrycks2019benchmarking};
+we position it as an actionable baseline that tests whether the audit's diagnosis can be
+addressed at low cost, not as a new optimization primitive. SAU is stable at lr $0.001$ (an
+lr-$0.01$ run diverges) and improves the shifted trade-off: clean RA 92.0\% and clean FA 3.3\%
+versus 65.8\% all-condition shifted RA, about 24 points above the best shifted-RA baseline. Its
+clean RA is lower and its clean FA is nonzero, so a strict clean audit would reject it; the clean
+ranking would miss the method that is best under shift.
+
+Our contributions are:
+\begin{itemize}
+\item A natural-corruption evaluation protocol for image unlearning that jointly reports retained
+utility, residual forgetting, and membership inference, across all 15 CIFAR-10-C corruption types
+and 5 severities, against a deletion-consistent retrained reference.
+\item A controlled empirical study with three seeds, six unlearning methods, and two reference
+models, including per-corruption profiles, clean--shift rank correlations, and trade-off shifts.
+\item A simple shift-aware baseline (SAU) and component ablations that test whether the observed
+failure modes are actionable; negative outcomes are reported as such.
+\end{itemize}
+
+The rest of the paper is organized as follows. Section~\ref{sec:related} reviews unlearning
+methods, their evaluation, and robustness under distribution shift. Section~\ref{sec:method}
+defines Unlearn-C, SAU, and the baselines. Section~\ref{sec:experiments} reports the controlled
+experiments, and Section~\ref{sec:conclusion} discusses limitations and implications.

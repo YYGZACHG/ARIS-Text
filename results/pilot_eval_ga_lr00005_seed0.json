@@ -1,0 +1,99 @@
+{
+  "clean": {
+    "acc_all": 0.7914000153541565,
+    "retain_acc": 0.8727777600288391,
+    "forget_acc": 0.05900000035762787,
+    "mia_loss": 0.5383020000000001,
+    "mia_entropy": 0.478434,
+    "mia_msp": 0.47934600000000005
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.11079999804496765,
+        "retain_acc": 0.12311111390590668,
+        "forget_acc": 0.0,
+        "mia_loss": 0.537398,
+        "mia_entropy": 0.483659,
+        "mia_msp": 0.48506299999999997
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.11599999666213989,
+        "retain_acc": 0.12888889014720917,
+        "forget_acc": 0.0,
+        "mia_loss": 0.504351,
+        "mia_entropy": 0.504764,
+        "mia_msp": 0.505861
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.47540000081062317,
+        "retain_acc": 0.5256666541099548,
+        "forget_acc": 0.023000000044703484,
+        "mia_loss": 0.533119,
+        "mia_entropy": 0.44720799999999994,
+        "mia_msp": 0.451294
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.13359999656677246,
+        "retain_acc": 0.14844444394111633,
+        "forget_acc": 0.0,
+        "mia_loss": 0.497487,
+        "mia_entropy": 0.503275,
+        "mia_msp": 0.5036755
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.2775000035762787,
+        "retain_acc": 0.308222234249115,
+        "forget_acc": 0.0010000000474974513,
+        "mia_loss": 0.48987400000000003,
+        "mia_entropy": 0.5117929999999999,
+        "mia_msp": 0.512227
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.2468666672706604,
+    "forget_acc": 0.004800000018440187,
+    "mia_loss": 0.5124458,
+    "mia_entropy": 0.49013979999999996,
+    "mia_msp": 0.49162409999999995
+  },
+  "mean_sev5": {
+    "retain_acc": 0.2468666672706604,
+    "forget_acc": 0.004800000018440187,
+    "mia_loss": 0.5124458,
+    "mia_entropy": 0.49013979999999996,
+    "mia_msp": 0.49162409999999995
+  },
+  "ckpt": "checkpoints\\ga_lr00005_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "ga",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\ga_lr00005_seed0.pt",
+    "epochs": 10,
+    "lr": 0.0005,
+    "batch_size": 256,
+    "num_workers": 0,
+    "grad_clip": 1.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 9.686289310455322
+}

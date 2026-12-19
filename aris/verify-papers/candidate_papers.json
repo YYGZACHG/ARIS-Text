@@ -1,0 +1,20 @@
+[
+  {"id": "p1", "arxiv_id": "1912.03817", "doi": null, "title": "Machine Unlearning"},
+  {"id": "p2", "arxiv_id": "1911.04933", "doi": null, "title": "Eternal Sunshine of the Spotless Net: Selective Forgetting in Deep Networks"},
+  {"id": "p3", "arxiv_id": "2310.12508", "doi": null, "title": "SalUn: Empowering Machine Unlearning via Gradient-based Weight Saliency in Both Image Classification and Generation"},
+  {"id": "p4", "arxiv_id": "2308.07707", "doi": null, "title": "Fast Machine Unlearning Without Retraining Through Selective Synaptic Dampening"},
+  {"id": "p5", "arxiv_id": "2504.13610", "doi": null, "title": "Fairness and Robustness in Machine Unlearning"},
+  {"id": "p6", "arxiv_id": "2412.09119", "doi": null, "title": "The Utility and Complexity of in- and out-of-Distribution Machine Unlearning"},
+  {"id": "p7", "arxiv_id": "2601.06967", "doi": null, "title": "A Robust Certified Machine Unlearning Method Under Distribution Shift"},
+  {"id": "p8", "arxiv_id": "2605.01129", "doi": null, "title": "Revisiting Privacy Leakage in Machine Unlearning: Membership Inference Beyond the Forgotten Set"},
+  {"id": "p9", "arxiv_id": "2506.09923", "doi": null, "title": "Apollo: A Posteriori Label-Only Membership Inference Attack Towards Machine Unlearning"},
+  {"id": "p10", "arxiv_id": "2602.16400", "doi": null, "title": "Easy Data Unlearning Bench"},
+  {"id": "p11", "arxiv_id": "2606.00380", "doi": null, "title": "SUPREME: A Multi-GPU Framework for Reproducible Image Unlearning Method Evaluation"},
+  {"id": "p12", "arxiv_id": "2503.09330", "doi": null, "title": "Group-robust Machine Unlearning"},
+  {"id": "p13", "arxiv_id": "2405.15495", "doi": null, "title": "Towards Natural Machine Unlearning"},
+  {"id": "p14", "arxiv_id": "2607.21353", "doi": null, "title": "Gradient Concentration, Not Weight Saliency, Explains Representation-Level Class Unlearning"},
+  {"id": "p15", "arxiv_id": "1903.12261", "doi": null, "title": "Benchmarking Neural Network Robustness to Common Corruptions and Perturbations"},
+  {"id": "p16", "arxiv_id": "2511.18660", "doi": null, "title": "Subtract the Corruption: Training-Data-Free Corrective Machine Unlearning using Task Arithmetic"},
+  {"id": "p17", "arxiv_id": "2407.00866", "doi": null, "title": "Silver Linings in the Shadows: Harnessing Membership Inference for Machine Unlearning"},
+  {"id": "p18", "arxiv_id": "2402.10098", "doi": null, "title": "Parameter-tuning-free data entry error unlearning with adaptive selective synaptic dampening"}
+]

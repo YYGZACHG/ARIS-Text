@@ -1,0 +1,15 @@
+# Python 3.11, CUDA 11.8
+# Install torch/torchvision from the PyTorch cu118 index, then the rest:
+#   pip install torch==2.5.1+cu118 torchvision==0.20.1+cu118 --index-url https://download.pytorch.org/whl/cu118
+#   pip install -r requirements.txt
+torch==2.5.1+cu118
+torchvision==0.20.1+cu118
+numpy==1.26.4
+scipy==1.17.1
+scikit-learn==1.9.1
+scikit-image==0.26.0
+imagecorruptions==1.1.2
+matplotlib==3.8.3
+pandas==2.2.3
+pillow==10.2.0
+tqdm==4.70.2

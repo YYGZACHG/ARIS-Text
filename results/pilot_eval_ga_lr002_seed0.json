@@ -1,0 +1,99 @@
+{
+  "clean": {
+    "acc_all": 0.5925999879837036,
+    "retain_acc": 0.657444417476654,
+    "forget_acc": 0.008999999612569809,
+    "mia_loss": 0.4993565,
+    "mia_entropy": 0.517108,
+    "mia_msp": 0.5177815
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.10000000149011612,
+        "retain_acc": 0.1111111119389534,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5130054999999999,
+        "mia_entropy": 0.48444999999999994,
+        "mia_msp": 0.4933555
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.12849999964237213,
+        "retain_acc": 0.1420000046491623,
+        "forget_acc": 0.007000000216066837,
+        "mia_loss": 0.4850209999999999,
+        "mia_entropy": 0.5141749999999999,
+        "mia_msp": 0.5136620000000001
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.36309999227523804,
+        "retain_acc": 0.40344443917274475,
+        "forget_acc": 0.0,
+        "mia_loss": 0.524145,
+        "mia_entropy": 0.477669,
+        "mia_msp": 0.4789945
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.11379999667406082,
+        "retain_acc": 0.12644444406032562,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5034514999999999,
+        "mia_entropy": 0.495721,
+        "mia_msp": 0.49505049999999995
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.1988999992609024,
+        "retain_acc": 0.22100000083446503,
+        "forget_acc": 0.0,
+        "mia_loss": 0.497132,
+        "mia_entropy": 0.508207,
+        "mia_msp": 0.5073245
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.20080000013113022,
+    "forget_acc": 0.0014000000432133675,
+    "mia_loss": 0.504551,
+    "mia_entropy": 0.4960444,
+    "mia_msp": 0.49767740000000005
+  },
+  "mean_sev5": {
+    "retain_acc": 0.20080000013113022,
+    "forget_acc": 0.0014000000432133675,
+    "mia_loss": 0.504551,
+    "mia_entropy": 0.4960444,
+    "mia_msp": 0.49767740000000005
+  },
+  "ckpt": "checkpoints\\ga_lr002_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "ga",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\ga_lr002_seed0.pt",
+    "epochs": 10,
+    "lr": 0.002,
+    "batch_size": 256,
+    "num_workers": 0,
+    "grad_clip": 1.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 9.748166561126709
+}

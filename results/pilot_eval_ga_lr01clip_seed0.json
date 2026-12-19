@@ -1,0 +1,99 @@
+{
+  "clean": {
+    "acc_all": 0.17249999940395355,
+    "retain_acc": 0.19166666269302368,
+    "forget_acc": 0.0,
+    "mia_loss": 0.513551,
+    "mia_entropy": 0.48636749999999995,
+    "mia_msp": 0.4951789999999999
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.10000000149011612,
+        "retain_acc": 0.1111111119389534,
+        "forget_acc": 0.0,
+        "mia_loss": 0.52928,
+        "mia_entropy": 0.476279,
+        "mia_msp": 0.5
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.13570000231266022,
+        "retain_acc": 0.15077777206897736,
+        "forget_acc": 0.0,
+        "mia_loss": 0.50195,
+        "mia_entropy": 0.4924075,
+        "mia_msp": 0.49719349999999995
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.1136000007390976,
+        "retain_acc": 0.12622222304344177,
+        "forget_acc": 0.0,
+        "mia_loss": 0.4939005000000001,
+        "mia_entropy": 0.5016265,
+        "mia_msp": 0.49999199999999994
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.10040000081062317,
+        "retain_acc": 0.1115555539727211,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5158835,
+        "mia_entropy": 0.48218849999999996,
+        "mia_msp": 0.5076775
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.14110000431537628,
+        "retain_acc": 0.1567777842283249,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5028305000000001,
+        "mia_entropy": 0.4965185,
+        "mia_msp": 0.505524
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.1312888890504837,
+    "forget_acc": 0.0,
+    "mia_loss": 0.5087689,
+    "mia_entropy": 0.489804,
+    "mia_msp": 0.5020773999999999
+  },
+  "mean_sev5": {
+    "retain_acc": 0.1312888890504837,
+    "forget_acc": 0.0,
+    "mia_loss": 0.5087689,
+    "mia_entropy": 0.489804,
+    "mia_msp": 0.5020773999999999
+  },
+  "ckpt": "checkpoints\\ga_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "ga",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\ga_seed0.pt",
+    "epochs": 10,
+    "lr": 0.01,
+    "batch_size": 256,
+    "num_workers": 0,
+    "grad_clip": 1.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 9.71949028968811
+}

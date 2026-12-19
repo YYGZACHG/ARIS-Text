@@ -1,0 +1,68 @@
+\clearpage
+\onecolumn
+\appendix
+
+\section{Additional Experimental Details}
+\label{sec:appendix}
+
+\paragraph{Corruption generation.}
+We use the official \texttt{imagecorruptions} implementation of the CIFAR-10-C corruptions
+\cite{hendrycks2019benchmarking} to generate the 15 corruption types
+(\texttt{gaussian\_noise}, \texttt{shot\_noise}, \texttt{impulse\_noise},
+\texttt{defocus\_blur}, \texttt{glass\_blur}, \texttt{motion\_blur}, \texttt{zoom\_blur},
+\texttt{snow}, \texttt{frost}, \texttt{fog}, \texttt{brightness}, \texttt{contrast},
+\texttt{elastic\_transform}, \texttt{pixelate}, \texttt{jpeg\_compression}) at severities 1--5.
+Each corruption/severity condition is generated with a fixed seed and cached; the same arrays are
+used for every model. The forget-train membership subset is generated with the same functions
+and severities.
+
+\paragraph{MIA details.}
+The membership-inference audit uses a fixed set of 1,000 class-$c$ training samples as members and
+1,000 class-$c$ test samples as nonmembers. We report two threshold scores: negative
+cross-entropy and negative predictive entropy. AUROC is computed between the two score
+distributions. Clean and corrupted MIA use the same member/nonmember sets; both are passed through
+the same corruption condition.
+
+\paragraph{Reproducibility.}
+All experiments run on a single 4\,GB GPU with PyTorch. Code, configuration files, cached result
+JSONs, and the scripts that generated every table and figure are released with the paper. The
+checkpoint and corruption-array sizes are documented in the repository README; the raw results
+contain every clean, per-corruption, and per-severity metric.
+
+\input{tab_stability}
+
+\paragraph{Pilot versus final grid.} The shift columns of the GA and SAU rows in the stability
+table are pilot evaluations on the five hard corruptions at severity 5 used to select stable
+learning rates. They are not directly comparable to the full 15$\times$5 aggregates in the main
+table, which use the same selected settings on all 75 conditions and three seeds.
+
+\clearpage
+\section{Per-corruption results at severity 5}
+\label{sec:appendix_per_corruption}
+\input{tab_per_corruption_ra}
+\clearpage
+\input{tab_per_corruption_fa}
+\clearpage
+\input{tab_per_corruption_mia}
+\clearpage
+\input{tab_per_corruption_mia_entropy}
+
+\clearpage
+\section{Severity profiles}
+\label{sec:appendix_severity}
+\input{tab_severity_ra}
+\clearpage
+\input{tab_severity_fa}
+\clearpage
+\input{tab_severity_mia}
+\clearpage
+\input{tab_severity_mia_entropy}
+
+\clearpage
+\section{Complete per-corruption, per-severity results}
+\label{sec:appendix_full}
+\input{tab_full_ra}
+\clearpage
+\input{tab_full_fa}
+\clearpage
+\input{tab_full_mia}

@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering
+\caption{Optimization stability of ascent-based unlearning (seed 0, five hard corruptions at
+severity 5). The main table uses the last GA row and the stable SAU setting.}
+\label{tab:stability}
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccccc}
+\toprule
+Method & setting & clean RA & clean FA & shift RA & status \\
+\midrule
+GA & lr $0.01$, no clip & -- & -- & -- & NaN at epoch 3 \\
+GA & lr $0.01$, clip $1.0$ & 19.17 & 0.00 & 13.13 & utility collapse \\
+GA & lr $0.002$, clip $1.0$ & 65.74 & 0.90 & 20.08 & finite \\
+GA & lr $0.001$, clip $1.0$ & 81.44 & 3.00 & 22.82 & finite \\
+GA & lr $0.0005$, clip $1.0$ & 87.28 & 5.90 & 24.69 & main GA \\
+SAU & lr $0.01$, $\lambda_f=0.1$ & -- & -- & -- & NaN at epoch 3 \\
+SAU & lr $0.001$, $\lambda_f=0.1$ & 92.01 & 4.10 & 42.83 & stable SAU \\
+\bottomrule
+\end{tabular}
+\end{table}

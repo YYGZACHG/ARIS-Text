@@ -1,0 +1,99 @@
+{
+  "clean": {
+    "acc_all": 0.8486999869346619,
+    "retain_acc": 0.9430000185966492,
+    "forget_acc": 0.0,
+    "mia_loss": 0.5283180000000001,
+    "mia_entropy": 0.457951,
+    "mia_msp": 0.471565
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.1080000028014183,
+        "retain_acc": 0.11999999731779099,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5072375,
+        "mia_entropy": 0.503573,
+        "mia_msp": 0.5077305000000001
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.1527000069618225,
+        "retain_acc": 0.16966666281223297,
+        "forget_acc": 0.0,
+        "mia_loss": 0.492599,
+        "mia_entropy": 0.488438,
+        "mia_msp": 0.49054050000000005
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.5016000270843506,
+        "retain_acc": 0.5573333501815796,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49863749999999996,
+        "mia_entropy": 0.492735,
+        "mia_msp": 0.49450849999999996
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.1316000074148178,
+        "retain_acc": 0.14622221887111664,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49540199999999995,
+        "mia_entropy": 0.4918375,
+        "mia_msp": 0.4918365
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.32260000705718994,
+        "retain_acc": 0.3584444522857666,
+        "forget_acc": 0.0,
+        "mia_loss": 0.482738,
+        "mia_entropy": 0.501149,
+        "mia_msp": 0.4960725
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.2703333362936974,
+    "forget_acc": 0.0,
+    "mia_loss": 0.49532279999999995,
+    "mia_entropy": 0.49554649999999995,
+    "mia_msp": 0.49613770000000007
+  },
+  "mean_sev5": {
+    "retain_acc": 0.2703333362936974,
+    "forget_acc": 0.0,
+    "mia_loss": 0.49532279999999995,
+    "mia_entropy": 0.49554649999999995,
+    "mia_msp": 0.49613770000000007
+  },
+  "ckpt": "checkpoints\\salun_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "salun",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\salun_seed0.pt",
+    "epochs": 10,
+    "lr": 0.013,
+    "batch_size": 256,
+    "num_workers": 0,
+    "grad_clip": 0.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 9.743390321731567
+}

@@ -1,0 +1,679 @@
+{
+  "clean": {
+    "acc_all": 0.8532999753952026,
+    "retain_acc": 0.9481111168861389,
+    "forget_acc": 0.0,
+    "mia_loss": 0.5602465,
+    "mia_entropy": 0.447405,
+    "mia_msp": 0.45302
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "1": {
+        "acc_all": 0.3817000091075897,
+        "retain_acc": 0.42411109805107117,
+        "forget_acc": 0.0,
+        "mia_loss": 0.519713,
+        "mia_entropy": 0.487247,
+        "mia_msp": 0.48559349999999996
+      },
+      "2": {
+        "acc_all": 0.2037999927997589,
+        "retain_acc": 0.22644443809986115,
+        "forget_acc": 0.0,
+        "mia_loss": 0.525163,
+        "mia_entropy": 0.474959,
+        "mia_msp": 0.47453249999999997
+      },
+      "3": {
+        "acc_all": 0.1282999962568283,
+        "retain_acc": 0.14255554974079132,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5211885,
+        "mia_entropy": 0.4827429999999999,
+        "mia_msp": 0.4842775
+      },
+      "4": {
+        "acc_all": 0.10530000180006027,
+        "retain_acc": 0.11699999868869781,
+        "forget_acc": 0.0,
+        "mia_loss": 0.510916,
+        "mia_entropy": 0.49171000000000004,
+        "mia_msp": 0.492861
+      },
+      "5": {
+        "acc_all": 0.10040000081062317,
+        "retain_acc": 0.1115555539727211,
+        "forget_acc": 0.0,
+        "mia_loss": 0.507977,
+        "mia_entropy": 0.48104,
+        "mia_msp": 0.48034999999999994
+      }
+    },
+    "shot_noise": {
+      "1": {
+        "acc_all": 0.3873000144958496,
+        "retain_acc": 0.43033334612846375,
+        "forget_acc": 0.0,
+        "mia_loss": 0.507884,
+        "mia_entropy": 0.504034,
+        "mia_msp": 0.5057860000000001
+      },
+      "2": {
+        "acc_all": 0.20059999823570251,
+        "retain_acc": 0.22288888692855835,
+        "forget_acc": 0.0,
+        "mia_loss": 0.505472,
+        "mia_entropy": 0.49840199999999996,
+        "mia_msp": 0.5007925
+      },
+      "3": {
+        "acc_all": 0.13189999759197235,
+        "retain_acc": 0.146555557847023,
+        "forget_acc": 0.0,
+        "mia_loss": 0.508842,
+        "mia_entropy": 0.49042399999999997,
+        "mia_msp": 0.49088449999999995
+      },
+      "4": {
+        "acc_all": 0.10300000011920929,
+        "retain_acc": 0.11444444209337234,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5050985,
+        "mia_entropy": 0.494776,
+        "mia_msp": 0.4946385
+      },
+      "5": {
+        "acc_all": 0.10100000351667404,
+        "retain_acc": 0.11222222447395325,
+        "forget_acc": 0.0,
+        "mia_loss": 0.50756,
+        "mia_entropy": 0.48748800000000003,
+        "mia_msp": 0.48690599999999995
+      }
+    },
+    "impulse_noise": {
+      "1": {
+        "acc_all": 0.558899998664856,
+        "retain_acc": 0.6209999918937683,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5129634999999999,
+        "mia_entropy": 0.488975,
+        "mia_msp": 0.4886235
+      },
+      "2": {
+        "acc_all": 0.2897999882698059,
+        "retain_acc": 0.32199999690055847,
+        "forget_acc": 0.0,
+        "mia_loss": 0.514429,
+        "mia_entropy": 0.48912700000000003,
+        "mia_msp": 0.490602
+      },
+      "3": {
+        "acc_all": 0.15850000083446503,
+        "retain_acc": 0.1761111170053482,
+        "forget_acc": 0.0,
+        "mia_loss": 0.514501,
+        "mia_entropy": 0.48956299999999997,
+        "mia_msp": 0.49052100000000004
+      },
+      "4": {
+        "acc_all": 0.10400000214576721,
+        "retain_acc": 0.11555555462837219,
+        "forget_acc": 0.0,
+        "mia_loss": 0.509749,
+        "mia_entropy": 0.485876,
+        "mia_msp": 0.48550299999999996
+      },
+      "5": {
+        "acc_all": 0.10080000013113022,
+        "retain_acc": 0.1120000034570694,
+        "forget_acc": 0.0,
+        "mia_loss": 0.503993,
+        "mia_entropy": 0.487425,
+        "mia_msp": 0.486317
+      }
+    },
+    "defocus_blur": {
+      "1": {
+        "acc_all": 0.17409999668598175,
+        "retain_acc": 0.19344444572925568,
+        "forget_acc": 0.0,
+        "mia_loss": 0.495139,
+        "mia_entropy": 0.50197,
+        "mia_msp": 0.500883
+      },
+      "2": {
+        "acc_all": 0.17579999566078186,
+        "retain_acc": 0.195333331823349,
+        "forget_acc": 0.0,
+        "mia_loss": 0.483033,
+        "mia_entropy": 0.510992,
+        "mia_msp": 0.5060060000000001
+      },
+      "3": {
+        "acc_all": 0.17720000445842743,
+        "retain_acc": 0.19688889384269714,
+        "forget_acc": 0.0,
+        "mia_loss": 0.477125,
+        "mia_entropy": 0.522103,
+        "mia_msp": 0.518648
+      },
+      "4": {
+        "acc_all": 0.1647000014781952,
+        "retain_acc": 0.18299999833106995,
+        "forget_acc": 0.0,
+        "mia_loss": 0.47532300000000005,
+        "mia_entropy": 0.5234340000000001,
+        "mia_msp": 0.523285
+      },
+      "5": {
+        "acc_all": 0.15219999849796295,
+        "retain_acc": 0.16911111772060394,
+        "forget_acc": 0.0,
+        "mia_loss": 0.47784800000000005,
+        "mia_entropy": 0.519464,
+        "mia_msp": 0.522566
+      }
+    },
+    "glass_blur": {
+      "1": {
+        "acc_all": 0.31299999356269836,
+        "retain_acc": 0.347777783870697,
+        "forget_acc": 0.0,
+        "mia_loss": 0.500585,
+        "mia_entropy": 0.491639,
+        "mia_msp": 0.49570899999999996
+      },
+      "2": {
+        "acc_all": 0.16660000383853912,
+        "retain_acc": 0.18511110544204712,
+        "forget_acc": 0.0,
+        "mia_loss": 0.496225,
+        "mia_entropy": 0.503563,
+        "mia_msp": 0.50554
+      },
+      "3": {
+        "acc_all": 0.13899999856948853,
+        "retain_acc": 0.15444444119930267,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5163260000000001,
+        "mia_entropy": 0.472077,
+        "mia_msp": 0.468871
+      },
+      "4": {
+        "acc_all": 0.1363999992609024,
+        "retain_acc": 0.15155555307865143,
+        "forget_acc": 0.0,
+        "mia_loss": 0.506383,
+        "mia_entropy": 0.482533,
+        "mia_msp": 0.48406799999999994
+      },
+      "5": {
+        "acc_all": 0.1688999980688095,
+        "retain_acc": 0.18766666948795319,
+        "forget_acc": 0.0,
+        "mia_loss": 0.484782,
+        "mia_entropy": 0.506729,
+        "mia_msp": 0.497822
+      }
+    },
+    "motion_blur": {
+      "1": {
+        "acc_all": 0.46399998664855957,
+        "retain_acc": 0.5155555605888367,
+        "forget_acc": 0.0,
+        "mia_loss": 0.505147,
+        "mia_entropy": 0.49771299999999996,
+        "mia_msp": 0.5003029999999999
+      },
+      "2": {
+        "acc_all": 0.27410000562667847,
+        "retain_acc": 0.3045555651187897,
+        "forget_acc": 0.0,
+        "mia_loss": 0.504319,
+        "mia_entropy": 0.49643,
+        "mia_msp": 0.498042
+      },
+      "3": {
+        "acc_all": 0.19300000369548798,
+        "retain_acc": 0.21444444358348846,
+        "forget_acc": 0.0,
+        "mia_loss": 0.493406,
+        "mia_entropy": 0.503472,
+        "mia_msp": 0.503067
+      },
+      "4": {
+        "acc_all": 0.1662999987602234,
+        "retain_acc": 0.18477778136730194,
+        "forget_acc": 0.0,
+        "mia_loss": 0.492545,
+        "mia_entropy": 0.5177959999999999,
+        "mia_msp": 0.525795
+      },
+      "5": {
+        "acc_all": 0.16210000216960907,
+        "retain_acc": 0.1801111102104187,
+        "forget_acc": 0.0,
+        "mia_loss": 0.489445,
+        "mia_entropy": 0.515017,
+        "mia_msp": 0.517163
+      }
+    },
+    "zoom_blur": {
+      "1": {
+        "acc_all": 0.744700014591217,
+        "retain_acc": 0.8274444341659546,
+        "forget_acc": 0.0,
+        "mia_loss": 0.519258,
+        "mia_entropy": 0.48456299999999997,
+        "mia_msp": 0.486784
+      },
+      "2": {
+        "acc_all": 0.6866000294685364,
+        "retain_acc": 0.7628889083862305,
+        "forget_acc": 0.0,
+        "mia_loss": 0.514022,
+        "mia_entropy": 0.487319,
+        "mia_msp": 0.4851105
+      },
+      "3": {
+        "acc_all": 0.6427000164985657,
+        "retain_acc": 0.7141110897064209,
+        "forget_acc": 0.0,
+        "mia_loss": 0.513091,
+        "mia_entropy": 0.49005,
+        "mia_msp": 0.48762
+      },
+      "4": {
+        "acc_all": 0.5715000033378601,
+        "retain_acc": 0.6349999904632568,
+        "forget_acc": 0.0,
+        "mia_loss": 0.511469,
+        "mia_entropy": 0.4899609999999999,
+        "mia_msp": 0.48814650000000004
+      },
+      "5": {
+        "acc_all": 0.492000013589859,
+        "retain_acc": 0.54666668176651,
+        "forget_acc": 0.0,
+        "mia_loss": 0.507487,
+        "mia_entropy": 0.4939,
+        "mia_msp": 0.49272650000000007
+      }
+    },
+    "snow": {
+      "1": {
+        "acc_all": 0.7932000160217285,
+        "retain_acc": 0.8813333511352539,
+        "forget_acc": 0.0,
+        "mia_loss": 0.531541,
+        "mia_entropy": 0.465826,
+        "mia_msp": 0.47019500000000003
+      },
+      "2": {
+        "acc_all": 0.6316999793052673,
+        "retain_acc": 0.7018888592720032,
+        "forget_acc": 0.0,
+        "mia_loss": 0.524543,
+        "mia_entropy": 0.476111,
+        "mia_msp": 0.477459
+      },
+      "3": {
+        "acc_all": 0.701200008392334,
+        "retain_acc": 0.7791110873222351,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5080089999999999,
+        "mia_entropy": 0.48813699999999993,
+        "mia_msp": 0.493553
+      },
+      "4": {
+        "acc_all": 0.6083999872207642,
+        "retain_acc": 0.6759999990463257,
+        "forget_acc": 0.0,
+        "mia_loss": 0.510175,
+        "mia_entropy": 0.48542199999999996,
+        "mia_msp": 0.485896
+      },
+      "5": {
+        "acc_all": 0.49889999628067017,
+        "retain_acc": 0.5543333292007446,
+        "forget_acc": 0.0,
+        "mia_loss": 0.507313,
+        "mia_entropy": 0.481785,
+        "mia_msp": 0.4798455
+      }
+    },
+    "frost": {
+      "1": {
+        "acc_all": 0.8033000230789185,
+        "retain_acc": 0.8925555348396301,
+        "forget_acc": 0.0,
+        "mia_loss": 0.535684,
+        "mia_entropy": 0.475457,
+        "mia_msp": 0.478825
+      },
+      "2": {
+        "acc_all": 0.7121999859809875,
+        "retain_acc": 0.7913333177566528,
+        "forget_acc": 0.0,
+        "mia_loss": 0.514769,
+        "mia_entropy": 0.48547700000000005,
+        "mia_msp": 0.493104
+      },
+      "3": {
+        "acc_all": 0.6209999918937683,
+        "retain_acc": 0.6899999976158142,
+        "forget_acc": 0.0,
+        "mia_loss": 0.516799,
+        "mia_entropy": 0.48232549999999996,
+        "mia_msp": 0.48750899999999997
+      },
+      "4": {
+        "acc_all": 0.6072999835014343,
+        "retain_acc": 0.6747778058052063,
+        "forget_acc": 0.0,
+        "mia_loss": 0.512998,
+        "mia_entropy": 0.490212,
+        "mia_msp": 0.48925799999999997
+      },
+      "5": {
+        "acc_all": 0.5407000184059143,
+        "retain_acc": 0.600777804851532,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5294099999999999,
+        "mia_entropy": 0.47692999999999997,
+        "mia_msp": 0.4888515
+      }
+    },
+    "fog": {
+      "1": {
+        "acc_all": 0.6891999840736389,
+        "retain_acc": 0.7657777667045593,
+        "forget_acc": 0.0,
+        "mia_loss": 0.515298,
+        "mia_entropy": 0.486596,
+        "mia_msp": 0.493734
+      },
+      "2": {
+        "acc_all": 0.5594000220298767,
+        "retain_acc": 0.6215555667877197,
+        "forget_acc": 0.0,
+        "mia_loss": 0.513039,
+        "mia_entropy": 0.490973,
+        "mia_msp": 0.489097
+      },
+      "3": {
+        "acc_all": 0.29670000076293945,
+        "retain_acc": 0.3296666741371155,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5058360000000001,
+        "mia_entropy": 0.504768,
+        "mia_msp": 0.5083765
+      },
+      "4": {
+        "acc_all": 0.179299995303154,
+        "retain_acc": 0.19922222197055817,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49055899999999997,
+        "mia_entropy": 0.52017,
+        "mia_msp": 0.5235339999999999
+      },
+      "5": {
+        "acc_all": 0.12800000607967377,
+        "retain_acc": 0.14222222566604614,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49711900000000003,
+        "mia_entropy": 0.510589,
+        "mia_msp": 0.514462
+      }
+    },
+    "brightness": {
+      "1": {
+        "acc_all": 0.8503000140190125,
+        "retain_acc": 0.94477778673172,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5580419999999999,
+        "mia_entropy": 0.45284300000000005,
+        "mia_msp": 0.4598960000000001
+      },
+      "2": {
+        "acc_all": 0.8392999768257141,
+        "retain_acc": 0.9325555562973022,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5461739999999999,
+        "mia_entropy": 0.465595,
+        "mia_msp": 0.47245499999999996
+      },
+      "3": {
+        "acc_all": 0.8192999958992004,
+        "retain_acc": 0.9103333353996277,
+        "forget_acc": 0.0,
+        "mia_loss": 0.527534,
+        "mia_entropy": 0.47681699999999994,
+        "mia_msp": 0.48005699999999996
+      },
+      "4": {
+        "acc_all": 0.7807000279426575,
+        "retain_acc": 0.8674444556236267,
+        "forget_acc": 0.0,
+        "mia_loss": 0.503023,
+        "mia_entropy": 0.5014270000000001,
+        "mia_msp": 0.507255
+      },
+      "5": {
+        "acc_all": 0.7113999724388123,
+        "retain_acc": 0.7904444336891174,
+        "forget_acc": 0.0,
+        "mia_loss": 0.496534,
+        "mia_entropy": 0.5042059999999999,
+        "mia_msp": 0.5048299999999999
+      }
+    },
+    "contrast": {
+      "1": {
+        "acc_all": 0.7706000208854675,
+        "retain_acc": 0.8562222123146057,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5099589999999999,
+        "mia_entropy": 0.495511,
+        "mia_msp": 0.500271
+      },
+      "2": {
+        "acc_all": 0.670199990272522,
+        "retain_acc": 0.7446666955947876,
+        "forget_acc": 0.0,
+        "mia_loss": 0.500265,
+        "mia_entropy": 0.499749,
+        "mia_msp": 0.498348
+      },
+      "3": {
+        "acc_all": 0.4341999888420105,
+        "retain_acc": 0.4824444353580475,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49128,
+        "mia_entropy": 0.501216,
+        "mia_msp": 0.500003
+      },
+      "4": {
+        "acc_all": 0.18850000202655792,
+        "retain_acc": 0.20944444835186005,
+        "forget_acc": 0.0,
+        "mia_loss": 0.492066,
+        "mia_entropy": 0.504311,
+        "mia_msp": 0.504433
+      },
+      "5": {
+        "acc_all": 0.1453000009059906,
+        "retain_acc": 0.16144444048404694,
+        "forget_acc": 0.0,
+        "mia_loss": 0.488817,
+        "mia_entropy": 0.5140855,
+        "mia_msp": 0.5171145
+      }
+    },
+    "elastic_transform": {
+      "1": {
+        "acc_all": 0.24060000479221344,
+        "retain_acc": 0.26733332872390747,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5239305,
+        "mia_entropy": 0.47603200000000007,
+        "mia_msp": 0.47782099999999994
+      },
+      "2": {
+        "acc_all": 0.19120000302791595,
+        "retain_acc": 0.21244443953037262,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5178489999999999,
+        "mia_entropy": 0.48910200000000004,
+        "mia_msp": 0.490414
+      },
+      "3": {
+        "acc_all": 0.1543000042438507,
+        "retain_acc": 0.17144444584846497,
+        "forget_acc": 0.0,
+        "mia_loss": 0.502017,
+        "mia_entropy": 0.497876,
+        "mia_msp": 0.502485
+      },
+      "4": {
+        "acc_all": 0.14010000228881836,
+        "retain_acc": 0.15566666424274445,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49612200000000006,
+        "mia_entropy": 0.512918,
+        "mia_msp": 0.519369
+      },
+      "5": {
+        "acc_all": 0.133200004696846,
+        "retain_acc": 0.14800000190734863,
+        "forget_acc": 0.0,
+        "mia_loss": 0.485299,
+        "mia_entropy": 0.5208940000000001,
+        "mia_msp": 0.520926
+      }
+    },
+    "pixelate": {
+      "1": {
+        "acc_all": 0.39079999923706055,
+        "retain_acc": 0.4342222213745117,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5296065,
+        "mia_entropy": 0.46899199999999996,
+        "mia_msp": 0.470621
+      },
+      "2": {
+        "acc_all": 0.32109999656677246,
+        "retain_acc": 0.35677778720855713,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5204139999999999,
+        "mia_entropy": 0.47410800000000003,
+        "mia_msp": 0.472777
+      },
+      "3": {
+        "acc_all": 0.2500999867916107,
+        "retain_acc": 0.2778888940811157,
+        "forget_acc": 0.0,
+        "mia_loss": 0.500205,
+        "mia_entropy": 0.5016259999999999,
+        "mia_msp": 0.504635
+      },
+      "4": {
+        "acc_all": 0.2037999927997589,
+        "retain_acc": 0.22644443809986115,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5068995000000001,
+        "mia_entropy": 0.496234,
+        "mia_msp": 0.49866
+      },
+      "5": {
+        "acc_all": 0.16979999840259552,
+        "retain_acc": 0.1886666715145111,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49463399999999996,
+        "mia_entropy": 0.50267,
+        "mia_msp": 0.498699
+      }
+    },
+    "jpeg_compression": {
+      "1": {
+        "acc_all": 0.5791000127792358,
+        "retain_acc": 0.6434444189071655,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5122755,
+        "mia_entropy": 0.477507,
+        "mia_msp": 0.47731500000000004
+      },
+      "2": {
+        "acc_all": 0.5170000195503235,
+        "retain_acc": 0.5744444727897644,
+        "forget_acc": 0.0,
+        "mia_loss": 0.499726,
+        "mia_entropy": 0.503741,
+        "mia_msp": 0.5075035
+      },
+      "3": {
+        "acc_all": 0.4781999886035919,
+        "retain_acc": 0.531333327293396,
+        "forget_acc": 0.0,
+        "mia_loss": 0.499779,
+        "mia_entropy": 0.503151,
+        "mia_msp": 0.509314
+      },
+      "4": {
+        "acc_all": 0.3831000030040741,
+        "retain_acc": 0.4256666600704193,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49019799999999997,
+        "mia_entropy": 0.50448,
+        "mia_msp": 0.501422
+      },
+      "5": {
+        "acc_all": 0.31130000948905945,
+        "retain_acc": 0.3458888828754425,
+        "forget_acc": 0.0,
+        "mia_loss": 0.5024230000000001,
+        "mia_entropy": 0.491588,
+        "mia_msp": 0.4900505
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.4187288888295492,
+    "forget_acc": 0.0,
+    "mia_loss": 0.5072876199999999,
+    "mia_entropy": 0.4933596266666667,
+    "mia_msp": 0.4947562400000001
+  },
+  "mean_sev5": {
+    "retain_acc": 0.2900740767518679,
+    "forget_acc": 0.0,
+    "mia_loss": 0.49870939999999997,
+    "mia_entropy": 0.4995873666666667,
+    "mia_msp": 0.4999086333333333
+  },
+  "ckpt": "checkpoints\\ssd_seed2.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "ssd",
+    "seed": 2,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed2.pt",
+    "out": "checkpoints\\ssd_seed2.pt",
+    "epochs": 10,
+    "lr": 0.01,
+    "batch_size": 128,
+    "num_workers": 0,
+    "grad_clip": 0.0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 301.69847989082336
+}

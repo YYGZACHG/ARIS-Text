@@ -1,0 +1,91 @@
+{
+  "clean": {
+    "acc_all": 0.9452000260353088,
+    "retain_acc": 0.9440000057220459,
+    "forget_acc": 0.9559999704360962,
+    "mia_loss": 0.565527,
+    "mia_entropy": 0.564604,
+    "mia_msp": 0.5645399999999999
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.10140000283718109,
+        "retain_acc": 0.11266666650772095,
+        "forget_acc": 0.0,
+        "mia_loss": 0.521946,
+        "mia_entropy": 0.48297199999999996,
+        "mia_msp": 0.48218599999999995
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.1607999950647354,
+        "retain_acc": 0.11166666448116302,
+        "forget_acc": 0.6029999852180481,
+        "mia_loss": 0.48058399999999996,
+        "mia_entropy": 0.48239699999999996,
+        "mia_msp": 0.479099
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.5333999991416931,
+        "retain_acc": 0.49988889694213867,
+        "forget_acc": 0.8349999785423279,
+        "mia_loss": 0.496995,
+        "mia_entropy": 0.49435700000000005,
+        "mia_msp": 0.49595849999999997
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.1274999976158142,
+        "retain_acc": 0.14166666567325592,
+        "forget_acc": 0.0,
+        "mia_loss": 0.502642,
+        "mia_entropy": 0.497166,
+        "mia_msp": 0.494174
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.35740000009536743,
+        "retain_acc": 0.31555554270744324,
+        "forget_acc": 0.734000027179718,
+        "mia_loss": 0.48149549999999997,
+        "mia_entropy": 0.49095999999999995,
+        "mia_msp": 0.49059200000000003
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.23628888726234437,
+    "forget_acc": 0.4343999981880188,
+    "mia_loss": 0.49673249999999997,
+    "mia_entropy": 0.48957039999999996,
+    "mia_msp": 0.48840189999999994
+  },
+  "mean_sev5": {
+    "retain_acc": 0.23628888726234437,
+    "forget_acc": 0.4343999981880188,
+    "mia_loss": 0.49673249999999997,
+    "mia_entropy": 0.48957039999999996,
+    "mia_msp": 0.48840189999999994
+  },
+  "ckpt": "checkpoints\\base_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "seed": 0,
+    "epochs": 80,
+    "batch_size": 256,
+    "lr": 0.2,
+    "num_workers": 0,
+    "forget_class": 0,
+    "exclude_class": -1,
+    "out": "checkpoints/base_seed0.pt",
+    "amp": true
+  },
+  "eval_time_sec": 9.996011734008789
+}

@@ -1,0 +1,111 @@
+\section{The Unlearn-C Protocol and SAU}
+\label{sec:method}
+
+\subsection{Problem setting and notation}
+Let $\mathcal{D}=\mathcal{D}_r\cup\mathcal{D}_f$ be a labeled training set, where
+$\mathcal{D}_r$ is the retain set and $\mathcal{D}_f$ is the forget set. We consider strict
+class-level unlearning: $\mathcal{D}_f$ contains all training samples of a class $c$, and
+$\mathcal{D}_r$ contains the remaining classes. A base model $\theta^\star$ is trained on
+$\mathcal{D}$; an unlearning algorithm $\mathcal{U}$ produces $\theta_u =
+\mathcal{U}(\theta^\star,\mathcal{D}_r,\mathcal{D}_f)$. A reference model $\theta_R$ is retrained
+from scratch on $\mathcal{D}_r$ using the same architecture and recipe, so it never observes class
+$c$. We evaluate on a clean test set $\mathcal{D}_{test}$ and on corrupted versions of it.
+
+\subsection{Unlearn-C: auditing under natural corruption}
+\paragraph{Corruption grid.}
+Let $\mathcal{C}=\{C_{k,s}\}$ be the 15 natural corruptions $k$ at severities $s\in\{1,\dots,5\}$
+from CIFAR-10-C \cite{hendrycks2019benchmarking}. For every $(k,s)$ we evaluate all models on
+$C_{k,s}(\mathcal{D}_{test})$. The same cached corrupted arrays are used for every model, and the
+forget-train and forget-test membership sets are processed by the same corruption function and
+severity. We report the clean audit, the mean over the 15 corruptions at severity 5, and the mean
+over all 75 corruption/severity conditions. Per-corruption and per-severity results are retained
+in the full results.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/corruption_grid.pdf}
+\caption{The 15 CIFAR-10-C corruption types at severity 5, shown on the same test image. The full
+grid evaluates every corruption at severities 1--5.}
+\label{fig:corruption_grid}
+\end{figure}
+
+\paragraph{Metrics.}
+For a model $\theta$ and forget class $c$ we report:
+\emph{retained accuracy} (RA), the accuracy on test samples whose label is not $c$;
+\emph{forgotten-class accuracy} (FA), the fraction of class-$c$ test samples predicted as $c$; and
+\emph{membership-inference AUROC} (MIA), between $M$ = a fixed set of class-$c$ training samples and
+$N$ = the class-$c$ test samples. We use the negative cross-entropy and the negative predictive
+entropy as membership scores and report both; the clean and corrupted MIA values use the same
+$M$ and $N$ and the same corruption for both. Lower FA and lower MIA are better; higher RA is
+better. We summarize the shift with:
+\begin{itemize}
+\item $\Delta\text{RA}=\text{RA}^{\text{clean}}-\text{RA}^{\text{shift}}$,
+      $\Delta\text{FA}=\text{FA}^{\text{shift}}-\text{FA}^{\text{clean}}$, and
+      $\Delta\text{MIA}=\text{MIA}^{\text{shift}}-\text{MIA}^{\text{clean}}$;
+\item rank correlations (Spearman and Kendall) between the clean and shifted method orderings;
+\item per-method gaps to the retrained reference.
+\end{itemize}
+These statistics test whether clean audits predict shifted behavior, without presupposing that
+rankings must reverse.
+
+\paragraph{Controls.}
+All unlearning methods for a given seed start from the same base checkpoint and use the same
+architecture, data splits, and evaluation arrays. We use three seeds, report means and standard
+deviations, and include a deletion-consistent retrained reference for each seed. The corruption
+and augmentation arrays are generated once with fixed seeds and reused.
+
+\subsection{Shift-Aware Unlearning (SAU)}
+SAU is a deliberately simple baseline motivated by the audit. Let $x_r$ be a retain sample with
+label $y_r$, $x_f$ a forget sample with label $y_f$, and $C(\cdot)$ a random corruption drawn
+from the same 15 corruption types at severity $1$--$3$ (one draw per retain image and seed). SAU
+minimizes
+\begin{equation}
+\begin{split}
+\mathcal{L}_{\text{SAU}}(\theta)={}
+&\ell_{\text{CE}}(\theta(x_r),y_r)
+ +\ell_{\text{CE}}(\theta(C(x_r)),y_r) \\
+&+\frac{\lambda_c}{2}\Big[
+  \mathrm{KL}\!\big(p_\theta(x_r)\,\|\,p_\theta(C(x_r))\big) \\
+&\qquad+\mathrm{KL}\!\big(p_\theta(C(x_r))\,\|\,p_\theta(x_r)\big)\Big] \\
+&+\lambda_f\,\bigl(-\ell_{\text{CE}}(\theta(x_f),y_f)\bigr),
+\end{split}
+\label{eq:sau}
+\end{equation}
+where $p_\theta(\cdot)$ is the softmax prediction. The first line preserves clean and corrupted
+retained utility; the second encourages clean/corrupted consistency; the last is the standard
+gradient-ascent forgetting term \cite{golatkar2020eternal}. Each step pairs a clean/corrupted
+retain view with a forget mini-batch. Because the retain set is nine times larger than the forget
+set in our class-level setting, we use a small weight $\lambda_f=0.1$ so that the forgetting term
+does not dominate the two retain terms. We use 10 epochs, SGD with
+learning rate $0.001$ after a seed-0 stability sweep (an lr-$0.01$ run diverges to NaN at epoch 3),
+momentum $0.9$, weight decay $5\times10^{-4}$, and batch size $128$ pairs
+(128 forget samples per step). We use gradient clipping with maximum norm $1.0$ for stability.
+These hyperparameters are fixed on seed 0 and reused on seeds 1 and 2. Component ablations remove
+the corruption augmentation, the consistency term, or the forget term.
+
+\subsection{Baselines and implementation}
+\paragraph{Baselines.}
+FT fine-tunes the base model on $\mathcal{D}_r$ for 10 epochs (learning rate $0.01$, SGD momentum
+$0.9$). GA performs gradient ascent on $\mathcal{D}_f$ for 10 epochs with gradient clipping
+(maximum norm $1.0$); a seed-0 stability sweep selects learning rate $0.0005$, while an unclipped
+learning-rate-$0.01$ run diverges to NaN by epoch 3 (Appendix). RL
+replaces forget labels with random labels from the retained classes and fine-tunes on
+$\mathcal{D}_f\cup\mathcal{D}_r$ for 10 epochs (learning rate $0.013$), adapted from the SalUn
+RL baseline \cite{fan2024salun}. SalUn estimates a top-50\% weight-saliency mask from the forget-set
+gradient, then applies the RL objective with masked updates, restoring non-mask weights after each
+step \cite{fan2024salun}. SSD computes per-parameter Fisher importance on $\mathcal{D}$ and
+$\mathcal{D}_f$ and dampens weights with importance above $\alpha$ times the retain importance;
+we use $\alpha=10$, $\lambda=1$, exponent $1$, and a multiplier cap of $1$ \cite{foster2024ssd}.
+Retrain trains from scratch on $\mathcal{D}_r$ with the base recipe and is the deletion-consistent reference.
+
+\paragraph{Training details.}
+We use CIFAR-10 \cite{krizhevsky2009learning} with a CIFAR-style ResNet-18 \cite{he2016deep}
+(3$\times$3 stride-1 stem and identity max-pool), 10 output classes, and class
+$c=\text{airplane}$ (class 0) as the default forget class. The base models are trained for 80
+epochs with SGD (momentum $0.9$, weight decay $5\times10^{-4}$), batch size 256, initial learning
+rate $0.2$ with cosine decay, mixed precision, random crop with padding 4, and random horizontal
+flip. We train three seeds (0, 1, 2). Retrain uses the same recipe with class $c$ excluded, so it
+uses the same 10-class head and leaves the class-$c$ logit untrained. MIA uses 1,000 class-$c$
+training samples and 1,000 class-$c$ test samples, selected once and shared across models. All
+methods and evaluations run on a single 4\,GB GPU; corruption generation and evaluation details
+are provided in the appendix.

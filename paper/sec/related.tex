@@ -1,0 +1,46 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Machine unlearning.}
+Exact unlearning methods such as SISA isolate training shards so that deleting data requires
+retraining only part of the model \cite{bourtoule2021machine}. Approximate methods instead update
+a trained model: fine-tuning on the retain set, gradient ascent on the forget set, and random
+labeling are the canonical baselines \cite{golatkar2020eternal}. SalUn restricts updates to a
+weight-saliency mask estimated from the forget set \cite{fan2024salun}; a recent controlled
+ablation studies SalUn-style saliency masking \cite{habbati2026gradient}. SSD uses Fisher
+importance to damp parameters that are informative for the forget set but not the retain set
+\cite{foster2024ssd}. More recent work improves the unlearning objective by
+injecting retain information \cite{he2025natural}, studies gradient ascent's failure modes
+\cite{mavrothalassitis2025ascent}, and proposes adaptive or corrective variants
+\cite{schoepf2024adaptive,mozafari2025subtract}. We use the core methods as controlled
+baselines.
+
+\paragraph{Evaluation and privacy.}
+Membership inference is the standard privacy probe for unlearning
+\cite{shokri2017membership,sula2024silver}, and recent attacks target the forgotten set, the
+retain set, or the unlearned model itself \cite{tang2025apollo,fu2026revisiting}. The Easy Data
+Unlearning Bench provides precomputed ensembles and metrics for unlearning comparisons
+\cite{rinberg2026easydata}; SUPREME is a multi-GPU framework for reproducible comparisons
+\cite{andreou2026supreme}. A separate line studies retrain equivalence and its limitations
+\cite{yu2025impossibility}. Our evaluation follows this protocol but adds a
+shift dimension: the same metrics are computed on clean and corrupted inputs, with the
+member/nonmember sets processed by the same corruption pipeline.
+
+\paragraph{Robustness and distribution shift.}
+Robustness of unlearning has been studied with adversarial perturbations
+\cite{tran2025fairness}, group-dependent forget sets \cite{demin2025group}, and shifts in the
+\emph{deletion distribution} \cite{allouah2024utility,guo2026robust}. Corrective unlearning
+addresses corrupted \emph{training} data \cite{mozafari2025subtract}, and streaming unlearning
+addresses sequential deletion requests \cite{shen2025streaming}. Natural test-time corruption of
+the released classifier is a different axis. CIFAR-10-C provides a standardized measurement of
+this axis for ordinary classifiers \cite{hendrycks2019benchmarking}. We combine the two: Unlearn-C
+asks whether an unlearning audit that passes on clean CIFAR-10 also passes under CIFAR-10-C.
+The word ``shift'' in some unlearning work (e.g., the SHIFT method \cite{luong2026shift}) refers
+to an unlearning method or procedure, not to corrupted test inputs; we separate these notions explicitly.
+
+\paragraph{Corruption robustness.}
+CIFAR-10-C and related benchmarks show that common corruptions cause large, structured accuracy
+losses \cite{hendrycks2019benchmarking}. Robust training methods improve clean-to-corrupted
+generalization, but they are not designed to preserve a deletion guarantee. Unlearn-C treats
+corruption robustness as an \emph{audit} of unlearning rather than a standalone training
+objective, and reports retained utility, residual forgetting, and membership leakage together.

@@ -1,0 +1,98 @@
+{
+  "clean": {
+    "acc_all": 0.9284999966621399,
+    "retain_acc": 0.9457777738571167,
+    "forget_acc": 0.7730000019073486,
+    "mia_loss": 0.571078,
+    "mia_entropy": 0.5110009999999999,
+    "mia_msp": 0.514531
+  },
+  "corruptions": {
+    "gaussian_noise": {
+      "5": {
+        "acc_all": 0.10289999842643738,
+        "retain_acc": 0.11433333158493042,
+        "forget_acc": 0.0,
+        "mia_loss": 0.522454,
+        "mia_entropy": 0.48224,
+        "mia_msp": 0.48185399999999995
+      }
+    },
+    "glass_blur": {
+      "5": {
+        "acc_all": 0.12800000607967377,
+        "retain_acc": 0.13611111044883728,
+        "forget_acc": 0.054999999701976776,
+        "mia_loss": 0.47959999999999997,
+        "mia_entropy": 0.5077130000000001,
+        "mia_msp": 0.5063
+      }
+    },
+    "snow": {
+      "5": {
+        "acc_all": 0.5333999991416931,
+        "retain_acc": 0.5405555367469788,
+        "forget_acc": 0.4690000116825104,
+        "mia_loss": 0.5013909999999999,
+        "mia_entropy": 0.4716195,
+        "mia_msp": 0.4742455
+      }
+    },
+    "fog": {
+      "5": {
+        "acc_all": 0.12309999763965607,
+        "retain_acc": 0.13677777349948883,
+        "forget_acc": 0.0,
+        "mia_loss": 0.49489400000000006,
+        "mia_entropy": 0.509799,
+        "mia_msp": 0.5077025000000001
+      }
+    },
+    "jpeg_compression": {
+      "5": {
+        "acc_all": 0.3578999936580658,
+        "retain_acc": 0.35455554723739624,
+        "forget_acc": 0.3880000114440918,
+        "mia_loss": 0.48285900000000004,
+        "mia_entropy": 0.5083615,
+        "mia_msp": 0.510917
+      }
+    }
+  },
+  "mean_all": {
+    "retain_acc": 0.2564666599035263,
+    "forget_acc": 0.18240000456571578,
+    "mia_loss": 0.4962396,
+    "mia_entropy": 0.4959466,
+    "mia_msp": 0.4962038000000001
+  },
+  "mean_sev5": {
+    "retain_acc": 0.2564666599035263,
+    "forget_acc": 0.18240000456571578,
+    "mia_loss": 0.4962396,
+    "mia_entropy": 0.4959466,
+    "mia_msp": 0.4962038000000001
+  },
+  "ckpt": "checkpoints\\ft_seed0.pt",
+  "tag": "",
+  "forget_class": 0,
+  "config": {
+    "method": "ft",
+    "seed": 0,
+    "forget_class": 0,
+    "base_ckpt": "checkpoints\\base_seed0.pt",
+    "out": "checkpoints\\ft_seed0.pt",
+    "epochs": 10,
+    "lr": 0.01,
+    "batch_size": 256,
+    "num_workers": 0,
+    "salun_ratio": 0.5,
+    "ssd_alpha": 10.0,
+    "ssd_lambda": 1.0,
+    "consistency_weight": 0.5,
+    "forget_weight": 1.0,
+    "use_corrupt": 1,
+    "sau_corrupt_path": ""
+  },
+  "eval_time_sec": 9.756545543670654
+}

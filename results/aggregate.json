@@ -1,0 +1,5988 @@
+{
+  "methods": {
+    "base": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.9452000260353088,
+            "retain_acc": 0.9440000057220459,
+            "forget_acc": 0.9559999704360962,
+            "mia_loss": 0.565527,
+            "mia_entropy": 0.564604,
+            "mia_msp": 0.5645399999999999
+          },
+          "mean_sev5": {
+            "retain_acc": 0.270377782980601,
+            "forget_acc": 0.45320000052452086,
+            "mia_loss": 0.4975987666666667,
+            "mia_entropy": 0.49352680000000004,
+            "mia_msp": 0.49317690000000014
+          },
+          "mean_all": {
+            "retain_acc": 0.40321926087141036,
+            "forget_acc": 0.5278133319256206,
+            "mia_loss": 0.5059152533333334,
+            "mia_entropy": 0.5020757800000001,
+            "mia_msp": 0.5023723933333334
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.944100022315979,
+            "retain_acc": 0.9427777528762817,
+            "forget_acc": 0.9559999704360962,
+            "mia_loss": 0.568427,
+            "mia_entropy": 0.568084,
+            "mia_msp": 0.5681130000000001
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2746962939699491,
+            "forget_acc": 0.35959999610980353,
+            "mia_loss": 0.4995106666666666,
+            "mia_entropy": 0.5007609999999999,
+            "mia_msp": 0.5012269333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.4030103698372841,
+            "forget_acc": 0.4841199999038751,
+            "mia_loss": 0.5056056733333333,
+            "mia_entropy": 0.5056707266666666,
+            "mia_msp": 0.5058543
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.9467999935150146,
+            "retain_acc": 0.9466666579246521,
+            "forget_acc": 0.9480000138282776,
+            "mia_loss": 0.5734005,
+            "mia_entropy": 0.572622,
+            "mia_msp": 0.5726675
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28296296546856564,
+            "forget_acc": 0.3042666597524658,
+            "mia_loss": 0.4978071333333333,
+            "mia_entropy": 0.5048783333333333,
+            "mia_msp": 0.5044827333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.4142177802324295,
+            "forget_acc": 0.45465333146508785,
+            "mia_loss": 0.51008764,
+            "mia_entropy": 0.5091413933333334,
+            "mia_msp": 0.5090287
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9444814721743265,
+        "std": 0.001988656098302049
+      },
+      "clean/forget_acc": {
+        "mean": 0.95333331823349,
+        "std": 0.004618777101029396
+      },
+      "clean/mia_loss": {
+        "mean": 0.5691181666666667,
+        "std": 0.003981994987858878
+      },
+      "clean/mia_entropy": {
+        "mean": 0.5684366666666666,
+        "std": 0.004020617033905765
+      },
+      "clean/acc_all": {
+        "mean": 0.9453666806221008,
+        "std": 0.0013576786926145674
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.27601234747303854,
+        "std": 0.006394974760004025
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.37235555212893007,
+        "std": 0.07528155919877773
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.4983055222222222,
+        "std": 0.0010488727358101357
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4997220444444444,
+        "std": 0.005746642388321967
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.4068158036470413,
+        "std": 0.006411150590495493
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.48886222109819455,
+        "std": 0.036809820880278385
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5072028555555556,
+        "std": 0.0025030872762013927
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.5056293,
+        "std": 0.003532988829670675
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "ft": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.9284999966621399,
+            "retain_acc": 0.9457777738571167,
+            "forget_acc": 0.7730000019073486,
+            "mia_loss": 0.571078,
+            "mia_entropy": 0.5110009999999999,
+            "mia_msp": 0.514531
+          },
+          "mean_sev5": {
+            "retain_acc": 0.29015555530786513,
+            "forget_acc": 0.17486666986563554,
+            "mia_loss": 0.4970222,
+            "mia_entropy": 0.4989037333333334,
+            "mia_msp": 0.5001058666666667
+          },
+          "mean_all": {
+            "retain_acc": 0.41942518671353657,
+            "forget_acc": 0.2742799997500454,
+            "mia_loss": 0.5063892266666666,
+            "mia_entropy": 0.49290044000000005,
+            "mia_msp": 0.49369104000000014
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.9283999800682068,
+            "retain_acc": 0.9448888897895813,
+            "forget_acc": 0.7799999713897705,
+            "mia_loss": 0.574181,
+            "mia_entropy": 0.514326,
+            "mia_msp": 0.516374
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28731851776440936,
+            "forget_acc": 0.1610666683719804,
+            "mia_loss": 0.5003061,
+            "mia_entropy": 0.4965572000000001,
+            "mia_msp": 0.49643679999999996
+          },
+          "mean_all": {
+            "retain_acc": 0.411988149980704,
+            "forget_acc": 0.24684000005945564,
+            "mia_loss": 0.5075846599999999,
+            "mia_entropy": 0.49513650000000003,
+            "mia_msp": 0.4957756400000001
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.9275000095367432,
+            "retain_acc": 0.9453333616256714,
+            "forget_acc": 0.7670000195503235,
+            "mia_loss": 0.576354,
+            "mia_entropy": 0.5149440000000001,
+            "mia_msp": 0.517755
+          },
+          "mean_sev5": {
+            "retain_acc": 0.29519999821980797,
+            "forget_acc": 0.173400001352032,
+            "mia_loss": 0.49858109999999994,
+            "mia_entropy": 0.5022826666666667,
+            "mia_msp": 0.5023392999999999
+          },
+          "mean_all": {
+            "retain_acc": 0.42378370424111683,
+            "forget_acc": 0.2706266670844828,
+            "mia_loss": 0.5098015133333333,
+            "mia_entropy": 0.49849629333333334,
+            "mia_msp": 0.49865359333333337
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9453333417574564,
+        "std": 0.0004444420341007689
+      },
+      "clean/forget_acc": {
+        "mean": 0.7733333309491476,
+        "std": 0.006506382877188018
+      },
+      "clean/mia_loss": {
+        "mean": 0.573871,
+        "std": 0.00265162572773764
+      },
+      "clean/mia_entropy": {
+        "mean": 0.5134236666666666,
+        "std": 0.0021207230685154456
+      },
+      "clean/acc_all": {
+        "mean": 0.9281333287556967,
+        "std": 0.0005507456351051285
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.2908913570973608,
+        "std": 0.003991927698152402
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.169777779863216,
+        "std": 0.007579602673739012
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.49863646666666667,
+        "std": 0.0016426499637272865
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4992478666666667,
+        "std": 0.002878204813961443
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.41839901364511917,
+        "std": 0.005964356499434356
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.26391555563132796,
+        "std": 0.014900256992998186
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5079251333333333,
+        "std": 0.0017314348506112525
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4955110777777778,
+        "std": 0.002816669134944327
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "ga": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.7914000153541565,
+            "retain_acc": 0.8727777600288391,
+            "forget_acc": 0.05900000035762787,
+            "mia_loss": 0.5383020000000001,
+            "mia_entropy": 0.478434,
+            "mia_msp": 0.47934600000000005
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2785037020842234,
+            "forget_acc": 0.011533333539652328,
+            "mia_loss": 0.5124896333333334,
+            "mia_entropy": 0.49012653333333334,
+            "mia_msp": 0.49135476666666666
+          },
+          "mean_all": {
+            "retain_acc": 0.37861333360274635,
+            "forget_acc": 0.01306666671608885,
+            "mia_loss": 0.5105177466666666,
+            "mia_entropy": 0.4938076533333334,
+            "mia_msp": 0.49435872
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.7944999933242798,
+            "retain_acc": 0.8744444251060486,
+            "forget_acc": 0.07500000298023224,
+            "mia_loss": 0.533339,
+            "mia_entropy": 0.497695,
+            "mia_msp": 0.4979795
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28919259111086526,
+            "forget_acc": 0.009866666661885877,
+            "mia_loss": 0.5094532333333334,
+            "mia_entropy": 0.49392060000000004,
+            "mia_msp": 0.4945700333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.38639703541994097,
+            "forget_acc": 0.012813333356752991,
+            "mia_loss": 0.5065631,
+            "mia_entropy": 0.4984156333333332,
+            "mia_msp": 0.49915466
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.7896000146865845,
+            "retain_acc": 0.8703333139419556,
+            "forget_acc": 0.06300000101327896,
+            "mia_loss": 0.5312319999999999,
+            "mia_entropy": 0.48891699999999993,
+            "mia_msp": 0.488782
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28337037066618603,
+            "forget_acc": 0.0075333335592101015,
+            "mia_loss": 0.5061239666666666,
+            "mia_entropy": 0.49450306666666666,
+            "mia_msp": 0.4946165666666667
+          },
+          "mean_all": {
+            "retain_acc": 0.39204592545827227,
+            "forget_acc": 0.011186666827027996,
+            "mia_loss": 0.5104943200000001,
+            "mia_entropy": 0.4943425533333333,
+            "mia_msp": 0.49497314666666664
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.8725184996922811,
+        "std": 0.0020677815872249894
+      },
+      "clean/forget_acc": {
+        "mean": 0.06566666811704636,
+        "std": 0.008326665362711119
+      },
+      "clean/mia_loss": {
+        "mean": 0.534291,
+        "std": 0.0036298695568849925
+      },
+      "clean/mia_entropy": {
+        "mean": 0.4883486666666667,
+        "std": 0.009643069134530407
+      },
+      "clean/acc_all": {
+        "mean": 0.7918333411216736,
+        "std": 0.002478563309270778
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.28368888795375824,
+        "std": 0.005351558380773569
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.009644444586916103,
+        "std": 0.0020092379024986952
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.5093556111111112,
+        "std": 0.003183955967264935
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.49285006666666664,
+        "std": 0.002376561006533979
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.38568543149365314,
+        "std": 0.006744510071177629
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.012355555633289947,
+        "std": 0.0010201814685591299
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5091917222222222,
+        "std": 0.0022764837562671133
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.49552194666666666,
+        "std": 0.002520237369005734
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "retrain": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.849399983882904,
+            "retain_acc": 0.9437777996063232,
+            "forget_acc": 0.0,
+            "mia_loss": 0.509409,
+            "mia_entropy": 0.49203600000000003,
+            "mia_msp": 0.4913224999999999
+          },
+          "mean_sev5": {
+            "retain_acc": 0.31007407506306967,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5029597666666666,
+            "mia_entropy": 0.49790743333333337,
+            "mia_msp": 0.4982811
+          },
+          "mean_all": {
+            "retain_acc": 0.43994518438975017,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5043262333333333,
+            "mia_entropy": 0.49789772666666654,
+            "mia_msp": 0.4979981599999999
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.8535000085830688,
+            "retain_acc": 0.9483333230018616,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5064265,
+            "mia_entropy": 0.50196,
+            "mia_msp": 0.5016005
+          },
+          "mean_sev5": {
+            "retain_acc": 0.29485925833384197,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5046641000000001,
+            "mia_entropy": 0.49622320000000003,
+            "mia_msp": 0.4969626666666666
+          },
+          "mean_all": {
+            "retain_acc": 0.42282518396774926,
+            "forget_acc": 0.0,
+            "mia_loss": 0.50631998,
+            "mia_entropy": 0.4967671799999999,
+            "mia_msp": 0.49735117333333323
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.852400004863739,
+            "retain_acc": 0.9471111297607422,
+            "forget_acc": 0.0,
+            "mia_loss": 0.507638,
+            "mia_entropy": 0.5003219999999999,
+            "mia_msp": 0.4997055
+          },
+          "mean_sev5": {
+            "retain_acc": 0.29097037216027577,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5038373666666668,
+            "mia_entropy": 0.4976377333333334,
+            "mia_msp": 0.4984816666666666
+          },
+          "mean_all": {
+            "retain_acc": 0.4107229636112849,
+            "forget_acc": 0.0,
+            "mia_loss": 0.50448674,
+            "mia_entropy": 0.4963759266666666,
+            "mia_msp": 0.49686013333333323
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.946407417456309,
+        "std": 0.002357881805218885
+      },
+      "clean/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.5078245,
+        "std": 0.001499971083054601
+      },
+      "clean/mia_entropy": {
+        "mean": 0.49810599999999994,
+        "std": 0.0053201913499421735
+      },
+      "clean/acc_all": {
+        "mean": 0.8517666657765707,
+        "std": 0.0021221190906713524
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.29863456851906245,
+        "std": 0.010095919541850866
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.5038204111111111,
+        "std": 0.0008522931690011368
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.49725612222222226,
+        "std": 0.000904643996481701
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.4244977773229281,
+        "std": 0.014682735549112876
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5050443177777777,
+        "std": 0.0011076669970775713
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.497013611111111,
+        "std": 0.0007902626331749193
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "rl": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8431000113487244,
+            "retain_acc": 0.9367777705192566,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5437609999999999,
+            "mia_entropy": 0.43559400000000004,
+            "mia_msp": 0.4403645
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2970148131251335,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5012456666666666,
+            "mia_entropy": 0.4924654666666667,
+            "mia_msp": 0.4927315333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.42063111076752346,
+            "forget_acc": 0.0,
+            "mia_loss": 0.50636794,
+            "mia_entropy": 0.48842437333333333,
+            "mia_msp": 0.48923747333333334
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.847100019454956,
+            "retain_acc": 0.9412222504615784,
+            "forget_acc": 0.0,
+            "mia_loss": 0.531574,
+            "mia_entropy": 0.44140199999999996,
+            "mia_msp": 0.446593
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28640000025431317,
+            "forget_acc": 0.0,
+            "mia_loss": 0.49884826666666665,
+            "mia_entropy": 0.49287770000000003,
+            "mia_msp": 0.4931153333333334
+          },
+          "mean_all": {
+            "retain_acc": 0.4114903716246287,
+            "forget_acc": 0.0,
+            "mia_loss": 0.49903257999999995,
+            "mia_entropy": 0.49203226,
+            "mia_msp": 0.4927197133333334
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.8464000225067139,
+            "retain_acc": 0.9404444694519043,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5350710000000001,
+            "mia_entropy": 0.460825,
+            "mia_msp": 0.46817899999999996
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2886222243309021,
+            "forget_acc": 0.0,
+            "mia_loss": 0.48930843333333335,
+            "mia_entropy": 0.5063420333333333,
+            "mia_msp": 0.5057902
+          },
+          "mean_all": {
+            "retain_acc": 0.416642963886261,
+            "forget_acc": 0.0,
+            "mia_loss": 0.49950390666666666,
+            "mia_entropy": 0.4973484200000001,
+            "mia_msp": 0.49727781333333343
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9394814968109131,
+        "std": 0.0023735706688233107
+      },
+      "clean/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.536802,
+        "std": 0.006275190275999565
+      },
+      "clean/mia_entropy": {
+        "mean": 0.4459403333333333,
+        "std": 0.013213560925554205
+      },
+      "clean/acc_all": {
+        "mean": 0.8455333511034647,
+        "std": 0.0021362012319505706
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.29067901257011625,
+        "std": 0.005598334258184345
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.4964674555555555,
+        "std": 0.006314711479846343
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4972284,
+        "std": 0.007895328902655693
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.4162548154261377,
+        "std": 0.0045827145274317665
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5016348088888888,
+        "std": 0.004105780655722326
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.49260168444444447,
+        "std": 0.0044891909488971255
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "salun": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8486999869346619,
+            "retain_acc": 0.9430000185966492,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5283180000000001,
+            "mia_entropy": 0.457951,
+            "mia_msp": 0.471565
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2923259288072586,
+            "forget_acc": 0.0,
+            "mia_loss": 0.4951053666666667,
+            "mia_entropy": 0.49483283333333333,
+            "mia_msp": 0.49496226666666665
+          },
+          "mean_all": {
+            "retain_acc": 0.4243437019983927,
+            "forget_acc": 0.0,
+            "mia_loss": 0.4989868933333334,
+            "mia_entropy": 0.4921921266666666,
+            "mia_msp": 0.4928636933333333
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.8522999882698059,
+            "retain_acc": 0.9470000267028809,
+            "forget_acc": 0.0,
+            "mia_loss": 0.560074,
+            "mia_entropy": 0.43688099999999996,
+            "mia_msp": 0.438928
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28086666713158287,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5005450666666665,
+            "mia_entropy": 0.49226096666666663,
+            "mia_msp": 0.49324093333333335
+          },
+          "mean_all": {
+            "retain_acc": 0.4197185178597768,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5072738133333333,
+            "mia_entropy": 0.4883565199999999,
+            "mia_msp": 0.4888781933333333
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.8511999845504761,
+            "retain_acc": 0.9457777738571167,
+            "forget_acc": 0.0,
+            "mia_loss": 0.537898,
+            "mia_entropy": 0.448291,
+            "mia_msp": 0.4519329999999999
+          },
+          "mean_sev5": {
+            "retain_acc": 0.28605185051759086,
+            "forget_acc": 0.0,
+            "mia_loss": 0.4945234666666666,
+            "mia_entropy": 0.4991625,
+            "mia_msp": 0.4994857666666667
+          },
+          "mean_all": {
+            "retain_acc": 0.4124918508529663,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5034409466666667,
+            "mia_entropy": 0.4932003066666667,
+            "mia_msp": 0.49355404
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9452592730522156,
+        "std": 0.0020497923128922455
+      },
+      "clean/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.5420966666666667,
+        "std": 0.01628902960072612
+      },
+      "clean/mia_entropy": {
+        "mean": 0.4477076666666666,
+        "std": 0.010547105448099668
+      },
+      "clean/acc_all": {
+        "mean": 0.8507333199183146,
+        "std": 0.0018448128123044122
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.2864148154854775,
+        "std": 0.005738246876341009
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.4967246333333333,
+        "std": 0.0033213604205706076
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4954187666666667,
+        "std": 0.0034878759999620473
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.41885135690371195,
+        "std": 0.005973321520404613
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5032338844444445,
+        "std": 0.004147338525428492
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4912496511111111,
+        "std": 0.0025557312941034216
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "sau": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8321999907493591,
+            "retain_acc": 0.9201111197471619,
+            "forget_acc": 0.04100000113248825,
+            "mia_loss": 0.5426145,
+            "mia_entropy": 0.48816399999999993,
+            "mia_msp": 0.487558
+          },
+          "mean_sev5": {
+            "retain_acc": 0.4652740716934204,
+            "forget_acc": 0.0038000000873580574,
+            "mia_loss": 0.5012413,
+            "mia_entropy": 0.4963903666666667,
+            "mia_msp": 0.4960937666666666
+          },
+          "mean_all": {
+            "retain_acc": 0.6524666690826416,
+            "forget_acc": 0.008186666740414997,
+            "mia_loss": 0.5160090066666666,
+            "mia_entropy": 0.49126373333333323,
+            "mia_msp": 0.4917540533333333
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.8303999900817871,
+            "retain_acc": 0.9207777976989746,
+            "forget_acc": 0.017000000923871994,
+            "mia_loss": 0.5400715,
+            "mia_entropy": 0.478527,
+            "mia_msp": 0.47987900000000006
+          },
+          "mean_sev5": {
+            "retain_acc": 0.47228148182233176,
+            "forget_acc": 0.001266666711308062,
+            "mia_loss": 0.5005712666666666,
+            "mia_entropy": 0.4949206333333333,
+            "mia_msp": 0.4959565
+          },
+          "mean_all": {
+            "retain_acc": 0.6605644468466441,
+            "forget_acc": 0.003053333372808993,
+            "mia_loss": 0.5117588,
+            "mia_entropy": 0.49031948,
+            "mia_msp": 0.49035684
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.8307999968528748,
+            "retain_acc": 0.9185555577278137,
+            "forget_acc": 0.04100000113248825,
+            "mia_loss": 0.535271,
+            "mia_entropy": 0.486705,
+            "mia_msp": 0.48675
+          },
+          "mean_sev5": {
+            "retain_acc": 0.47486666440963743,
+            "forget_acc": 0.005199999983112017,
+            "mia_loss": 0.5039733666666666,
+            "mia_entropy": 0.49625886666666663,
+            "mia_msp": 0.49442073333333336
+          },
+          "mean_all": {
+            "retain_acc": 0.6619022198518117,
+            "forget_acc": 0.00976000002430131,
+            "mia_loss": 0.51326364,
+            "mia_entropy": 0.49184598,
+            "mia_msp": 0.49118816
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9198148250579834,
+        "std": 0.0011403642091379446
+      },
+      "clean/forget_acc": {
+        "mean": 0.0330000010629495,
+        "std": 0.01385640658099567
+      },
+      "clean/mia_loss": {
+        "mean": 0.539319,
+        "std": 0.0037291339812347605
+      },
+      "clean/mia_entropy": {
+        "mean": 0.4844653333333333,
+        "std": 0.005194229715110143
+      },
+      "clean/acc_all": {
+        "mean": 0.8311333258946737,
+        "std": 0.0009451623079634869
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.4708074059751299,
+        "std": 0.004963278498863736
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.003422222260592712,
+        "std": 0.0019936937381570576
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.5019286444444444,
+        "std": 0.0018021939106215453
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4958566222222222,
+        "std": 0.000813252397840068
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.6583111119270325,
+        "std": 0.005105442515037505
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.007000000045841767,
+        "std": 0.0035072749787501425
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5136771488888888,
+        "std": 0.00215506528398491
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4911430644444444,
+        "std": 0.0007703708834446427
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "sau_ft": {
+      "seeds": [
+        0
+      ],
+      "n": 1,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8733000159263611,
+            "retain_acc": 0.9321110844612122,
+            "forget_acc": 0.3440000116825104,
+            "mia_loss": 0.561828,
+            "mia_entropy": 0.465891,
+            "mia_msp": 0.474322
+          },
+          "mean_sev5": {
+            "retain_acc": 0.4958518524964651,
+            "forget_acc": 0.05180000020191074,
+            "mia_loss": 0.49738293333333333,
+            "mia_entropy": 0.4922960666666667,
+            "mia_msp": 0.4941147
+          },
+          "mean_all": {
+            "retain_acc": 0.6828044434388478,
+            "forget_acc": 0.09925333349965512,
+            "mia_loss": 0.51209672,
+            "mia_entropy": 0.4848243733333333,
+            "mia_msp": 0.4875009666666667
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9321110844612122,
+        "std": 0.0
+      },
+      "clean/forget_acc": {
+        "mean": 0.3440000116825104,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.561828,
+        "std": 0.0
+      },
+      "clean/mia_entropy": {
+        "mean": 0.465891,
+        "std": 0.0
+      },
+      "clean/acc_all": {
+        "mean": 0.8733000159263611,
+        "std": 0.0
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.4958518524964651,
+        "std": 0.0
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.05180000020191074,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.49738293333333333,
+        "std": 0.0
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4922960666666667,
+        "std": 0.0
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.6828044434388478,
+        "std": 0.0
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.09925333349965512,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.51209672,
+        "std": 0.0
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4848243733333333,
+        "std": 0.0
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "sau_nocons": {
+      "seeds": [
+        0
+      ],
+      "n": 1,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8339999914169312,
+            "retain_acc": 0.9248889088630676,
+            "forget_acc": 0.01600000075995922,
+            "mia_loss": 0.543342,
+            "mia_entropy": 0.48841100000000004,
+            "mia_msp": 0.4884185
+          },
+          "mean_sev5": {
+            "retain_acc": 0.43926666180292767,
+            "forget_acc": 0.0023333333587894837,
+            "mia_loss": 0.4977932666666666,
+            "mia_entropy": 0.5028009666666667,
+            "mia_msp": 0.5025698000000001
+          },
+          "mean_all": {
+            "retain_acc": 0.6289644428094228,
+            "forget_acc": 0.004240000053929786,
+            "mia_loss": 0.5122167066666667,
+            "mia_entropy": 0.4930526799999999,
+            "mia_msp": 0.49345479999999997
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9248889088630676,
+        "std": 0.0
+      },
+      "clean/forget_acc": {
+        "mean": 0.01600000075995922,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.543342,
+        "std": 0.0
+      },
+      "clean/mia_entropy": {
+        "mean": 0.48841100000000004,
+        "std": 0.0
+      },
+      "clean/acc_all": {
+        "mean": 0.8339999914169312,
+        "std": 0.0
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.43926666180292767,
+        "std": 0.0
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0023333333587894837,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.4977932666666666,
+        "std": 0.0
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.5028009666666667,
+        "std": 0.0
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.6289644428094228,
+        "std": 0.0
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.004240000053929786,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5122167066666667,
+        "std": 0.0
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4930526799999999,
+        "std": 0.0
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "sau_nocorrupt": {
+      "seeds": [
+        0
+      ],
+      "n": 1,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.7935000061988831,
+            "retain_acc": 0.8816666603088379,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5080020000000001,
+            "mia_entropy": 0.492522,
+            "mia_msp": 0.497
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2480888878305753,
+            "forget_acc": 0.0,
+            "mia_loss": 0.4988835333333333,
+            "mia_entropy": 0.49220493333333337,
+            "mia_msp": 0.49510306666666665
+          },
+          "mean_all": {
+            "retain_acc": 0.34488740970691045,
+            "forget_acc": 0.0,
+            "mia_loss": 0.50072414,
+            "mia_entropy": 0.49304815999999996,
+            "mia_msp": 0.49431917999999986
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.8816666603088379,
+        "std": 0.0
+      },
+      "clean/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "clean/mia_loss": {
+        "mean": 0.5080020000000001,
+        "std": 0.0
+      },
+      "clean/mia_entropy": {
+        "mean": 0.492522,
+        "std": 0.0
+      },
+      "clean/acc_all": {
+        "mean": 0.7935000061988831,
+        "std": 0.0
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.2480888878305753,
+        "std": 0.0
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.4988835333333333,
+        "std": 0.0
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.49220493333333337,
+        "std": 0.0
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.34488740970691045,
+        "std": 0.0
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.50072414,
+        "std": 0.0
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.49304815999999996,
+        "std": 0.0
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    },
+    "ssd": {
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "n": 3,
+      "per_seed": {
+        "0": {
+          "clean": {
+            "acc_all": 0.8522999882698059,
+            "retain_acc": 0.9470000267028809,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5588690000000001,
+            "mia_entropy": 0.446412,
+            "mia_msp": 0.45350799999999997
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2771555533011754,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5034846666666666,
+            "mia_entropy": 0.49369823333333335,
+            "mia_msp": 0.4934408333333334
+          },
+          "mean_all": {
+            "retain_acc": 0.4044696271419525,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5104170533333333,
+            "mia_entropy": 0.48779529333333327,
+            "mia_msp": 0.4888514466666667
+          }
+        },
+        "1": {
+          "clean": {
+            "acc_all": 0.8533999919891357,
+            "retain_acc": 0.9471111297607422,
+            "forget_acc": 0.009999999776482582,
+            "mia_loss": 0.5672600000000001,
+            "mia_entropy": 0.431701,
+            "mia_msp": 0.437166
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2893629630406698,
+            "forget_acc": 0.0016000000449518362,
+            "mia_loss": 0.5020910333333333,
+            "mia_entropy": 0.4976781333333334,
+            "mia_msp": 0.4976846333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.41512148241202035,
+            "forget_acc": 0.0029200000129640104,
+            "mia_loss": 0.5074418333333333,
+            "mia_entropy": 0.4908948933333333,
+            "mia_msp": 0.4911609533333333
+          }
+        },
+        "2": {
+          "clean": {
+            "acc_all": 0.8532999753952026,
+            "retain_acc": 0.9481111168861389,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5602465,
+            "mia_entropy": 0.447405,
+            "mia_msp": 0.45302
+          },
+          "mean_sev5": {
+            "retain_acc": 0.2900740767518679,
+            "forget_acc": 0.0,
+            "mia_loss": 0.49870939999999997,
+            "mia_entropy": 0.4995873666666667,
+            "mia_msp": 0.4999086333333333
+          },
+          "mean_all": {
+            "retain_acc": 0.4187288888295492,
+            "forget_acc": 0.0,
+            "mia_loss": 0.5072876199999999,
+            "mia_entropy": 0.4933596266666667,
+            "mia_msp": 0.4947562400000001
+          }
+        }
+      },
+      "clean/retain_acc": {
+        "mean": 0.9474074244499207,
+        "std": 0.0006119421998519375
+      },
+      "clean/forget_acc": {
+        "mean": 0.0033333332588275275,
+        "std": 0.005773502562848416
+      },
+      "clean/mia_loss": {
+        "mean": 0.5621251666666667,
+        "std": 0.004499917952955773
+      },
+      "clean/mia_entropy": {
+        "mean": 0.4418393333333333,
+        "std": 0.008794081210298958
+      },
+      "clean/acc_all": {
+        "mean": 0.8529999852180481,
+        "std": 0.0006082743011395244
+      },
+      "mean_sev5/retain_acc": {
+        "mean": 0.28553086436457104,
+        "std": 0.007261941698612107
+      },
+      "mean_sev5/forget_acc": {
+        "mean": 0.0005333333483172788,
+        "std": 0.0009237604566563559
+      },
+      "mean_sev5/mia_loss": {
+        "mean": 0.5014283666666666,
+        "std": 0.0024556339848962917
+      },
+      "mean_sev5/mia_entropy": {
+        "mean": 0.4969879111111111,
+        "std": 0.0030046260818081096
+      },
+      "mean_sev5/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      },
+      "mean_all/retain_acc": {
+        "mean": 0.41277333279450734,
+        "std": 0.007413972682611557
+      },
+      "mean_all/forget_acc": {
+        "mean": 0.0009733333376546701,
+        "std": 0.0016858627935184823
+      },
+      "mean_all/mia_loss": {
+        "mean": 0.5083821688888889,
+        "std": 0.0017639476933078329
+      },
+      "mean_all/mia_entropy": {
+        "mean": 0.4906832711111111,
+        "std": 0.002788196430457354
+      },
+      "mean_all/acc_all": {
+        "mean": NaN,
+        "std": NaN
+      }
+    }
+  },
+  "rank_corr": {
+    "retain_acc": {
+      "clean_vs_sev5": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": -0.4285714285714286,
+            "kendall": -0.4666666666666666,
+            "clean_values": [
+              0.9457777738571167,
+              0.8727777600288391,
+              0.9367777705192566,
+              0.9470000267028809,
+              0.9430000185966492,
+              0.9201111197471619
+            ],
+            "shift_values": [
+              0.29015555530786513,
+              0.2785037020842234,
+              0.2970148131251335,
+              0.2771555533011754,
+              0.2923259288072586,
+              0.4652740716934204
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": -0.2571428571428572,
+            "kendall": -0.2,
+            "clean_values": [
+              0.9448888897895813,
+              0.8744444251060486,
+              0.9412222504615784,
+              0.9471111297607422,
+              0.9470000267028809,
+              0.9207777976989746
+            ],
+            "shift_values": [
+              0.28731851776440936,
+              0.28919259111086526,
+              0.28640000025431317,
+              0.2893629630406698,
+              0.28086666713158287,
+              0.47228148182233176
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": 0.14285714285714288,
+            "kendall": 0.06666666666666665,
+            "clean_values": [
+              0.9453333616256714,
+              0.8703333139419556,
+              0.9404444694519043,
+              0.9481111168861389,
+              0.9457777738571167,
+              0.9185555577278137
+            ],
+            "shift_values": [
+              0.29519999821980797,
+              0.28337037066618603,
+              0.2886222243309021,
+              0.2900740767518679,
+              0.28605185051759086,
+              0.47486666440963743
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": -0.1611571107875325,
+          "kendall": -0.17763542324587553,
+          "n": 18
+        }
+      },
+      "clean_vs_all": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": -0.08571428571428573,
+            "kendall": -0.2,
+            "clean_values": [
+              0.9457777738571167,
+              0.8727777600288391,
+              0.9367777705192566,
+              0.9470000267028809,
+              0.9430000185966492,
+              0.9201111197471619
+            ],
+            "shift_values": [
+              0.41942518671353657,
+              0.37861333360274635,
+              0.42063111076752346,
+              0.4044696271419525,
+              0.4243437019983927,
+              0.6524666690826416
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": 0.3714285714285715,
+            "kendall": 0.3333333333333333,
+            "clean_values": [
+              0.9448888897895813,
+              0.8744444251060486,
+              0.9412222504615784,
+              0.9471111297607422,
+              0.9470000267028809,
+              0.9207777976989746
+            ],
+            "shift_values": [
+              0.411988149980704,
+              0.38639703541994097,
+              0.4114903716246287,
+              0.41512148241202035,
+              0.4197185178597768,
+              0.6605644468466441
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": 0.14285714285714288,
+            "kendall": 0.06666666666666665,
+            "clean_values": [
+              0.9453333616256714,
+              0.8703333139419556,
+              0.9404444694519043,
+              0.9481111168861389,
+              0.9457777738571167,
+              0.9185555577278137
+            ],
+            "shift_values": [
+              0.42378370424111683,
+              0.39204592545827227,
+              0.416642963886261,
+              0.4187288888295492,
+              0.4124918508529663,
+              0.6619022198518117
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.08161161379625045,
+          "kendall": -0.006579089749847241,
+          "n": 18
+        }
+      },
+      "clean_vs_all_without_sau": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 5,
+            "spearman": 0.09999999999999999,
+            "kendall": 0.0,
+            "clean_values": [
+              0.9457777738571167,
+              0.8727777600288391,
+              0.9367777705192566,
+              0.9470000267028809,
+              0.9430000185966492
+            ],
+            "shift_values": [
+              0.41942518671353657,
+              0.37861333360274635,
+              0.42063111076752346,
+              0.4044696271419525,
+              0.4243437019983927
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 5,
+            "spearman": 0.8999999999999998,
+            "kendall": 0.7999999999999999,
+            "clean_values": [
+              0.9448888897895813,
+              0.8744444251060486,
+              0.9412222504615784,
+              0.9471111297607422,
+              0.9470000267028809
+            ],
+            "shift_values": [
+              0.411988149980704,
+              0.38639703541994097,
+              0.4114903716246287,
+              0.41512148241202035,
+              0.4197185178597768
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 5,
+            "spearman": 0.49999999999999994,
+            "kendall": 0.39999999999999997,
+            "clean_values": [
+              0.9453333616256714,
+              0.8703333139419556,
+              0.9404444694519043,
+              0.9481111168861389,
+              0.9457777738571167
+            ],
+            "shift_values": [
+              0.42378370424111683,
+              0.39204592545827227,
+              0.416642963886261,
+              0.4187288888295492,
+              0.4124918508529663
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.3864049116669826,
+          "kendall": 0.259627386898492,
+          "n": 15
+        }
+      }
+    },
+    "forget_acc": {
+      "clean_vs_sev5": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7730000019073486,
+              0.05900000035762787,
+              0.0,
+              0.0,
+              0.0,
+              0.04100000113248825
+            ],
+            "shift_values": [
+              0.17486666986563554,
+              0.011533333539652328,
+              0.0,
+              0.0,
+              0.0,
+              0.0038000000873580574
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": 0.9411764705882354,
+            "kendall": 0.8571428571428572,
+            "clean_values": [
+              0.7799999713897705,
+              0.07500000298023224,
+              0.0,
+              0.009999999776482582,
+              0.0,
+              0.017000000923871994
+            ],
+            "shift_values": [
+              0.1610666683719804,
+              0.009866666661885877,
+              0.0,
+              0.0016000000449518362,
+              0.0,
+              0.001266666711308062
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7670000195503235,
+              0.06300000101327896,
+              0.0,
+              0.0,
+              0.0,
+              0.04100000113248825
+            ],
+            "shift_values": [
+              0.173400001352032,
+              0.0075333335592101015,
+              0.0,
+              0.0,
+              0.0,
+              0.005199999983112017
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.9836067145348192,
+          "kendall": 0.9156700349488488,
+          "n": 18
+        }
+      },
+      "clean_vs_all": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7730000019073486,
+              0.05900000035762787,
+              0.0,
+              0.0,
+              0.0,
+              0.04100000113248825
+            ],
+            "shift_values": [
+              0.2742799997500454,
+              0.01306666671608885,
+              0.0,
+              0.0,
+              0.0,
+              0.008186666740414997
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7799999713897705,
+              0.07500000298023224,
+              0.0,
+              0.009999999776482582,
+              0.0,
+              0.017000000923871994
+            ],
+            "shift_values": [
+              0.24684000005945564,
+              0.012813333356752991,
+              0.0,
+              0.0029200000129640104,
+              0.0,
+              0.003053333372808993
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7670000195503235,
+              0.06300000101327896,
+              0.0,
+              0.0,
+              0.0,
+              0.04100000113248825
+            ],
+            "shift_values": [
+              0.2706266670844828,
+              0.011186666827027996,
+              0.0,
+              0.0,
+              0.0,
+              0.00976000002430131
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.985867879395819,
+          "kendall": 0.9317344215268987,
+          "n": 18
+        }
+      },
+      "clean_vs_all_without_sau": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 5,
+            "spearman": 0.9999999999999999,
+            "kendall": 0.9999999999999998,
+            "clean_values": [
+              0.7730000019073486,
+              0.05900000035762787,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shift_values": [
+              0.2742799997500454,
+              0.01306666671608885,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 5,
+            "spearman": 1.0,
+            "kendall": 1.0,
+            "clean_values": [
+              0.7799999713897705,
+              0.07500000298023224,
+              0.0,
+              0.009999999776482582,
+              0.0
+            ],
+            "shift_values": [
+              0.24684000005945564,
+              0.012813333356752991,
+              0.0,
+              0.0029200000129640104,
+              0.0
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 5,
+            "spearman": 0.9999999999999999,
+            "kendall": 0.9999999999999998,
+            "clean_values": [
+              0.7670000195503235,
+              0.06300000101327896,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "shift_values": [
+              0.2706266670844828,
+              0.011186666827027996,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.9747899159663863,
+          "kendall": 0.896103896103896,
+          "n": 15
+        }
+      }
+    },
+    "mia_loss": {
+      "clean_vs_sev5": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": 0.08571428571428573,
+            "kendall": 0.06666666666666665,
+            "clean_values": [
+              0.571078,
+              0.5383020000000001,
+              0.5437609999999999,
+              0.5588690000000001,
+              0.5283180000000001,
+              0.5426145
+            ],
+            "shift_values": [
+              0.4970222,
+              0.5124896333333334,
+              0.5012456666666666,
+              0.5034846666666666,
+              0.4951053666666667,
+              0.5012413
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": 0.028571428571428574,
+            "kendall": -0.06666666666666665,
+            "clean_values": [
+              0.574181,
+              0.533339,
+              0.531574,
+              0.5672600000000001,
+              0.560074,
+              0.5400715
+            ],
+            "shift_values": [
+              0.5003061,
+              0.5094532333333334,
+              0.49884826666666665,
+              0.5020910333333333,
+              0.5005450666666665,
+              0.5005712666666666
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": -0.2571428571428572,
+            "kendall": -0.2,
+            "clean_values": [
+              0.576354,
+              0.5312319999999999,
+              0.5350710000000001,
+              0.5602465,
+              0.537898,
+              0.535271
+            ],
+            "shift_values": [
+              0.49858109999999994,
+              0.5061239666666666,
+              0.48930843333333335,
+              0.49870939999999997,
+              0.4945234666666666,
+              0.5039733666666666
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": -0.12693498452012383,
+          "kendall": -0.12418300653594773,
+          "n": 18
+        }
+      },
+      "clean_vs_all": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 6,
+            "spearman": 0.08571428571428573,
+            "kendall": 0.06666666666666665,
+            "clean_values": [
+              0.571078,
+              0.5383020000000001,
+              0.5437609999999999,
+              0.5588690000000001,
+              0.5283180000000001,
+              0.5426145
+            ],
+            "shift_values": [
+              0.5063892266666666,
+              0.5105177466666666,
+              0.50636794,
+              0.5104170533333333,
+              0.4989868933333334,
+              0.5160090066666666
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 6,
+            "spearman": 0.6571428571428573,
+            "kendall": 0.6,
+            "clean_values": [
+              0.574181,
+              0.533339,
+              0.531574,
+              0.5672600000000001,
+              0.560074,
+              0.5400715
+            ],
+            "shift_values": [
+              0.5075846599999999,
+              0.5065631,
+              0.49903257999999995,
+              0.5074418333333333,
+              0.5072738133333333,
+              0.5117588
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 6,
+            "spearman": -0.08571428571428573,
+            "kendall": 0.06666666666666665,
+            "clean_values": [
+              0.576354,
+              0.5312319999999999,
+              0.5350710000000001,
+              0.5602465,
+              0.537898,
+              0.535271
+            ],
+            "shift_values": [
+              0.5098015133333333,
+              0.5104943200000001,
+              0.49950390666666666,
+              0.5072876199999999,
+              0.5034409466666667,
+              0.51326364
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun",
+              "sau"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.2425180598555212,
+          "kendall": 0.21568627450980396,
+          "n": 18
+        }
+      },
+      "clean_vs_all_without_sau": {
+        "per_seed": [
+          {
+            "seed": 0,
+            "n": 5,
+            "spearman": 0.3,
+            "kendall": 0.19999999999999998,
+            "clean_values": [
+              0.571078,
+              0.5383020000000001,
+              0.5437609999999999,
+              0.5588690000000001,
+              0.5283180000000001
+            ],
+            "shift_values": [
+              0.5063892266666666,
+              0.5105177466666666,
+              0.50636794,
+              0.5104170533333333,
+              0.4989868933333334
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 1,
+            "n": 5,
+            "spearman": 0.9999999999999999,
+            "kendall": 0.9999999999999999,
+            "clean_values": [
+              0.574181,
+              0.533339,
+              0.531574,
+              0.5672600000000001,
+              0.560074
+            ],
+            "shift_values": [
+              0.5075846599999999,
+              0.5065631,
+              0.49903257999999995,
+              0.5074418333333333,
+              0.5072738133333333
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          },
+          {
+            "seed": 2,
+            "n": 5,
+            "spearman": 0.0,
+            "kendall": 0.19999999999999998,
+            "clean_values": [
+              0.576354,
+              0.5312319999999999,
+              0.5350710000000001,
+              0.5602465,
+              0.537898
+            ],
+            "shift_values": [
+              0.5098015133333333,
+              0.5104943200000001,
+              0.49950390666666666,
+              0.5072876199999999,
+              0.5034409466666667
+            ],
+            "methods": [
+              "ft",
+              "ga",
+              "rl",
+              "ssd",
+              "salun"
+            ]
+          }
+        ],
+        "pooled": {
+          "spearman": 0.4107142857142856,
+          "kendall": 0.37142857142857144,
+          "n": 15
+        }
+      }
+    }
+  },
+  "per_corruption_sev5": {
+    "retain_acc": {
+      "brightness": {
+        "base": [
+          0.7673333287239075,
+          0.0025409949840393123
+        ],
+        "ft": [
+          0.7958518664042155,
+          0.008871067630379804
+        ],
+        "ga": [
+          0.8117036819458008,
+          0.015076888643889669
+        ],
+        "retrain": [
+          0.8062222202618917,
+          0.005047901645386796
+        ],
+        "rl": [
+          0.7984444499015808,
+          0.002027597335244196
+        ],
+        "salun": [
+          0.8076666593551636,
+          0.012362332275878013
+        ],
+        "sau": [
+          0.8250740766525269,
+          0.011069543318038675
+        ],
+        "sau_ft": [
+          0.8343333601951599,
+          0.0
+        ],
+        "sau_nocons": [
+          0.8309999704360962,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.6729999780654907,
+          0.0
+        ],
+        "ssd": [
+          0.7989259163538615,
+          0.010108264726326177
+        ]
+      },
+      "contrast": {
+        "base": [
+          0.14844444394111633,
+          0.03598198892103154
+        ],
+        "ft": [
+          0.17181481420993805,
+          0.006444766015850437
+        ],
+        "ga": [
+          0.14922222246726355,
+          0.023781673799104855
+        ],
+        "retrain": [
+          0.1422222206989924,
+          0.018441435326434354
+        ],
+        "rl": [
+          0.1437777727842331,
+          0.004555553197860718
+        ],
+        "salun": [
+          0.10933333138624828,
+          0.015781298943362
+        ],
+        "sau": [
+          0.2491481453180313,
+          0.03463643960082972
+        ],
+        "sau_ft": [
+          0.26955556869506836,
+          0.0
+        ],
+        "sau_nocons": [
+          0.20466665923595428,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.17644444108009338,
+          0.0
+        ],
+        "ssd": [
+          0.14570370316505432,
+          0.023069493963696987
+        ]
+      },
+      "defocus_blur": {
+        "base": [
+          0.15422222266594568,
+          0.038656608457298805
+        ],
+        "ft": [
+          0.17840740581353506,
+          0.01122680430479114
+        ],
+        "ga": [
+          0.16685185333093008,
+          0.036175209253084845
+        ],
+        "retrain": [
+          0.16951852043469748,
+          0.018769013723898546
+        ],
+        "rl": [
+          0.16611111164093018,
+          0.025176659807390814
+        ],
+        "salun": [
+          0.1296666661898295,
+          0.016645912533513635
+        ],
+        "sau": [
+          0.27170370519161224,
+          0.02295791341626344
+        ],
+        "sau_ft": [
+          0.2759999930858612,
+          0.0
+        ],
+        "sau_nocons": [
+          0.24799999594688416,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.19566667079925537,
+          0.0
+        ],
+        "ssd": [
+          0.15833333631356558,
+          0.03381375979623369
+        ]
+      },
+      "elastic_transform": {
+        "base": [
+          0.14440741141637167,
+          0.003779952233251684
+        ],
+        "ft": [
+          0.14677777389685312,
+          0.011373025820341031
+        ],
+        "ga": [
+          0.13074073940515518,
+          0.007198536255175285
+        ],
+        "retrain": [
+          0.15151851872603098,
+          0.014916370349800302
+        ],
+        "rl": [
+          0.1494814803202947,
+          0.0130546451799815
+        ],
+        "salun": [
+          0.14203703651825586,
+          0.02625641335316113
+        ],
+        "sau": [
+          0.426074077685674,
+          0.009487051145799104
+        ],
+        "sau_ft": [
+          0.4519999921321869,
+          0.0
+        ],
+        "sau_nocons": [
+          0.3763333261013031,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.12533333897590637,
+          0.0
+        ],
+        "ssd": [
+          0.14462963243325552,
+          0.003281699546491717
+        ]
+      },
+      "fog": {
+        "base": [
+          0.13914814591407776,
+          0.003983509247125228
+        ],
+        "ft": [
+          0.13188888629277548,
+          0.0056009214834420356
+        ],
+        "ga": [
+          0.1478888839483261,
+          0.0034228722940334816
+        ],
+        "retrain": [
+          0.14499999582767487,
+          0.017155430397661098
+        ],
+        "rl": [
+          0.1324074094494184,
+          0.013802994882795114
+        ],
+        "salun": [
+          0.13311110933621725,
+          0.012114167358061432
+        ],
+        "sau": [
+          0.26374074816703796,
+          0.013082048008638443
+        ],
+        "sau_ft": [
+          0.312666654586792,
+          0.0
+        ],
+        "sau_nocons": [
+          0.23199999332427979,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.15166667103767395,
+          0.0
+        ],
+        "ssd": [
+          0.13792592783768973,
+          0.004451843609012531
+        ]
+      },
+      "frost": {
+        "base": [
+          0.58048148949941,
+          0.002097425781334698
+        ],
+        "ft": [
+          0.5860740939776102,
+          0.005801585848663407
+        ],
+        "ga": [
+          0.6057037115097046,
+          0.017368323054178195
+        ],
+        "retrain": [
+          0.585703710714976,
+          0.016102414633300737
+        ],
+        "rl": [
+          0.6092963020006815,
+          0.013553888194132231
+        ],
+        "salun": [
+          0.6055185397466024,
+          0.006170752847062276
+        ],
+        "sau": [
+          0.7471481362978617,
+          0.01367042286214276
+        ],
+        "sau_ft": [
+          0.7526666522026062,
+          0.0
+        ],
+        "sau_nocons": [
+          0.7382222414016724,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.38966667652130127,
+          0.0
+        ],
+        "ssd": [
+          0.596148153146108,
+          0.012283850884468216
+        ]
+      },
+      "gaussian_noise": {
+        "base": [
+          0.11222222447395325,
+          0.00038489809175244966
+        ],
+        "ft": [
+          0.11314814786116283,
+          0.0014330036278504934
+        ],
+        "ga": [
+          0.1252222235004107,
+          0.0037531847924626824
+        ],
+        "retrain": [
+          0.12133333583672841,
+          0.01464518720714325
+        ],
+        "rl": [
+          0.1132222240169843,
+          0.002714843278779342
+        ],
+        "salun": [
+          0.11488888909419377,
+          0.004427743895041637
+        ],
+        "sau": [
+          0.2777037024497986,
+          0.003913143504267378
+        ],
+        "sau_ft": [
+          0.3319999873638153,
+          0.0
+        ],
+        "sau_nocons": [
+          0.22155556082725525,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.1111111119389534,
+          0.0
+        ],
+        "ssd": [
+          0.11274074018001556,
+          0.0012878032705247238
+        ]
+      },
+      "glass_blur": {
+        "base": [
+          0.15125925838947296,
+          0.03753785384735552
+        ],
+        "ft": [
+          0.16603703300158182,
+          0.027123249279086846
+        ],
+        "ga": [
+          0.1426296333471934,
+          0.014886540989952408
+        ],
+        "retrain": [
+          0.17740740378697714,
+          0.004222707857704633
+        ],
+        "rl": [
+          0.17118518551190695,
+          0.023079664242717724
+        ],
+        "salun": [
+          0.15959259370962778,
+          0.01841943785848577
+        ],
+        "sau": [
+          0.40881480773289997,
+          0.01607325988216582
+        ],
+        "sau_ft": [
+          0.4441111087799072,
+          0.0
+        ],
+        "sau_nocons": [
+          0.3647777736186981,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.16899999976158142,
+          0.0
+        ],
+        "ssd": [
+          0.15674074242512384,
+          0.03312943806600625
+        ]
+      },
+      "impulse_noise": {
+        "base": [
+          0.11311111350854237,
+          0.001644293927630342
+        ],
+        "ft": [
+          0.11177777747313182,
+          0.0010715194377725146
+        ],
+        "ga": [
+          0.12611111253499985,
+          0.006049180773603676
+        ],
+        "retrain": [
+          0.12048147867123286,
+          0.013358460726313194
+        ],
+        "rl": [
+          0.11325925836960475,
+          0.0030516816735134964
+        ],
+        "salun": [
+          0.11707407236099243,
+          0.007845993178710452
+        ],
+        "sau": [
+          0.2955185075600942,
+          0.01117610760395718
+        ],
+        "sau_ft": [
+          0.3466666638851166,
+          0.0
+        ],
+        "sau_nocons": [
+          0.23666666448116302,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.1111111119389534,
+          0.0
+        ],
+        "ssd": [
+          0.11314815034468968,
+          0.0014501317628648207
+        ]
+      },
+      "jpeg_compression": {
+        "base": [
+          0.29422221581141156,
+          0.023383268919537636
+        ],
+        "ft": [
+          0.3542592525482178,
+          0.01733522793499302
+        ],
+        "ga": [
+          0.31200000643730164,
+          0.00702992586936533
+        ],
+        "retrain": [
+          0.37266666690508526,
+          0.0021886458906155795
+        ],
+        "rl": [
+          0.3538888891537984,
+          0.0230072322752904
+        ],
+        "salun": [
+          0.36707407236099243,
+          0.008205929322495897
+        ],
+        "sau": [
+          0.5475185314814249,
+          0.006488676041120707
+        ],
+        "sau_ft": [
+          0.5630000233650208,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5314444303512573,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.3067777752876282,
+          0.0
+        ],
+        "ssd": [
+          0.36118518312772113,
+          0.013344597705489004
+        ]
+      },
+      "motion_blur": {
+        "base": [
+          0.16659259299437204,
+          0.007281234425511858
+        ],
+        "ft": [
+          0.18237036963303885,
+          0.01097827443510455
+        ],
+        "ga": [
+          0.20803703864415488,
+          0.010494164304444721
+        ],
+        "retrain": [
+          0.1915555546681086,
+          0.016384281233088747
+        ],
+        "rl": [
+          0.18796296417713165,
+          0.015804885106771423
+        ],
+        "salun": [
+          0.17900000512599945,
+          0.008382080702967885
+        ],
+        "sau": [
+          0.41411110758781433,
+          0.007859880630412694
+        ],
+        "sau_ft": [
+          0.4421111047267914,
+          0.0
+        ],
+        "sau_nocons": [
+          0.3862222135066986,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.20733332633972168,
+          0.0
+        ],
+        "ssd": [
+          0.1715925931930542,
+          0.009235152569552476
+        ]
+      },
+      "pixelate": {
+        "base": [
+          0.17551851769288382,
+          0.03971540035123093
+        ],
+        "ft": [
+          0.1854444444179535,
+          0.04581659305985943
+        ],
+        "ga": [
+          0.15988888343175253,
+          0.027081724657581043
+        ],
+        "retrain": [
+          0.208925927678744,
+          0.01663936439144784
+        ],
+        "rl": [
+          0.16622221966584524,
+          0.05840133790907228
+        ],
+        "salun": [
+          0.166481484969457,
+          0.0381404715290213
+        ],
+        "sau": [
+          0.5032592614491781,
+          0.011417083990512444
+        ],
+        "sau_ft": [
+          0.5065555572509766,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4602222144603729,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.20366667211055756,
+          0.0
+        ],
+        "ssd": [
+          0.15907407303651175,
+          0.03006625513458825
+        ]
+      },
+      "shot_noise": {
+        "base": [
+          0.11351851870616277,
+          0.0005701789587809858
+        ],
+        "ft": [
+          0.11496296276648839,
+          0.0030171004372453094
+        ],
+        "ga": [
+          0.12866666913032532,
+          0.004191412152282122
+        ],
+        "retrain": [
+          0.12288889040549596,
+          0.01767295820928448
+        ],
+        "rl": [
+          0.11614814897378285,
+          0.006388969885828336
+        ],
+        "salun": [
+          0.11774074286222458,
+          0.010330547328338387
+        ],
+        "sau": [
+          0.32744444410006207,
+          0.005047908205239333
+        ],
+        "sau_ft": [
+          0.3773333430290222,
+          0.0
+        ],
+        "sau_nocons": [
+          0.27000001072883606,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.11133333295583725,
+          0.0
+        ],
+        "ssd": [
+          0.11329629768927892,
+          0.0010081953586563747
+        ]
+      },
+      "snow": {
+        "base": [
+          0.5116666754086813,
+          0.010765750074387799
+        ],
+        "ft": [
+          0.5491851766904196,
+          0.007781230813358846
+        ],
+        "ga": [
+          0.5331481496493021,
+          0.019130599100784268
+        ],
+        "retrain": [
+          0.5695925951004028,
+          0.0040159175900932546
+        ],
+        "rl": [
+          0.553851842880249,
+          0.012149438583928786
+        ],
+        "salun": [
+          0.5510370333989462,
+          0.007473689148959761
+        ],
+        "sau": [
+          0.6599999864896139,
+          0.008796061899157916
+        ],
+        "sau_ft": [
+          0.6712222099304199,
+          0.0
+        ],
+        "sau_nocons": [
+          0.6463333368301392,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.3338888883590698,
+          0.0
+        ],
+        "ssd": [
+          0.5507407387097677,
+          0.016899989289721376
+        ]
+      },
+      "zoom_blur": {
+        "base": [
+          0.5680370529492696,
+          0.016455080546163597
+        ],
+        "ft": [
+          0.5753703514734904,
+          0.009929586355026884
+        ],
+        "ga": [
+          0.5075185100237528,
+          0.03240946613038989
+        ],
+        "retrain": [
+          0.5944814880688986,
+          0.02743168367090039
+        ],
+        "rl": [
+          0.5849259297053019,
+          0.02648230593455718
+        ],
+        "salun": [
+          0.5959999958674113,
+          0.039772049928284606
+        ],
+        "sau": [
+          0.8448518514633179,
+          0.0029235777545932
+        ],
+        "sau_ft": [
+          0.8575555682182312,
+          0.0
+        ],
+        "sau_nocons": [
+          0.8415555357933044,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.45533332228660583,
+          0.0
+        ],
+        "ssd": [
+          0.5627777775128683,
+          0.014045328101425376
+        ]
+      }
+    },
+    "forget_acc": {
+      "brightness": {
+        "base": [
+          0.9363333185513815,
+          0.019399322571516872
+        ],
+        "ft": [
+          0.678000013033549,
+          0.01652270814986027
+        ],
+        "ga": [
+          0.09866666793823242,
+          0.027501514944338855
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.015333333673576513,
+          0.007637626089161128
+        ],
+        "sau_ft": [
+          0.19699999690055847,
+          0.0
+        ],
+        "sau_nocons": [
+          0.012000000104308128,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.004666666810711225,
+          0.008082904018147255
+        ]
+      },
+      "contrast": {
+        "base": [
+          0.3060000085194285,
+          0.31657385407267247
+        ],
+        "ft": [
+          0.005333333509042859,
+          0.0075718780207978936
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.0,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "defocus_blur": {
+        "base": [
+          0.2896666649418573,
+          0.3846223251050758
+        ],
+        "ft": [
+          0.0003333333491658171,
+          0.000577350296612292
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.0,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "elastic_transform": {
+        "base": [
+          0.17800000309944153,
+          0.05144900068938216
+        ],
+        "ft": [
+          0.055999999245007835,
+          0.014177444604292424
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.009999999776482582,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "fog": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "ft": [
+          0.0,
+          0.0
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.0,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "frost": {
+        "base": [
+          0.7296666701634725,
+          0.05658033359181182
+        ],
+        "ft": [
+          0.375,
+          0.01058299853078829
+        ],
+        "ga": [
+          0.00800000037997961,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.006333333362514774,
+          0.0037859387900283175
+        ],
+        "sau_ft": [
+          0.13199999928474426,
+          0.0
+        ],
+        "sau_nocons": [
+          0.006000000052154064,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.001000000008692344,
+          0.0017320508226244587
+        ]
+      },
+      "gaussian_noise": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "ft": [
+          0.0,
+          0.0
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.00800000037997961,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "glass_blur": {
+        "base": [
+          0.3446666623155276,
+          0.2595078607991291
+        ],
+        "ft": [
+          0.0250000002173086,
+          0.026664582881228138
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.0,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "impulse_noise": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "ft": [
+          0.0,
+          0.0
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.007000000216066837,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "jpeg_compression": {
+        "base": [
+          0.7566666603088379,
+          0.020840637779204505
+        ],
+        "ft": [
+          0.3973333438237508,
+          0.01616580588549715
+        ],
+        "ga": [
+          0.0026666667157163224,
+          0.0028867513486366255
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.003999999957159162,
+          0.001732050688199624
+        ],
+        "sau_ft": [
+          0.07500000298023224,
+          0.0
+        ],
+        "sau_nocons": [
+          0.003000000026077032,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0006666666983316342,
+          0.001154700593224584
+        ]
+      },
+      "motion_blur": {
+        "base": [
+          0.35199999809265137,
+          0.09402659235987629
+        ],
+        "ft": [
+          0.0933333324889342,
+          0.04986314343329951
+        ],
+        "ga": [
+          0.005333333509042859,
+          0.003055050583007101
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0003333333491658171,
+          0.000577350296612292
+        ],
+        "sau_ft": [
+          0.004999999888241291,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "pixelate": {
+        "base": [
+          0.13566666344801584,
+          0.07145161220056616
+        ],
+        "ft": [
+          0.029666666872799397,
+          0.03194265654892889
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.014000000432133675,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "shot_noise": {
+        "base": [
+          0.0,
+          0.0
+        ],
+        "ft": [
+          0.0,
+          0.0
+        ],
+        "ga": [
+          0.0,
+          0.0
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.0,
+          0.0
+        ],
+        "sau_ft": [
+          0.004000000189989805,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0,
+          0.0
+        ]
+      },
+      "snow": {
+        "base": [
+          0.8099999825159708,
+          0.05038849852814038
+        ],
+        "ft": [
+          0.4790000021457672,
+          0.022715628250759484
+        ],
+        "ga": [
+          0.019666666785875957,
+          0.0066583281375021675
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.004000000151184698,
+          0.0030000000842846934
+        ],
+        "sau_ft": [
+          0.13600000739097595,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0020000000949949026,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0006666666983316342,
+          0.001154700593224584
+        ]
+      },
+      "zoom_blur": {
+        "base": [
+          0.7466666499773661,
+          0.020526414445969473
+        ],
+        "ft": [
+          0.407666673262914,
+          0.04384442784444113
+        ],
+        "ga": [
+          0.010333333474894365,
+          0.0035118847179408663
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.02133333341528972,
+          0.014011899663978276
+        ],
+        "sau_ft": [
+          0.1889999955892563,
+          0.0
+        ],
+        "sau_nocons": [
+          0.012000000104308128,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.001000000008692344,
+          0.0017320508226244587
+        ]
+      }
+    },
+    "mia_loss": {
+      "brightness": {
+        "base": [
+          0.5132310000000001,
+          0.0027384682305989887
+        ],
+        "ft": [
+          0.5160963333333334,
+          0.0013079871304157763
+        ],
+        "ga": [
+          0.498353,
+          0.006330157344016008
+        ],
+        "retrain": [
+          0.4963841666666667,
+          0.008005589927252891
+        ],
+        "rl": [
+          0.5029340000000001,
+          0.02083680764896581
+        ],
+        "salun": [
+          0.49674666666666667,
+          0.0015661600599342874
+        ],
+        "sau": [
+          0.5097258333333333,
+          0.00475857264138454
+        ],
+        "sau_ft": [
+          0.516458,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5071410000000001,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4935305,
+          0.0
+        ],
+        "ssd": [
+          0.506246,
+          0.01669366969842166
+        ]
+      },
+      "contrast": {
+        "base": [
+          0.47757166666666667,
+          0.009319505691469564
+        ],
+        "ft": [
+          0.48244233333333336,
+          0.007628884999351708
+        ],
+        "ga": [
+          0.4939473333333333,
+          0.012169258824321747
+        ],
+        "retrain": [
+          0.5033423333333332,
+          0.0029334304718764267
+        ],
+        "rl": [
+          0.48499033333333336,
+          0.007305274555643558
+        ],
+        "salun": [
+          0.47668499999999997,
+          0.0066866541708091995
+        ],
+        "sau": [
+          0.4799961666666667,
+          0.0029970483952271006
+        ],
+        "sau_ft": [
+          0.49332149999999997,
+          0.0
+        ],
+        "sau_nocons": [
+          0.48063199999999995,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.47891999999999996,
+          0.0
+        ],
+        "ssd": [
+          0.48661083333333327,
+          0.006434453091237331
+        ]
+      },
+      "defocus_blur": {
+        "base": [
+          0.4723556666666667,
+          0.005423710937479347
+        ],
+        "ft": [
+          0.4713133333333333,
+          0.007646192603729882
+        ],
+        "ga": [
+          0.4975215,
+          0.011414011531884862
+        ],
+        "retrain": [
+          0.5081913333333333,
+          0.0039613578900843036
+        ],
+        "rl": [
+          0.48187433333333335,
+          0.005051376973987722
+        ],
+        "salun": [
+          0.4802668333333333,
+          0.0006503830281713672
+        ],
+        "sau": [
+          0.49186599999999997,
+          0.01238947097337083
+        ],
+        "sau_ft": [
+          0.48450099999999996,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4886875,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4870625,
+          0.0
+        ],
+        "ssd": [
+          0.4761223333333333,
+          0.005500416923591686
+        ]
+      },
+      "elastic_transform": {
+        "base": [
+          0.48595016666666674,
+          0.004623092210126635
+        ],
+        "ft": [
+          0.48959033333333335,
+          0.014542887620185095
+        ],
+        "ga": [
+          0.5059013333333334,
+          0.019593586459179295
+        ],
+        "retrain": [
+          0.5031783333333333,
+          0.006987006106576245
+        ],
+        "rl": [
+          0.485488,
+          0.006155348304523497
+        ],
+        "salun": [
+          0.4908876666666666,
+          0.006466986650158936
+        ],
+        "sau": [
+          0.5085096666666666,
+          0.013651761253894348
+        ],
+        "sau_ft": [
+          0.5003340000000001,
+          0.0
+        ],
+        "sau_nocons": [
+          0.496748,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4904285,
+          0.0
+        ],
+        "ssd": [
+          0.48893133333333333,
+          0.003153552018491755
+        ]
+      },
+      "fog": {
+        "base": [
+          0.5011498333333334,
+          0.0042776121941257746
+        ],
+        "ft": [
+          0.5007763333333334,
+          0.008915299004146353
+        ],
+        "ga": [
+          0.5077116666666667,
+          0.010280954835682038
+        ],
+        "retrain": [
+          0.5014176666666668,
+          0.010978832011344997
+        ],
+        "rl": [
+          0.4989033333333334,
+          0.01856245515370563
+        ],
+        "salun": [
+          0.5040166666666667,
+          0.010772548553305911
+        ],
+        "sau": [
+          0.4883108333333333,
+          0.005750962796204908
+        ],
+        "sau_ft": [
+          0.5183180000000001,
+          0.0
+        ],
+        "sau_nocons": [
+          0.48779,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.493441,
+          0.0
+        ],
+        "ssd": [
+          0.4997023333333333,
+          0.003188603508329817
+        ]
+      },
+      "frost": {
+        "base": [
+          0.52195,
+          0.006439971040307561
+        ],
+        "ft": [
+          0.5260165,
+          0.004768370030733785
+        ],
+        "ga": [
+          0.5238911666666667,
+          0.011160764717676547
+        ],
+        "retrain": [
+          0.506718,
+          0.009821540154171304
+        ],
+        "rl": [
+          0.518596,
+          0.008187406365876802
+        ],
+        "salun": [
+          0.5148546666666667,
+          0.011936691682930142
+        ],
+        "sau": [
+          0.525383,
+          0.010212718590071909
+        ],
+        "sau_ft": [
+          0.5138389999999999,
+          0.0
+        ],
+        "sau_nocons": [
+          0.52461,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.49658599999999997,
+          0.0
+        ],
+        "ssd": [
+          0.5341243333333333,
+          0.005441572413680944
+        ]
+      },
+      "gaussian_noise": {
+        "base": [
+          0.5087193333333333,
+          0.013980012288382802
+        ],
+        "ft": [
+          0.5069611666666667,
+          0.013471884652242696
+        ],
+        "ga": [
+          0.5156993333333333,
+          0.023036776067482508
+        ],
+        "retrain": [
+          0.5029196666666667,
+          0.021011450695592904
+        ],
+        "rl": [
+          0.5102176666666667,
+          0.016478723261628397
+        ],
+        "salun": [
+          0.5011476666666667,
+          0.006589011882166652
+        ],
+        "sau": [
+          0.498277,
+          0.008926722074759589
+        ],
+        "sau_ft": [
+          0.49108300000000005,
+          0.0
+        ],
+        "sau_nocons": [
+          0.489442,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5250785,
+          0.0
+        ],
+        "ssd": [
+          0.5179258333333333,
+          0.00862089749291411
+        ]
+      },
+      "glass_blur": {
+        "base": [
+          0.48171800000000004,
+          0.002967232212011709
+        ],
+        "ft": [
+          0.4819356666666667,
+          0.005470220318536845
+        ],
+        "ga": [
+          0.5019896666666667,
+          0.009015005342945342
+        ],
+        "retrain": [
+          0.5013766666666667,
+          0.005074555382822551
+        ],
+        "rl": [
+          0.4842576666666667,
+          0.008194274484866449
+        ],
+        "salun": [
+          0.48854116666666664,
+          0.004723162773326111
+        ],
+        "sau": [
+          0.4945026666666667,
+          0.003604096881790645
+        ],
+        "sau_ft": [
+          0.4831445,
+          0.0
+        ],
+        "sau_nocons": [
+          0.485487,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.489503,
+          0.0
+        ],
+        "ssd": [
+          0.48498233333333335,
+          0.0016158410606657372
+        ]
+      },
+      "impulse_noise": {
+        "base": [
+          0.5077563333333334,
+          0.010390019457793803
+        ],
+        "ft": [
+          0.50486,
+          0.007610496501543155
+        ],
+        "ga": [
+          0.5111146666666666,
+          0.009619723311163026
+        ],
+        "retrain": [
+          0.4960535,
+          0.019214169712740654
+        ],
+        "rl": [
+          0.5003695,
+          0.018803061725421236
+        ],
+        "salun": [
+          0.5040901666666667,
+          0.017541585606305192
+        ],
+        "sau": [
+          0.47702399999999995,
+          0.004501012219490186
+        ],
+        "sau_ft": [
+          0.47189,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4804975,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.50417,
+          0.0
+        ],
+        "ssd": [
+          0.5113641666666666,
+          0.007585922922316883
+        ]
+      },
+      "jpeg_compression": {
+        "base": [
+          0.48751933333333336,
+          0.009919358678026178
+        ],
+        "ft": [
+          0.48837400000000003,
+          0.014114165260474997
+        ],
+        "ga": [
+          0.5009455,
+          0.012887816814728555
+        ],
+        "retrain": [
+          0.5020423333333333,
+          0.010000457106219328
+        ],
+        "rl": [
+          0.491786,
+          0.010211993145316952
+        ],
+        "salun": [
+          0.4961615,
+          0.012909350864780128
+        ],
+        "sau": [
+          0.4966623333333333,
+          0.012803428928741475
+        ],
+        "sau_ft": [
+          0.486704,
+          0.0
+        ],
+        "sau_nocons": [
+          0.492615,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5107255,
+          0.0
+        ],
+        "ssd": [
+          0.4908303333333333,
+          0.010062209763930293
+        ]
+      },
+      "motion_blur": {
+        "base": [
+          0.49581549999999996,
+          0.00366135415522725
+        ],
+        "ft": [
+          0.49601866666666666,
+          0.00405895360078592
+        ],
+        "ga": [
+          0.5044343333333333,
+          0.007552432808925409
+        ],
+        "retrain": [
+          0.5058976666666667,
+          0.007181463940822521
+        ],
+        "rl": [
+          0.4928219999999999,
+          0.006726535438098883
+        ],
+        "salun": [
+          0.4939346666666667,
+          0.0071736267907756175
+        ],
+        "sau": [
+          0.5032933333333334,
+          0.0015019948679451285
+        ],
+        "sau_ft": [
+          0.49291999999999997,
+          0.0
+        ],
+        "sau_nocons": [
+          0.499135,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.493306,
+          0.0
+        ],
+        "ssd": [
+          0.49268466666666666,
+          0.00505630520571427
+        ]
+      },
+      "pixelate": {
+        "base": [
+          0.4918925,
+          0.005813019933734954
+        ],
+        "ft": [
+          0.4912026666666667,
+          0.0036256421959886625
+        ],
+        "ga": [
+          0.4998808333333334,
+          0.005062201159903992
+        ],
+        "retrain": [
+          0.4968136666666667,
+          0.003151140957388793
+        ],
+        "rl": [
+          0.48161950000000003,
+          0.003384882457338809
+        ],
+        "salun": [
+          0.48235633333333333,
+          0.009255434097509048
+        ],
+        "sau": [
+          0.5024953333333334,
+          0.008129234055760362
+        ],
+        "sau_ft": [
+          0.48657,
+          0.0
+        ],
+        "sau_nocons": [
+          0.504942,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5068065,
+          0.0
+        ],
+        "ssd": [
+          0.494877,
+          0.00021309387602653517
+        ]
+      },
+      "shot_noise": {
+        "base": [
+          0.517893,
+          0.01286102390947159
+        ],
+        "ft": [
+          0.5153856666666666,
+          0.01248367222948973
+        ],
+        "ga": [
+          0.5151155,
+          0.019700670756347367
+        ],
+        "retrain": [
+          0.4974015,
+          0.0067998972602532634
+        ],
+        "rl": [
+          0.5056561666666667,
+          0.01799448154527753
+        ],
+        "salun": [
+          0.507692,
+          0.009924811383598214
+        ],
+        "sau": [
+          0.5052316666666666,
+          0.0051351589394422826
+        ],
+        "sau_ft": [
+          0.480616,
+          0.0
+        ],
+        "sau_nocons": [
+          0.490259,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.510097,
+          0.0
+        ],
+        "ssd": [
+          0.5196633333333333,
+          0.013111641290598691
+        ]
+      },
+      "snow": {
+        "base": [
+          0.5000311666666667,
+          0.004357478466192743
+        ],
+        "ft": [
+          0.501344,
+          0.005733644477991291
+        ],
+        "ga": [
+          0.5325483333333333,
+          0.001339503763836943
+        ],
+        "retrain": [
+          0.5257531666666667,
+          0.006281293464194559
+        ],
+        "rl": [
+          0.5022019999999999,
+          0.004697452181768344
+        ],
+        "salun": [
+          0.5033035,
+          0.007542311267111735
+        ],
+        "sau": [
+          0.5185916666666667,
+          0.0011332935777340865
+        ],
+        "sau_ft": [
+          0.495009,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5210085,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.49913149999999995,
+          0.0
+        ],
+        "ssd": [
+          0.509586,
+          0.00777385470664332
+        ]
+      },
+      "zoom_blur": {
+        "base": [
+          0.5110293333333334,
+          0.004392146864954925
+        ],
+        "ft": [
+          0.50723,
+          0.008480352174290872
+        ],
+        "ga": [
+          0.53128,
+          0.015201016808095415
+        ],
+        "retrain": [
+          0.5098161666666666,
+          0.001361595969196948
+        ],
+        "rl": [
+          0.5052953333333333,
+          0.007145263209520956
+        ],
+        "salun": [
+          0.510185,
+          0.0031791551943873737
+        ],
+        "sau": [
+          0.5290601666666667,
+          0.0041815000398580885
+        ],
+        "sau_ft": [
+          0.546036,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5179045,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5044664999999999,
+          0.0
+        ],
+        "ssd": [
+          0.5077746666666666,
+          0.005947719759145813
+        ]
+      }
+    },
+    "mia_entropy": {
+      "brightness": {
+        "base": [
+          0.5109043333333333,
+          0.0018395581897111878
+        ],
+        "ft": [
+          0.5029263333333334,
+          0.006302644868095783
+        ],
+        "ga": [
+          0.49407033333333333,
+          0.009455969349217077
+        ],
+        "retrain": [
+          0.5049245,
+          0.007861232552850698
+        ],
+        "rl": [
+          0.48753633333333335,
+          0.01729678757264868
+        ],
+        "salun": [
+          0.4994003333333333,
+          0.002777091344074445
+        ],
+        "sau": [
+          0.5000330000000001,
+          0.0036633035637249787
+        ],
+        "sau_ft": [
+          0.488584,
+          0.0
+        ],
+        "sau_nocons": [
+          0.506807,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.488031,
+          0.0
+        ],
+        "ssd": [
+          0.48974766666666664,
+          0.01993151043783014
+        ]
+      },
+      "contrast": {
+        "base": [
+          0.5075335000000001,
+          0.009685404212008893
+        ],
+        "ft": [
+          0.5066449999999999,
+          0.008888354684642115
+        ],
+        "ga": [
+          0.49905200000000005,
+          0.008405807516235434
+        ],
+        "retrain": [
+          0.49335766666666664,
+          0.003877326957239168
+        ],
+        "rl": [
+          0.50105,
+          0.012661951034497042
+        ],
+        "salun": [
+          0.49920566666666666,
+          0.01048996197959426
+        ],
+        "sau": [
+          0.5045055,
+          0.002628940233249942
+        ],
+        "sau_ft": [
+          0.484741,
+          0.0
+        ],
+        "sau_nocons": [
+          0.510998,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.501705,
+          0.0
+        ],
+        "ssd": [
+          0.5136075,
+          0.0051382025310413755
+        ]
+      },
+      "defocus_blur": {
+        "base": [
+          0.506701,
+          0.02020788615862625
+        ],
+        "ft": [
+          0.5159606666666666,
+          0.006240251383825301
+        ],
+        "ga": [
+          0.49938433333333326,
+          0.0022486069761817862
+        ],
+        "retrain": [
+          0.4892566666666667,
+          0.0030790468222054567
+        ],
+        "rl": [
+          0.5077323333333333,
+          0.01285112015869952
+        ],
+        "salun": [
+          0.49821716666666666,
+          0.01543933965826694
+        ],
+        "sau": [
+          0.49957133333333337,
+          0.007899645582767187
+        ],
+        "sau_ft": [
+          0.49866,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5030060000000001,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.498816,
+          0.0
+        ],
+        "ssd": [
+          0.5197906666666666,
+          0.002637217725811307
+        ]
+      },
+      "elastic_transform": {
+        "base": [
+          0.5188636666666667,
+          0.00925032979592261
+        ],
+        "ft": [
+          0.5036803333333334,
+          0.01943739211759983
+        ],
+        "ga": [
+          0.4869236666666667,
+          0.021803061489922285
+        ],
+        "retrain": [
+          0.5021666666666667,
+          0.007300986668480699
+        ],
+        "rl": [
+          0.5121335,
+          0.0067058586884902365
+        ],
+        "salun": [
+          0.5025803333333334,
+          0.017637399874509085
+        ],
+        "sau": [
+          0.493516,
+          0.012721986755220264
+        ],
+        "sau_ft": [
+          0.49052799999999996,
+          0.0
+        ],
+        "sau_nocons": [
+          0.501163,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.506424,
+          0.0
+        ],
+        "ssd": [
+          0.5115293333333334,
+          0.008141058673989128
+        ]
+      },
+      "fog": {
+        "base": [
+          0.5074596666666668,
+          0.009051338924895784
+        ],
+        "ft": [
+          0.5084356666666666,
+          0.005765193607619215
+        ],
+        "ga": [
+          0.4972123333333333,
+          0.005765489513764949
+        ],
+        "retrain": [
+          0.5027496666666668,
+          0.0083339606630541
+        ],
+        "rl": [
+          0.5034226666666667,
+          0.01465340384802567
+        ],
+        "salun": [
+          0.4918941666666667,
+          0.0094616272693091
+        ],
+        "sau": [
+          0.5172996666666666,
+          0.0028145437167209314
+        ],
+        "sau_ft": [
+          0.495526,
+          0.0
+        ],
+        "sau_nocons": [
+          0.516471,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.49961999999999995,
+          0.0
+        ],
+        "ssd": [
+          0.5056813333333333,
+          0.011485794022762816
+        ]
+      },
+      "frost": {
+        "base": [
+          0.5133759999999999,
+          0.010290290423501183
+        ],
+        "ft": [
+          0.49807533333333326,
+          0.007980179216868093
+        ],
+        "ga": [
+          0.497044,
+          0.009342994541366265
+        ],
+        "retrain": [
+          0.49832566666666667,
+          0.009703732134252966
+        ],
+        "rl": [
+          0.4753306666666666,
+          0.0014134780979319832
+        ],
+        "salun": [
+          0.47658833333333334,
+          0.003866084108414237
+        ],
+        "sau": [
+          0.4912813333333333,
+          0.01427498008171408
+        ],
+        "sau_ft": [
+          0.48271,
+          0.0
+        ],
+        "sau_nocons": [
+          0.495826,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.500482,
+          0.0
+        ],
+        "ssd": [
+          0.4701976666666667,
+          0.006631892213639566
+        ]
+      },
+      "gaussian_noise": {
+        "base": [
+          0.48700366666666667,
+          0.0035823392264459695
+        ],
+        "ft": [
+          0.49054633333333336,
+          0.00839382691823779
+        ],
+        "ga": [
+          0.49501766666666674,
+          0.010847051319752006
+        ],
+        "retrain": [
+          0.4894596666666667,
+          0.019881875523534886
+        ],
+        "rl": [
+          0.49322116666666665,
+          0.01311548846148456
+        ],
+        "salun": [
+          0.5065855,
+          0.005412951574695692
+        ],
+        "sau": [
+          0.4864553333333333,
+          0.008017358438621357
+        ],
+        "sau_ft": [
+          0.473357,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5031625000000001,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.483105,
+          0.0
+        ],
+        "ssd": [
+          0.48507266666666665,
+          0.004927410712872774
+        ]
+      },
+      "glass_blur": {
+        "base": [
+          0.4951313333333333,
+          0.014209609225215648
+        ],
+        "ft": [
+          0.512074,
+          0.008571410094027678
+        ],
+        "ga": [
+          0.5043673333333334,
+          0.005610526564711513
+        ],
+        "retrain": [
+          0.49931366666666666,
+          0.003199583149932715
+        ],
+        "rl": [
+          0.4995216666666667,
+          0.017998974980074123
+        ],
+        "salun": [
+          0.49267,
+          0.009171151345387322
+        ],
+        "sau": [
+          0.49279999999999996,
+          0.007605222153231268
+        ],
+        "sau_ft": [
+          0.501215,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5069859999999999,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4912230000000001,
+          0.0
+        ],
+        "ssd": [
+          0.5069363333333333,
+          0.0011589932412802721
+        ]
+      },
+      "impulse_noise": {
+        "base": [
+          0.49071200000000004,
+          0.002834713389392334
+        ],
+        "ft": [
+          0.495482,
+          0.0042882885863709955
+        ],
+        "ga": [
+          0.4961013333333333,
+          0.008002429401958715
+        ],
+        "retrain": [
+          0.4995826666666667,
+          0.008818312442487678
+        ],
+        "rl": [
+          0.497525,
+          0.020804118895064987
+        ],
+        "salun": [
+          0.49797866666666674,
+          0.011140019404531286
+        ],
+        "sau": [
+          0.5073225,
+          0.004424865845424024
+        ],
+        "sau_ft": [
+          0.49927900000000003,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5155780000000001,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.49091,
+          0.0
+        ],
+        "ssd": [
+          0.4905113333333333,
+          0.004418589405379623
+        ]
+      },
+      "jpeg_compression": {
+        "base": [
+          0.4928236666666666,
+          0.009764807746870042
+        ],
+        "ft": [
+          0.49687416666666673,
+          0.010183841445315882
+        ],
+        "ga": [
+          0.4959996666666666,
+          0.015093109597870582
+        ],
+        "retrain": [
+          0.49642833333333325,
+          0.010642762814858413
+        ],
+        "rl": [
+          0.4975256666666666,
+          0.01042518759223701
+        ],
+        "salun": [
+          0.49465266666666663,
+          0.006369063536606677
+        ],
+        "sau": [
+          0.5036783333333333,
+          0.01077536274718092
+        ],
+        "sau_ft": [
+          0.512107,
+          0.0
+        ],
+        "sau_nocons": [
+          0.509427,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.485749,
+          0.0
+        ],
+        "ssd": [
+          0.4981933333333333,
+          0.006988780031831985
+        ]
+      },
+      "motion_blur": {
+        "base": [
+          0.49426366666666666,
+          0.00988847659315289
+        ],
+        "ft": [
+          0.5023526666666667,
+          0.001664343814640879
+        ],
+        "ga": [
+          0.49824566666666664,
+          0.00674105780522117
+        ],
+        "retrain": [
+          0.4942296666666666,
+          0.010459869470186199
+        ],
+        "rl": [
+          0.503695,
+          0.01620330080570002
+        ],
+        "salun": [
+          0.49465200000000004,
+          0.007496842201887383
+        ],
+        "sau": [
+          0.4993976666666667,
+          0.003231218707134048
+        ],
+        "sau_ft": [
+          0.502435,
+          0.0
+        ],
+        "sau_nocons": [
+          0.508977,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.48573200000000005,
+          0.0
+        ],
+        "ssd": [
+          0.5075948333333332,
+          0.006646558890383258
+        ]
+      },
+      "pixelate": {
+        "base": [
+          0.49398733333333333,
+          0.011358674629257274
+        ],
+        "ft": [
+          0.502356,
+          0.004299173874129806
+        ],
+        "ga": [
+          0.501459,
+          0.009632654929976473
+        ],
+        "retrain": [
+          0.5054573333333333,
+          0.0028214615597830306
+        ],
+        "rl": [
+          0.518051,
+          0.008872461721529157
+        ],
+        "salun": [
+          0.5089486666666666,
+          0.0054484090644272825
+        ],
+        "sau": [
+          0.4966376666666667,
+          0.010538176613310855
+        ],
+        "sau_ft": [
+          0.5064379999999999,
+          0.0
+        ],
+        "sau_nocons": [
+          0.49928799999999995,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4825729999999999,
+          0.0
+        ],
+        "ssd": [
+          0.504699,
+          0.0019107278717808455
+        ]
+      },
+      "shot_noise": {
+        "base": [
+          0.4813704999999999,
+          0.010659536188315135
+        ],
+        "ft": [
+          0.4877563333333333,
+          0.012591337273432559
+        ],
+        "ga": [
+          0.48751999999999995,
+          0.012759704659591456
+        ],
+        "retrain": [
+          0.5033546666666667,
+          0.005566425453855758
+        ],
+        "rl": [
+          0.49043533333333333,
+          0.01930342524873072
+        ],
+        "salun": [
+          0.4932533333333333,
+          0.012129963616323574
+        ],
+        "sau": [
+          0.48864133333333326,
+          0.008668443132035514
+        ],
+        "sau_ft": [
+          0.509054,
+          0.0
+        ],
+        "sau_nocons": [
+          0.48818300000000003,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.488197,
+          0.0
+        ],
+        "ssd": [
+          0.4793983333333333,
+          0.008066104160828425
+        ]
+      },
+      "snow": {
+        "base": [
+          0.495665,
+          0.005319995488719892
+        ],
+        "ft": [
+          0.4748651666666667,
+          0.005728075163903927
+        ],
+        "ga": [
+          0.4601513333333333,
+          0.011494317915097594
+        ],
+        "retrain": [
+          0.48147999999999996,
+          0.003661108028998896
+        ],
+        "rl": [
+          0.482715,
+          0.002639358065894035
+        ],
+        "salun": [
+          0.482385,
+          0.010035389578885289
+        ],
+        "sau": [
+          0.4767956666666667,
+          0.0050014350274029595
+        ],
+        "sau_ft": [
+          0.47559599999999996,
+          0.0
+        ],
+        "sau_nocons": [
+          0.47929200000000005,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.48546599999999995,
+          0.0
+        ],
+        "ssd": [
+          0.4763313333333333,
+          0.00736444229615071
+        ]
+      },
+      "zoom_blur": {
+        "base": [
+          0.5000353333333334,
+          0.006887216370445586
+        ],
+        "ft": [
+          0.490688,
+          0.009003770265838693
+        ],
+        "ga": [
+          0.48020233333333334,
+          0.012627213086557659
+        ],
+        "retrain": [
+          0.49875500000000006,
+          0.0031556588852409274
+        ],
+        "rl": [
+          0.48853066666666667,
+          0.007887149062451743
+        ],
+        "salun": [
+          0.49226966666666666,
+          0.004769780113729913
+        ],
+        "sau": [
+          0.47991399999999995,
+          0.014363114425499828
+        ],
+        "sau_ft": [
+          0.46421100000000004,
+          0.0
+        ],
+        "sau_nocons": [
+          0.49685,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.495041,
+          0.0
+        ],
+        "ssd": [
+          0.49552733333333326,
+          0.010170120173003552
+        ]
+      }
+    }
+  },
+  "severity_curves": {
+    "retain_acc": {
+      "1": {
+        "base": [
+          0.5913901246256299,
+          0.008095367336218441
+        ],
+        "ft": [
+          0.6036123471127616,
+          0.0065314105518346184
+        ],
+        "ga": [
+          0.5296543200810749,
+          0.012912880810314002
+        ],
+        "retrain": [
+          0.6075925919744704,
+          0.01990575827581239
+        ],
+        "rl": [
+          0.5972740762763553,
+          0.002039985101448447
+        ],
+        "salun": [
+          0.6027283959918552,
+          0.0038032980738619063
+        ],
+        "sau": [
+          0.8217629631360371,
+          0.0023179506184609847
+        ],
+        "sau_ft": [
+          0.8414148171742757,
+          0.0
+        ],
+        "sau_nocons": [
+          0.8074592590332031,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.48679259121418,
+          0.0
+        ],
+        "ssd": [
+          0.5964592572715547,
+          0.0062876438044718
+        ]
+      },
+      "2": {
+        "base": [
+          0.4647111124462551,
+          0.009054060336310666
+        ],
+        "ft": [
+          0.47547160850630865,
+          0.009363828160331504
+        ],
+        "ga": [
+          0.42893086175123857,
+          0.009496804187413879
+        ],
+        "retrain": [
+          0.48028641707367364,
+          0.018548303707176077
+        ],
+        "rl": [
+          0.4739580260382758,
+          0.0038017544309166744
+        ],
+        "salun": [
+          0.4797185175948673,
+          0.008777677989769857
+        ],
+        "sau": [
+          0.7604642007086012,
+          0.004063976762960515
+        ],
+        "sau_ft": [
+          0.7830148061116536,
+          0.0
+        ],
+        "sau_nocons": [
+          0.7344370365142823,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.3800963044166565,
+          0.0
+        ],
+        "ssd": [
+          0.46887160572740766,
+          0.008118520810701387
+        ]
+      },
+      "3": {
+        "base": [
+          0.3846962965197034,
+          0.005594536009295982
+        ],
+        "ft": [
+          0.3931950638691584,
+          0.006834708655861623
+        ],
+        "ga": [
+          0.3708493855264452,
+          0.004906558290559239
+        ],
+        "retrain": [
+          0.3997234559721417,
+          0.014381792628936085
+        ],
+        "rl": [
+          0.3915604922506544,
+          0.0058304610586890114
+        ],
+        "salun": [
+          0.39706666568915044,
+          0.011175419417876753
+        ],
+        "sau": [
+          0.6751259313689338,
+          0.0076264024607763875
+        ],
+        "sau_ft": [
+          0.7012740751107533,
+          0.0
+        ],
+        "sau_nocons": [
+          0.6392518520355225,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.3266814847787221,
+          0.0
+        ],
+        "ssd": [
+          0.3888543186916245,
+          0.008950803300448
+        ]
+      },
+      "4": {
+        "base": [
+          0.3172691371705797,
+          0.0048535268297531286
+        ],
+        "ft": [
+          0.32882469164000616,
+          0.004597547450401539
+        ],
+        "ga": [
+          0.315303702155749,
+          0.005269354619050379
+        ],
+        "retrain": [
+          0.33625185307529243,
+          0.011997227562501616
+        ],
+        "rl": [
+          0.32780246999528667,
+          0.008318687419601078
+        ],
+        "salun": [
+          0.32832838975720935,
+          0.005032731885107611
+        ],
+        "sau": [
+          0.5633950584464603,
+          0.008056587046775967
+        ],
+        "sau_ft": [
+          0.5924666663010915,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5244074046611786,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.28277778029441836,
+          0.0
+        ],
+        "ssd": [
+          0.32415061791737876,
+          0.007585263510481226
+        ]
+      },
+      "5": {
+        "base": [
+          0.27601234747303854,
+          0.006394974760004025
+        ],
+        "ft": [
+          0.2908913570973608,
+          0.003991927698152402
+        ],
+        "ga": [
+          0.28368888795375824,
+          0.005351558380773569
+        ],
+        "retrain": [
+          0.29863456851906245,
+          0.010095919541850866
+        ],
+        "rl": [
+          0.29067901257011625,
+          0.005598334258184345
+        ],
+        "salun": [
+          0.2864148154854775,
+          0.005738246876341009
+        ],
+        "sau": [
+          0.4708074059751299,
+          0.004963278498863736
+        ],
+        "sau_ft": [
+          0.4958518524964651,
+          0.0
+        ],
+        "sau_nocons": [
+          0.43926666180292767,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.2480888878305753,
+          0.0
+        ],
+        "ssd": [
+          0.28553086436457104,
+          0.007261941698612107
+        ]
+      }
+    },
+    "forget_acc": {
+      "1": {
+        "base": [
+          0.6809333309531213,
+          0.014148890120898115
+        ],
+        "ft": [
+          0.412244443098704,
+          0.018745110819692067
+        ],
+        "ga": [
+          0.01677777791499264,
+          0.00045379087774756016
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.012488888915524715,
+          0.006176778348339705
+        ],
+        "sau_ft": [
+          0.16259999896089236,
+          0.0
+        ],
+        "sau_nocons": [
+          0.007666666712611914,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0013111111112973758,
+          0.0022709110591351478
+        ]
+      },
+      "2": {
+        "base": [
+          0.5555777833693557,
+          0.02224333449628856
+        ],
+        "ft": [
+          0.2993111099271724,
+          0.023885129143677422
+        ],
+        "ga": [
+          0.012488888871545591,
+          0.0009100263038933522
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.008400000075602697,
+          0.004448720209928209
+        ],
+        "sau_ft": [
+          0.11926666893996299,
+          0.0
+        ],
+        "sau_nocons": [
+          0.004666666802950204,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.001022222211274008,
+          0.001770540806551989
+        ]
+      },
+      "3": {
+        "base": [
+          0.44906666595747485,
+          0.027515812177733683
+        ],
+        "ft": [
+          0.2409777779520179,
+          0.01450430183310653
+        ],
+        "ga": [
+          0.01266666666811539,
+          0.0009614801339467493
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.006533333418580392,
+          0.002850341226333467
+        ],
+        "sau_ft": [
+          0.093266666525354,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0037999999942258,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0010888888914552,
+          0.0018860108837977587
+        ]
+      },
+      "4": {
+        "base": [
+          0.38637777308209076,
+          0.046522173381919406
+        ],
+        "ft": [
+          0.19726666731552944,
+          0.010114237407517537
+        ],
+        "ga": [
+          0.01020000012488001,
+          0.0013678855005011348
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.004155555558908316,
+          0.002092667985753671
+        ],
+        "sau_ft": [
+          0.06933333287015557,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0027333334010715285,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0009111111259294881,
+          0.001578090761451159
+        ]
+      },
+      "5": {
+        "base": [
+          0.37235555212893007,
+          0.07528155919877773
+        ],
+        "ft": [
+          0.169777779863216,
+          0.007579602673739012
+        ],
+        "ga": [
+          0.009644444586916103,
+          0.0020092379024986952
+        ],
+        "retrain": [
+          0.0,
+          0.0
+        ],
+        "rl": [
+          0.0,
+          0.0
+        ],
+        "salun": [
+          0.0,
+          0.0
+        ],
+        "sau": [
+          0.003422222260592712,
+          0.0019936937381570576
+        ],
+        "sau_ft": [
+          0.05180000020191074,
+          0.0
+        ],
+        "sau_nocons": [
+          0.0023333333587894837,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.0,
+          0.0
+        ],
+        "ssd": [
+          0.0005333333483172788,
+          0.0009237604566563559
+        ]
+      }
+    },
+    "mia_loss": {
+      "1": {
+        "base": [
+          0.521872411111111,
+          0.004280007845570859
+        ],
+        "ft": [
+          0.5220015555555556,
+          0.002728147704606246
+        ],
+        "ga": [
+          0.5140443111111112,
+          0.002977637352244447
+        ],
+        "retrain": [
+          0.5082073,
+          0.0009196343965583739
+        ],
+        "rl": [
+          0.508911,
+          0.006824610198473746
+        ],
+        "salun": [
+          0.5140790777777777,
+          0.007716044379684437
+        ],
+        "sau": [
+          0.5257834111111112,
+          0.001824117169218302
+        ],
+        "sau_ft": [
+          0.5294776000000001,
+          0.0
+        ],
+        "sau_nocons": [
+          0.523728,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5068917333333334,
+          0.0
+        ],
+        "ssd": [
+          0.5206658333333333,
+          0.0035684990198183355
+        ]
+      },
+      "2": {
+        "base": [
+          0.5114802444444445,
+          0.0027081874714226526
+        ],
+        "ft": [
+          0.5137548777777777,
+          0.0012285016412657448
+        ],
+        "ga": [
+          0.5113295888888888,
+          0.003346524581368494
+        ],
+        "retrain": [
+          0.5089592222222222,
+          0.000758532437110103
+        ],
+        "rl": [
+          0.5054905777777777,
+          0.005035209046232303
+        ],
+        "salun": [
+          0.5072459111111111,
+          0.004353195446046714
+        ],
+        "sau": [
+          0.5205172333333333,
+          0.0025971252378565244
+        ],
+        "sau_ft": [
+          0.517168,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5192731333333334,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.5014604333333333,
+          0.0
+        ],
+        "ssd": [
+          0.513060811111111,
+          0.0019267194001818262
+        ]
+      },
+      "3": {
+        "base": [
+          0.5042541555555555,
+          0.0036585929299441434
+        ],
+        "ft": [
+          0.504085588888889,
+          0.002861324613479532
+        ],
+        "ga": [
+          0.5056651111111111,
+          0.004486736364532042
+        ],
+        "retrain": [
+          0.502045,
+          0.00038353443565516195
+        ],
+        "rl": [
+          0.49770526666666665,
+          0.004317020858184606
+        ],
+        "salun": [
+          0.49990974444444447,
+          0.0016839918910906547
+        ],
+        "sau": [
+          0.5122766555555556,
+          0.004419254419938825
+        ],
+        "sau_ft": [
+          0.5101953666666668,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5135165333333334,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4974775000000001,
+          0.0
+        ],
+        "ssd": [
+          0.5055027777777777,
+          0.0025405210393699604
+        ]
+      },
+      "4": {
+        "base": [
+          0.5001019444444444,
+          0.0031280867793684153
+        ],
+        "ft": [
+          0.5011471777777777,
+          0.0026304971497446684
+        ],
+        "ga": [
+          0.5055639888888889,
+          0.0033091149398010392
+        ],
+        "retrain": [
+          0.5021896555555555,
+          0.003493607095242099
+        ],
+        "rl": [
+          0.49959974444444444,
+          0.00277340574631695
+        ],
+        "salun": [
+          0.49821005555555553,
+          0.00460917325369664
+        ],
+        "sau": [
+          0.5078798,
+          0.004763889143803024
+        ],
+        "sau_ft": [
+          0.5062597000000001,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5067726,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4989075,
+          0.0
+        ],
+        "ssd": [
+          0.5012530555555555,
+          0.0004815151114892904
+        ]
+      },
+      "5": {
+        "base": [
+          0.4983055222222222,
+          0.0010488727358101357
+        ],
+        "ft": [
+          0.49863646666666667,
+          0.0016426499637272865
+        ],
+        "ga": [
+          0.5093556111111112,
+          0.003183955967264935
+        ],
+        "retrain": [
+          0.5038204111111111,
+          0.0008522931690011368
+        ],
+        "rl": [
+          0.4964674555555555,
+          0.006314711479846343
+        ],
+        "salun": [
+          0.4967246333333333,
+          0.0033213604205706076
+        ],
+        "sau": [
+          0.5019286444444444,
+          0.0018021939106215453
+        ],
+        "sau_ft": [
+          0.49738293333333333,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4977932666666666,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4988835333333333,
+          0.0
+        ],
+        "ssd": [
+          0.5014283666666666,
+          0.0024556339848962917
+        ]
+      }
+    },
+    "mia_entropy": {
+      "1": {
+        "base": [
+          0.5177743888888888,
+          0.004154298264626836
+        ],
+        "ft": [
+          0.49164712222222223,
+          0.0055821887453990394
+        ],
+        "ga": [
+          0.4941635111111111,
+          0.0040648951121268545
+        ],
+        "retrain": [
+          0.4945604666666666,
+          0.0006890973032405512
+        ],
+        "rl": [
+          0.48411486666666675,
+          0.00533214400030609
+        ],
+        "salun": [
+          0.4805545111111111,
+          0.0037020089861727373
+        ],
+        "sau": [
+          0.4864951777777778,
+          0.0026143534752790486
+        ],
+        "sau_ft": [
+          0.47687786666666676,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4893334,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4887346000000001,
+          0.0
+        ],
+        "ssd": [
+          0.47900673333333327,
+          0.004442482879851897
+        ]
+      },
+      "2": {
+        "base": [
+          0.5060328444444445,
+          0.003520501081338246
+        ],
+        "ft": [
+          0.49310151111111106,
+          0.005013165424973387
+        ],
+        "ga": [
+          0.4936655444444445,
+          0.004216687959937471
+        ],
+        "retrain": [
+          0.4941677111111111,
+          0.002339854474423827
+        ],
+        "rl": [
+          0.4887965888888888,
+          0.004019388551388966
+        ],
+        "salun": [
+          0.488680811111111,
+          0.0028676631710493417
+        ],
+        "sau": [
+          0.48789837777777784,
+          0.0009547172829536834
+        ],
+        "sau_ft": [
+          0.48145503333333334,
+          0.0
+        ],
+        "sau_nocons": [
+          0.49088760000000004,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4943235333333333,
+          0.0
+        ],
+        "ssd": [
+          0.48612782222222223,
+          0.003213822929045652
+        ]
+      },
+      "3": {
+        "base": [
+          0.5019236888888888,
+          0.003437497619770252
+        ],
+        "ft": [
+          0.4954312,
+          0.004274963617908863
+        ],
+        "ga": [
+          0.49956540000000005,
+          0.0024665026422942223
+        ],
+        "retrain": [
+          0.49997932222222224,
+          0.0008265322218182114
+        ],
+        "rl": [
+          0.49654214444444444,
+          0.002959466264254359
+        ],
+        "salun": [
+          0.4936584222222222,
+          0.004018822781934127
+        ],
+        "sau": [
+          0.49192243333333324,
+          0.0024450643802021972
+        ],
+        "sau_ft": [
+          0.4857475333333332,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4884266,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.495774,
+          0.0
+        ],
+        "ssd": [
+          0.4930736777777778,
+          0.0027314582253874804
+        ]
+      },
+      "4": {
+        "base": [
+          0.5026935333333333,
+          0.002020577142248642
+        ],
+        "ft": [
+          0.498127688888889,
+          0.00252242352804101
+        ],
+        "ga": [
+          0.4973652111111111,
+          0.0026961085479988794
+        ],
+        "retrain": [
+          0.49910443333333326,
+          0.0031054146976602346
+        ],
+        "rl": [
+          0.4963264222222222,
+          0.004933891000725164
+        ],
+        "salun": [
+          0.4979357444444445,
+          0.0023348890014857904
+        ],
+        "sau": [
+          0.49354271111111103,
+          0.002507762358343801
+        ],
+        "sau_ft": [
+          0.4877453666666666,
+          0.0
+        ],
+        "sau_nocons": [
+          0.4938148333333333,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.4942037333333334,
+          0.0
+        ],
+        "ssd": [
+          0.4982202111111111,
+          0.001658995041293672
+        ]
+      },
+      "5": {
+        "base": [
+          0.4997220444444444,
+          0.005746642388321967
+        ],
+        "ft": [
+          0.4992478666666667,
+          0.002878204813961443
+        ],
+        "ga": [
+          0.49285006666666664,
+          0.002376561006533979
+        ],
+        "retrain": [
+          0.49725612222222226,
+          0.000904643996481701
+        ],
+        "rl": [
+          0.4972284,
+          0.007895328902655693
+        ],
+        "salun": [
+          0.4954187666666667,
+          0.0034878759999620473
+        ],
+        "sau": [
+          0.4958566222222222,
+          0.000813252397840068
+        ],
+        "sau_ft": [
+          0.4922960666666667,
+          0.0
+        ],
+        "sau_nocons": [
+          0.5028009666666667,
+          0.0
+        ],
+        "sau_nocorrupt": [
+          0.49220493333333337,
+          0.0
+        ],
+        "ssd": [
+          0.4969879111111111,
+          0.0030046260818081096
+        ]
+      }
+    }
+  }
+}

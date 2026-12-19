@@ -1,0 +1,6 @@
+[
+  {"id": "e1", "arxiv_id": "1512.03385", "doi": null, "title": "Deep Residual Learning for Image Recognition"},
+  {"id": "e2", "arxiv_id": null, "doi": "10.1109/SP.2017.41", "title": "Membership Inference Attacks Against Machine Learning Models"},
+  {"id": "e3", "arxiv_id": null, "doi": "10.52202/085713-1510", "title": "Ascent Fails to Forget"},
+  {"id": "e4", "arxiv_id": null, "doi": null, "title": "Learning Multiple Layers of Features from Tiny Images"}
+]

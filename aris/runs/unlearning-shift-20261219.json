@@ -1,0 +1,84 @@
+{
+  "run_id": "unlearning-shift-20261219",
+  "executor_model": "deepseek-v4-pro",
+  "executor_family": "deepseek",
+  "policy": {
+    "provisional_advances": false
+  },
+  "created": "2026-12-19T06:56:04Z",
+  "updated": "2026-12-19T11:26:00Z",
+  "gates": {
+    "idea-discovery-evidence": {
+      "verdict": "PASS",
+      "reasons": [],
+      "updated": "2026-12-19T11:26:00Z"
+    }
+  },
+  "phases": [
+    {
+      "phase": "research-lit",
+      "status": "done",
+      "artifact": "idea-stage/IDEA_REPORT.md#literature-landscape",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "deepseek-v4-pro",
+      "executor_family": "deepseek",
+      "updated": "2026-12-19T07:27:36Z"
+    },
+    {
+      "phase": "idea-creator",
+      "status": "done",
+      "artifact": "idea-stage/IDEA_REPORT.md#ranked-ideas",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "deepseek-v4-pro",
+      "executor_family": "deepseek",
+      "updated": "2026-12-19T07:27:36Z"
+    },
+    {
+      "phase": "novelty-check",
+      "status": "accepted",
+      "artifact": "idea-stage/IDEA_REPORT.md#novelty-verification",
+      "verdict_id": "01a28d31-41e8-7d51-a136-471dc5e4094e",
+      "reviewer": "gpt-5.6-terra",
+      "reviewer_family": "openai",
+      "review_independence": "cross-family",
+      "acceptance_status": "accepted",
+      "executor_model": "deepseek-v4-pro",
+      "executor_family": "deepseek",
+      "updated": "2026-12-19T07:27:38Z"
+    },
+    {
+      "phase": "research-review",
+      "status": "accepted",
+      "artifact": "idea-stage/IDEA_REPORT.md#external-critical-review",
+      "verdict_id": "01a28d31-41e8-7d51-a136-471dc5e4094e",
+      "reviewer": "gpt-5.6-terra",
+      "reviewer_family": "openai",
+      "review_independence": "cross-family",
+      "acceptance_status": "accepted",
+      "executor_model": "deepseek-v4-pro",
+      "executor_family": "deepseek",
+      "updated": "2026-12-19T08:50:02Z"
+    },
+    {
+      "phase": "research-refine-pipeline",
+      "status": "done",
+      "artifact": "refine-logs/FINAL_PROPOSAL.md",
+      "verdict_id": null,
+      "reviewer": null,
+      "reviewer_family": null,
+      "review_independence": null,
+      "acceptance_status": null,
+      "executor_model": "deepseek-v4-pro",
+      "executor_family": "deepseek",
+      "updated": "2026-12-19T07:27:48Z"
+    }
+  ]
+}

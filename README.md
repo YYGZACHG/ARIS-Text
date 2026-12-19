@@ -19,22 +19,27 @@ Shift-Aware Unlearning (SAU) baseline and its ablations.
 
 ## Headline results
 
-> These are filled in from the final evaluation runs. See `paper/main.pdf` and
-> `results/aggregate.json` for the authoritative numbers.
+> Three-seed means; see `paper/main.pdf` and `results/aggregate.json` for the authoritative
+> numbers and `results/final_numbers.md` for a compact report.
 
-- **Clean audits overstate retained utility.** In seed 0, RL/SalUn/SSD reach about 94% clean
-  retained accuracy and 0% clean forgotten-class accuracy, but only 40--42% retained accuracy on
-  average over all 75 corruption/severity conditions (base: 40.3%). In the six-method panel the
-  clean and shifted retained-accuracy orderings are essentially uncorrelated (Spearman -0.09,
-  driven by the SAU reversal; without SAU +0.10; bootstrap mean -0.06, 95% CI [-0.14, 0.03]).
-- **Clean FA ordering is much more stable.** A condition bootstrap gives a clean-vs-shift FA rank
-  correlation near 1.0; the dominant shift failure is retained-utility loss, not forgotten-class
-  resurfacing. The threshold MIA is weak (clean 0.53--0.57, shifted ~0.50).
+- **Clean audits overstate retained utility.** Across three seeds, RL/SalUn/SSD have 93.9--94.7%
+  clean retained accuracy and 0.0--0.3% clean forgotten-class accuracy, but only 41.3--41.9%
+  retained accuracy averaged over all 75 corruption/severity conditions (base: 40.7%). The
+  clean-to-shift drop is 48.7--53.8 points for the base and the five standard baselines. The
+  clean and shifted retained-accuracy orderings are only weakly related and seed-dependent
+  (per-seed Spearman -0.09, 0.37, and 0.14; pooled 0.08; excluding SAU 0.39).
+- **Clean FA ordering is much more stable.** The per-seed clean-vs-shift FA rank correlation is
+  1.0 (pooled 0.99); the dominant shift failure is retained-utility loss, not forgotten-class
+  resurfacing. The threshold MIA remains near chance (clean 0.51--0.57, shifted 0.50--0.51).
 - **A shift-aware baseline is the only method that halves the loss.** SAU (corruption-augmented
-  retain + consistency + forget ascent) has clean RA 92.0%/FA 4.1% and all-condition shifted RA
-  65.2%/FA 0.8% in seed 0 -- about 23 points above the best shifted-RA baseline -- while a clean
-  audit would rank it below RL/SalUn/SSD. The final three-seed means and complete per-condition
-  tables are in `paper/main.pdf` and `results/`.
+  retain + consistency + forget ascent) has clean RA 92.0%/FA 3.3% and all-condition shifted RA
+  65.8%/FA 0.7% (three seeds) -- 23.9 points above the best shifted-RA baseline -- while a clean
+  audit would rank it below RL/SalUn/SSD. In the seed-0 component ablation, removing corruption
+  augmentation lowers all-shift RA to 34.5%, removing the forget term raises clean FA to 34.4%,
+  and removing consistency lowers all-shift RA to 62.9%.
+- **Retraining alone is not shift-robust.** The deletion-consistent retrained reference reaches
+  94.6% clean RA and 0.0% clean FA but only 42.4% all-shift RA (0.0% shifted FA), despite never
+  observing the forget class.
 
 ## Quick start
 
@@ -47,7 +52,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe tools\patch_imagecorruptions.py
 ```
 
-(CIFAR-10 and CIFAR-100 Python tarballs must be placed under `data/` and extracted; see the
+(The CIFAR-10 Python tarball must be placed under `data/` and extracted; see the
 original CIFAR page. Corruption arrays are regenerated deterministically with the fixed seeds in
 `code/generate_corruptions.py`.)
 
@@ -77,11 +82,14 @@ original CIFAR page. Corruption arrays are regenerated deterministically with th
 .\.venv\Scripts\python.exe code\evaluate.py --ckpt checkpoints\sau_seed0.pt `
     --out results\eval_sau_seed0.json --forget_class 0
 
-# 5. Analysis, tables, figures
+# 5. Analysis, tables, figures, and complete per-condition exports
 .\.venv\Scripts\python.exe code\analyze.py
 .\.venv\Scripts\python.exe code\make_tables.py
 .\.venv\Scripts\python.exe code\make_figures_static.py --grid
 .\.venv\Scripts\python.exe code\make_figures_results.py
+.\.venv\Scripts\python.exe code\make_full_tables.py
+.\.venv\Scripts\python.exe code\export_full.py
+.\.venv\Scripts\python.exe code\bootstrap_rank.py
 ```
 
 The full paper is compiled with the CVPR 2026 author kit (see `paper/README.md`); the extracted

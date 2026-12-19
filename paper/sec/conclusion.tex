@@ -1,0 +1,26 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+We introduced Unlearn-C, a protocol for auditing image-classifier unlearning under natural
+distribution shift. Unlearn-C evaluates retained accuracy, forgotten-class accuracy, and
+membership inference on the 15 corruptions and 5 severities of CIFAR-10-C, with a
+deletion-consistent retrained model as the reference. Clean and shifted audits can disagree
+sharply: methods that pass a clean audit at roughly 94\% retained accuracy and near-zero forgotten-class
+accuracy retain only 40--42\% accuracy averaged over all 75 corruption conditions in our
+three-seed evaluation, and
+the clean and shifted retained-accuracy rankings are only weakly related in the six-method
+panel (pooled Spearman $0.08$; per-seed $-0.09$ to $0.37$). The deletion-consistent retrained
+reference reaches 94.6\% clean RA but only 42.4\% shifted RA. Forgetting accuracy remains low across
+shift for the successful methods, while the threshold MIA is weak. The simple shift-aware baseline
+SAU, which a clean audit would rank below RL/SalUn/SSD, reaches 65.8\% shifted retained accuracy --
+about 24 points above the best shifted-RA baseline -- at a 2.6-point clean-RA cost and 3.3\%
+residual clean FA. This is a constructive result and a warning:
+clean audits can miss the method that is best under shift.
+
+Our study has clear limitations: it uses one dataset and one architecture, class-level
+forgetting, standard corruption families, and a simple membership-inference probe. These choices
+make the protocol reproducible and controlled, but they leave open how the findings scale to
+larger models, other datasets, random-subset forgetting, stronger privacy attacks, and adaptive
+adversaries. We view Unlearn-C as a diagnostic complement to existing unlearning audits: a model
+should not be considered audited for deployment until its behavior under routine input shift is
+reported alongside its clean metrics.
