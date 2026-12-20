@@ -7,7 +7,9 @@ review format, anonymous authors).
 
 ## Deliverables
 
-- Submitted paper PDF: `paper/main.pdf`
+- Full 22-page report (complete results in appendix): `paper/main.pdf`
+- Strict CVPR 2026 main paper (pages 1--7, no appendix): `paper/main_submission.pdf`
+- Supplementary material (pages 8--22, appendix): `paper/supplementary.pdf`
 - Public code, results, and paper source: <https://github.com/YYGZACHG/ARIS-Text>
 - Complete raw evaluation results: `results/eval_*.json` (27 files: 24 main runs and 3 seed-0
   SAU ablations)

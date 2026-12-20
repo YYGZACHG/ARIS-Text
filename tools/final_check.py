@@ -94,7 +94,13 @@ if readme.exists():
     text = readme.read_text(encoding="utf-8", errors="replace")
     for phrase in ("three seeds", "Spearman", "SAU"):
         need(phrase.lower() in text.lower(), f"release README missing '{phrase}'")
+need((PAPER / "main_submission.pdf").exists(), "missing paper/main_submission.pdf")
+need((PAPER / "supplementary.pdf").exists(), "missing paper/supplementary.pdf")
 need((RELEASE / "paper" / "main.pdf").exists(), "release copy of paper/main.pdf missing")
+need((RELEASE / "paper" / "main_submission.pdf").exists(),
+     "release copy of paper/main_submission.pdf missing")
+need((RELEASE / "paper" / "supplementary.pdf").exists(),
+     "release copy of paper/supplementary.pdf missing")
 need((RELEASE / "results" / "aggregate.json").exists(), "release copy of aggregate.json missing")
 need((RELEASE / "code" / "analyze.py").exists(), "release copy of code missing")
 

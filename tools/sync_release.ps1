@@ -9,7 +9,8 @@ Copy-Item "tools\*.py","tools\*.ps1" "$dst\tools\" -Force
 # paper source and compiled PDF
 $paper = "$dst\paper"
 if (-not (Test-Path $paper)) { New-Item -ItemType Directory -Path $paper | Out-Null }
-foreach ($f in @("main.tex", "preamble.tex", "cvpr.sty", "main.bib", "ieeenat_fullname.bst", "main.pdf", "README.md",
+foreach ($f in @("main.tex", "preamble.tex", "cvpr.sty", "main.bib", "ieeenat_fullname.bst", "main.pdf",
+                 "main_submission.pdf", "supplementary.pdf", "README.md",
                  "PAPER_CLAIM_AUDIT.md", "PAPER_CLAIM_AUDIT.json", "CITATION_AUDIT.json",
                  "CITATION_AUDIT.md")) {
     if (Test-Path "paper\$f") { Copy-Item "paper\$f" "$paper\$f" -Force }

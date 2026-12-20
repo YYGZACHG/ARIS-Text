@@ -4,7 +4,9 @@ This repository accompanies the paper **Unlearn-C: Auditing Machine Unlearning u
 Distribution Shift** (CVPR 2026 author-kit format). It contains the protocol, code, evaluation
 results, and the ARIS research-workflow artifacts used to build the paper.
 
-- Paper PDF: [`paper/main.pdf`](paper/main.pdf)
+- Paper PDF (full 22-page report with appendix): [`paper/main.pdf`](paper/main.pdf)
+- Strict CVPR 2026 main paper (7 pages, no appendix): [`paper/main_submission.pdf`](paper/main_submission.pdf)
+- Supplementary material (15 pages, appendix): [`paper/supplementary.pdf`](paper/supplementary.pdf)
 - Full per-model results: [`results/eval_*.json`](results/)
 - Aggregated tables: [`results/`](results/) and the LaTeX tables in [`paper/`](paper/)
 - ARIS workflow evidence: [`aris/`](aris/)
